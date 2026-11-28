@@ -7,15 +7,13 @@ date: "2026-09-10"
 
 > This is a part of a series of guides called Zero to Offer aimed to help you navigate the internship process. We recommend you start [here](/guides/zero-to-offer/)!
 
-The time after an interview can be tough. The anxiety of whether you get the offer or not can distract you for days on end. While you can't force a company's internal timeline, you can follow up cleanly, and if you hold another expiring offer, you can use it to speed up decisions elsewhere.
+The time after an interview can be tough. The anxiety of whether you get the offer or not can distract you for days on end. You can't force a company's internal timeline, though you can follow up cleanly, and if you hold another expiring offer you can use it to speed up decisions elsewhere.
 
 When you hear back there will be two outcomes: either you get rejected or you get the offer. This guide is two parted: one part is for when you pass the interview, the other is for when you get rejected. Read whichever best fits your situation.
 
 ## Following Up After an Interview
 
-- **Send a brief thank-you within 24 hours:** Keep it short, human, and specific to something you actually talked about with your interviewer. Skip generic AI-generated templates.
-- **Always reply in-thread:** Whenever you email a recruiter, **reply to their existing email thread** instead of composing a brand-new email. It keeps your context attached and noticeably increases response rates.
-- **Check in after 1–2 weeks of silence:** A polite one-sentence nudge in-thread is completely normal if you haven't heard back past the timeline they gave you.
+Send a brief thank-you note within 24 hours that mentions something specific you actually talked about with your interviewer (skip generic AI templates). Whenever you email a recruiter, **reply in-thread** to their existing email instead of starting a fresh thread so your context stays attached. If you haven't heard back past the timeline they gave you, a polite one-sentence nudge in-thread after 1–2 weeks is completely normal.
 
 ## Rejection
 
@@ -47,10 +45,10 @@ Note that the job process is not perfect. You could have been the perfect candid
 
 Once the sting fades, look at *where* in the pipeline you're dropping off so you fix the actual bottleneck instead of grinding the wrong thing:
 
-- **Zero OAs or phone screens:** Your bottleneck is your **[Resume & ATS](/guides/zero-to-offer/resume)**, applying too late ([Overview & AEAP](/guides/zero-to-offer/overview)), or needing stronger projects ([Building Your Case](/guides/zero-to-offer/building-your-case)).
-- **Failing OAs:** Focus on LeetCode/NeetCode pattern speed and CodeSignal `1 → 2 → 4 → 3` pacing ([Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews)).
-- **Failing live technical rounds:** Your bottleneck is usually **articulation**, not raw coding: practice **T.A.C.O.** and book a session in `#mock-interview`.
-- **Failing recruiter screens or final-round behaviorals:** Tighten your linear **STAR** stories, prep company values, and review **[Behavioral Interviews](/guides/zero-to-offer/behavioral-interviews)**.
+- **Zero OAs or phone screens:** Fix your [Resume & ATS](/guides/zero-to-offer/resume), apply earlier ([Overview & AEAP](/guides/zero-to-offer/overview)), or strengthen your projects ([Building Your Case](/guides/zero-to-offer/building-your-case)).
+- **Failing OAs:** Work on LeetCode/NeetCode pattern speed and CodeSignal `1 → 2 → 4 → 3` pacing ([Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews)).
+- **Failing live technical rounds:** Your bottleneck is usually articulation, so practice **T.A.C.O.** and book a session in `#mock-interview`.
+- **Failing recruiter screens or final-round behaviorals:** Tighten your linear **STAR** stories, prep company values, and review [Behavioral Interviews](/guides/zero-to-offer/behavioral-interviews).
 
 ### Related Reading
 
@@ -80,12 +78,13 @@ I hope you're doing well! I wanted to share a quick update: I recently received 
 Thank you for your help!
 Best,
 [Your Name]
+</div>
 
 ### Evaluating & Negotiating Offers
 
-If you're comparing multiple offers, look past the brand name: compare **return-offer rates**, **team & mentorship**, **tech stack**, **location/housing**, and **total compensation** (check real numbers on [Levels.fyi](https://www.levels.fyi/internships/)).
+If you're comparing multiple offers, look past the brand name and compare return-offer rates, team and mentorship, tech stack, location/housing, and total compensation (check real numbers on [Levels.fyi](https://www.levels.fyi/internships/)).
 
-For **internships**, hourly pay is usually standardized by class year and non-negotiable, though housing stipends or a competing offer from a peer company can occasionally move the needle. For **full-time new-grad offers**, you should almost always negotiate respectfully once you have the written offer in hand.
+For internships, hourly pay is usually standardized by class year and non-negotiable, though housing stipends or a competing offer from a peer company can occasionally move the needle. For full-time new-grad offers, you should almost always negotiate respectfully once you have the written offer in hand.
 
 ### Offer Delay
 
@@ -104,6 +103,7 @@ I hope you have been doing well. I am excited about the offer for the internship
 
 Best,
 XXX
+</div>
 
 ### Reneging
 
@@ -118,4 +118,3 @@ Ultimately the decision is up to you, but we highly recommend taking caution whe
 ---
 
 Congrats: you've made it through the entire Zero to Offer curriculum! When you're ready to put it into practice, drop your resume in **`#resume-reviews`** and book a session in **`#mock-interview`** on the PittCSC Discord.
-

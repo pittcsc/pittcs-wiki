@@ -53,8 +53,8 @@
     "originalAuthorEmail": "",
     "updaters": [],
     "updaterEmails": [],
-    "lastModified": "2026-11-27T23:44:10.014Z",
-    "created": "2026-11-27T23:44:10.014Z",
+    "lastModified": "2026-11-28T20:46:49.272Z",
+    "created": "2026-11-28T20:46:49.272Z",
     "wordCount": 266,
     "readingTime": 2,
     "commits": 0
@@ -861,9 +861,9 @@
     "updaterEmails": [],
     "lastModified": "2026-11-27T23:41:00.000Z",
     "created": "2026-09-10",
-    "wordCount": 1008,
-    "readingTime": 6,
-    "commits": 1
+    "wordCount": 980,
+    "readingTime": 5,
+    "commits": 2
   },
   "guide-zero-to-offer/building-your-case": {
     "path": "zero-to-offer/building-your-case",
@@ -875,9 +875,9 @@
     "updaterEmails": [],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1150,
+    "wordCount": 1136,
     "readingTime": 6,
-    "commits": 6
+    "commits": 7
   },
   "guide-zero-to-offer/mindset": {
     "path": "zero-to-offer/mindset",
@@ -893,7 +893,7 @@
     ],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1712,
+    "wordCount": 1685,
     "readingTime": 9,
     "commits": 5
   },
@@ -911,7 +911,7 @@
     ],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1392,
+    "wordCount": 1345,
     "readingTime": 7,
     "commits": 5
   },
@@ -929,7 +929,7 @@
     ],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2026-09-10",
-    "wordCount": 1682,
+    "wordCount": 1662,
     "readingTime": 9,
     "commits": 5
   },
@@ -943,8 +943,8 @@
     "updaterEmails": [],
     "lastModified": "2026-11-27T23:41:00.000Z",
     "created": "2026-09-10",
-    "wordCount": 847,
-    "readingTime": 5,
+    "wordCount": 792,
+    "readingTime": 4,
     "commits": 1
   },
   "guide-zero-to-offer/technical-interviews": {
@@ -957,8 +957,8 @@
     "updaterEmails": [],
     "lastModified": "2026-11-27T23:41:00.000Z",
     "created": "2026-09-10",
-    "wordCount": 1030,
+    "wordCount": 1022,
     "readingTime": 6,
-    "commits": 1
+    "commits": 3
   }
 }

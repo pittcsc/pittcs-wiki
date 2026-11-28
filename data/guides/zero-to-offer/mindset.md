@@ -13,7 +13,7 @@ By keeping a good mindset you can avoid feeding into any toxicity. Below are som
 
 Recruiting takes real energy, focus, and time. PittCSC can give you the playbook, review your resume, and run mock interviews, but we can't supply your motivation.
 
-Know your "why" before the grind starts. Maybe you want financial freedom for yourself or your family, the ability to travel, or simply the satisfaction of building cool things with smart people. Whatever it is, write it down somewhere. When you're staring at your 200th rejection email in October, your "why" is what keeps you in the game.
+Know your "why" before the grind starts. Maybe you want financial freedom for yourself or your family, the ability to travel, or just the satisfaction of building cool things with smart people. Write it down somewhere. When you're staring at your 200th rejection email in October, your "why" is what keeps you going.
 
 ## I’m not smart enough
 
@@ -21,12 +21,13 @@ Carol Dweck is a famous psychologist who studied the idea of a “growth mindset
 
 <div class="info-box">
 In a fixed mindset students believe their basic abilities, their intelligence, their talents, are just fixed traits. They have a certain amount and that's that, and then their goal becomes to look smart all the time and never look dumb. In a growth mindset students understand that their talents and abilities can be developed through effort, good teaching and persistence. They don't necessarily think everyone's the same or anyone can be Einstein, but they believe everyone can get smarter if they work at it. - Carol Dweck
+</div>
 
 Do not limit yourself. Most people tend to underestimate their capabilities. You might not be the next Bill Gates, but you surely are capable of achieving great and amazing things. Stop telling yourself “I am not smart enough to understand X” and start thinking “I need to spend more time studying X to fully grasp it.”
 
 The computer science fundamentals you need to master to attain one of these jobs is going to be challenging. There is a lot of work you need to do. **It is not a matter of how intelligent you are, it is a matter of if you are willing to put in the time and work.**
 
-Consistency beats cramming every time: getting **1% better every day** compounds to **37x better over a year** (`1.01^365`). And remember that grinding for internships and taking care of your life outside CS are **not** mutually exclusive, and you can lock in on recruiting while still working out, hanging out with friends, and enjoying Pitt.
+Consistency beats cramming every time: getting **1% better every day** compounds to **37x better over a year** (`1.01^365`). Grinding for internships and taking care of your life outside CS are not mutually exclusive either. You can lock in on recruiting while still working out, hanging out with friends, and enjoying Pitt.
 
 Continuing to apply a growth mindset when tackling tough things in life will help you succeed. You are definitely smart enough to do so!
 
@@ -70,13 +71,13 @@ Well-being is complicated. If you are interested, we recommend [The Science of W
 
 It's easy to look down Forbes Avenue at CMU (or compare yourself to Stanford and Waterloo) and assume you're already behind. You aren't.
 
-Pitt's core CS classes (`CS 0445`, `CS 1501`) teach the exact same data structures and algorithms as any target school. What elite schools have is more recruiters showing up on campus and a louder rat-race culture. What Pitt has is a collaborative community where upperclassmen actually share notes, review resumes, and run mock interviews instead of gatekeeping.
+Pitt's core CS classes (`CS 0445`, `CS 1501`) teach the exact same data structures and algorithms as any target school. Elite schools get more recruiters showing up on campus and a louder rat-race culture. What Pitt has is a collaborative community where upperclassmen actually share notes, review resumes, and run mock interviews instead of gatekeeping.
 
 **A rising tide lifts all ships.** Every time a Pitt student lands an offer at a new company, recruiters take Pitt more seriously the next fall.
 
 Yes, without a target-school name on your header, you have to be scrappier. Your resume has to be cleaner, your projects have to be real, and you have to apply earlier. **Wear that chip on your shoulder with pride.** By the time you put in that extra work, you'll often be a better engineer than someone coasting on a brand name.
 
-And when the grind feels heavy, use your support system: lean on friends in PittCSC, grab boba or talk things through with [SCI Student Success](/guides/skills/student-success), and remember that you are allowed to enjoy college while recruiting.
+And when the grind feels heavy, lean on friends in PittCSC or check out [SCI Student Success](/guides/skills/student-success) if you need someone to talk to.
 
 ## Luck
 
@@ -88,15 +89,15 @@ Work hard. Follow the steps laid out in the [Building Your Case](/guides/zero-to
 
 And keep shooting. As NBA guard Dion Waiters famously put it: *"I'd rather go 0-for-30 than 0-for-9, because you go 0-for-9, that means you stopped shooting. That means you lost confidence."*
 
-Good luck! 😃
+Good luck!
 
 [Reference - The little risks you can take to increase your luck](https://www.youtube.com/watch?v=PX61e3sAj5k)
 
 ## Rejection
 
-You will get rejected, a lot. You can get rejected from a local company on Monday and land a Big Tech interview on Friday. Rejection in tech recruiting is noisy, not a verdict on your worth as an engineer.
+You will get rejected a lot. You can get rejected from a local company on Monday and land a Big Tech interview on Friday. Tech recruiting is noisy, so don't treat an automated email as a verdict on your ability as an engineer.
 
-When a rejection hits, take a beat, diagnose where in the funnel you dropped off, and keep moving. We break down how to grieve rejections and run a **Rejection Autopsy** in **[Post-Interview, Offers & Rejection](/guides/zero-to-offer/post-interview#rejection)**.
+When a rejection hits, take a beat, check where in the funnel you dropped off, and keep moving. We cover how to deal with rejections and run a Rejection Autopsy in [Post-Interview, Offers & Rejection](/guides/zero-to-offer/post-interview#rejection).
 
 ## Jealousy
 
@@ -106,7 +107,9 @@ Social comparison is a natural feature of the mind. Humans constantly think in t
 
 ## Reddit, Blind, TikTok & LinkedIn
 
-Subreddits like [r/cscareerquestions](https://www.reddit.com/r/cscareerquestions) and [r/csmajors](https://www.reddit.com/r/csmajors) and sites like [Blind](https://www.teamblind.com) are okay ways to learn more about the tech industry and get more insight into the job process. However, the environment in these places is usually overwhelmingly toxic. Refrain from spending too much time on these sites. The same goes for Tech TikTok and Reels, "CS is cooked" doomposting and hyper-curated "Day in the Life" videos are optimized for clicks, not reality. Likewise, do not become engrossed in comparing yourself to others. It is easy to see amazing people on LinkedIn and feel jealous and experience imposter syndrome. Realize that most of the time people only show their best foot forward on public websites.
+Subreddits like [r/cscareerquestions](https://www.reddit.com/r/cscareerquestions) and [r/csmajors](https://www.reddit.com/r/csmajors) and sites like [Blind](https://www.teamblind.com) are okay ways to learn more about the tech industry and get more insight into the job process. However, the environment in these places is usually overwhelmingly toxic. Refrain from spending too much time on these sites. The same goes for Tech TikTok and Reels: "CS is cooked" doomposting and hyper-curated "Day in the Life" videos are made for views, not reality.
+
+Comparison is the thief of joy. It is easy to see amazing people on LinkedIn and feel jealous and experience imposter syndrome, so remember that people only post their best foot forward online.
 
 ---
 
