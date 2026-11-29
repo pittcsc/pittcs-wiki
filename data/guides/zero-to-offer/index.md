@@ -42,7 +42,7 @@ Read straight through if you're starting from scratch, or jump to wherever you'r
 
 1. **[1. Overview & Applying](/guides/zero-to-offer/overview)** - How the recruiting funnel works, the 500-application math, applying early (AEAP), Simplify, and company timelines.
 2. **[2. Mindset](/guides/zero-to-offer/mindset)** - Staying sane through rejections, "The Pitt Potential," and tuning out TikTok and Reddit doomscrolling.
-3. **[3. Building Your Case](/guides/zero-to-offer/building-your-case)** - Why building isn't just coding, mining job descriptions for project ideas, AI guardrails, CSC Dev Lab, SteelHacks, and networking.
+3. **[3. Building Projects & Experience](/guides/zero-to-offer/building-your-case)** - Why building isn't just coding, mining job descriptions for project ideas, AI guardrails, CSC Dev Lab, SteelHacks, and networking.
 4. **[4. Resumes & ATS](/guides/zero-to-offer/resume)** - Surviving the 7-second skim, Jake's template, `#resume-reviews`, `vmock.com/pitt`, and Google XYZ bullets.
 5. **[5. Behavioral Interviews](/guides/zero-to-offer/behavioral-interviews)** - Passing the vibe check, linear STAR stories, `Field + Company + Growth`, and selling potential without prior internships.
 6. **[6. Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews)** - Auto vs. screened OAs, CodeSignal GCA strategy, the T.A.C.O. framework, NeetCode 150, and `#mock-interview`.
@@ -50,7 +50,7 @@ Read straight through if you're starting from scratch, or jump to wherever you'r
 
 ## Where to Start by Year
 
-If you're a freshman or sophomore, start with [Overview & Applying](/guides/zero-to-offer/overview), [Mindset](/guides/zero-to-offer/mindset), [Building Your Case](/guides/zero-to-offer/building-your-case), and our [Freshman & Sophomore Opportunities](/guides/career/freshman-sophomore-opportunities) list. Spend your energy on shipping real projects, going to SteelHacks, and getting your resume reviewed early.
+If you're a freshman or sophomore, start with [Overview & Applying](/guides/zero-to-offer/overview), [Mindset](/guides/zero-to-offer/mindset), [Building Projects & Experience](/guides/zero-to-offer/building-your-case), and our [Freshman & Sophomore Opportunities](/guides/career/freshman-sophomore-opportunities) list. Spend your energy on shipping real projects, going to SteelHacks, and getting your resume reviewed early.
 
 If you're a junior or senior actively recruiting, jump straight to [Resumes & ATS](/guides/zero-to-offer/resume), [Behavioral Interviews](/guides/zero-to-offer/behavioral-interviews), [Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews), and [Post-Interview, Offers & Rejection](/guides/zero-to-offer/post-interview) while you apply daily.
 

@@ -1,5 +1,5 @@
 ---
-title: "[Z2O] 3. Building Your Case"
+title: "[Z2O] 3. Building Projects & Experience"
 order: 3
 ---
 

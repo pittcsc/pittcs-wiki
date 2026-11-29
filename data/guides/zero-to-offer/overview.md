@@ -38,7 +38,7 @@ Getting an interview comes down to three things:
 - A strong resume
 - Applying early and at scale
 
-We dive deep into the first piece in [Building Your Case](/guides/zero-to-offer/building-your-case) and cover resumes in [Resumes & ATS](/guides/zero-to-offer/resume).
+We dive deep into the first piece in [Building Projects & Experience](/guides/zero-to-offer/building-your-case) and cover resumes in [Resumes & ATS](/guides/zero-to-offer/resume).
 
 #### The Numbers Game & AEAP
 

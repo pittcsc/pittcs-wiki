@@ -85,7 +85,7 @@ There is definitely luck involved in the internship process.
 
 However, luck is what happens when preparation meets opportunity. We think of luck like a lightning strike that strikes dramatically. But, luck is more like the wind blowing constantly. Sometimes it is calm and sometimes it is like a gust, sometimes it comes in directions you would not even imagine. So how can you catch the winds of luck?
 
-Work hard. Follow the steps laid out in the [Building Your Case](/guides/zero-to-offer/building-your-case) section and seek out opportunities. Go to events, meet people, and be proactive about your career.
+Work hard. Follow the steps laid out in [Building Projects & Experience](/guides/zero-to-offer/building-your-case) and seek out opportunities. Go to events, meet people, and be proactive about your career.
 
 And keep shooting. As NBA guard Dion Waiters famously put it: _"I'd rather go 0-for-30 than 0-for-9, because you go 0-for-9, that means you stopped shooting. That means you lost confidence."_
 
@@ -113,4 +113,4 @@ Comparison is the thief of joy. It is easy to see amazing people on LinkedIn and
 
 ---
 
-_Next: [Building Your Case](/guides/zero-to-offer/building-your-case)_
+_Next: [Building Projects & Experience](/guides/zero-to-offer/building-your-case)_
