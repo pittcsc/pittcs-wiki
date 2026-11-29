@@ -41,6 +41,20 @@
     "readingTime": 7,
     "commits": 4
   },
+  "guide-academics/gen-ed-overlap": {
+    "path": "academics/gen-ed-overlap",
+    "author": "Alli Batell",
+    "authorEmail": "",
+    "originalAuthor": "Alli Batell",
+    "originalAuthorEmail": "",
+    "updaters": [],
+    "updaterEmails": [],
+    "lastModified": "2026-11-28T20:46:49.272Z",
+    "created": "2026-11-28T20:46:49.272Z",
+    "wordCount": 266,
+    "readingTime": 2,
+    "commits": 0
+  },
   "guide-academics/majors/comp-bio": {
     "path": "academics/majors/comp-bio",
     "author": "Aarash Zakeri",
@@ -761,33 +775,33 @@
     "readingTime": 2,
     "commits": 4
   },
-  "guide-zero-to-offer/ace-your-interview": {
-    "path": "zero-to-offer/ace-your-interview",
-    "author": "Steven Jarmell",
-    "authorEmail": "sjj27@pitt.edu",
-    "originalAuthor": "Steven Jarmell",
-    "originalAuthorEmail": "sjj27@pitt.edu",
-    "updaters": ["Shreyash Ranjan"],
-    "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
-    "lastModified": "2023-11-28T19:56:49.000Z",
-    "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1270,
-    "readingTime": 7,
-    "commits": 5
+  "guide-zero-to-offer/behavioral-interviews": {
+    "path": "zero-to-offer/behavioral-interviews",
+    "author": "PittCSC",
+    "authorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "originalAuthor": "PittCSC",
+    "originalAuthorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "updaters": [],
+    "updaterEmails": [],
+    "lastModified": "2026-11-27T23:41:00.000Z",
+    "created": "2026-09-10",
+    "wordCount": 980,
+    "readingTime": 5,
+    "commits": 2
   },
   "guide-zero-to-offer/building-your-case": {
     "path": "zero-to-offer/building-your-case",
-    "author": "Steven Jarmell",
-    "authorEmail": "sjj27@pitt.edu",
-    "originalAuthor": "Steven Jarmell",
-    "originalAuthorEmail": "sjj27@pitt.edu",
-    "updaters": ["Shreyash Ranjan"],
-    "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
+    "author": "Shreyash Ranjan",
+    "authorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "originalAuthor": "Shreyash Ranjan",
+    "originalAuthorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "updaters": [],
+    "updaterEmails": [],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1805,
-    "readingTime": 10,
-    "commits": 5
+    "wordCount": 1136,
+    "readingTime": 6,
+    "commits": 7
   },
   "guide-zero-to-offer/mindset": {
     "path": "zero-to-offer/mindset",
@@ -799,9 +813,9 @@
     "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1726,
+    "wordCount": 1685,
     "readingTime": 9,
-    "commits": 4
+    "commits": 5
   },
   "guide-zero-to-offer/overview": {
     "path": "zero-to-offer/overview",
@@ -813,36 +827,50 @@
     "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
     "lastModified": "2023-11-28T19:56:49.000Z",
     "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1326,
+    "wordCount": 1345,
     "readingTime": 7,
-    "commits": 4
+    "commits": 5
   },
   "guide-zero-to-offer/post-interview": {
     "path": "zero-to-offer/post-interview",
-    "author": "Steven Jarmell",
+    "author": "PittCSC",
     "authorEmail": "sjj27@pitt.edu",
-    "originalAuthor": "Steven Jarmell",
+    "originalAuthor": "PittCSC",
     "originalAuthorEmail": "sjj27@pitt.edu",
     "updaters": ["Shreyash Ranjan"],
     "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
     "lastModified": "2023-11-28T19:56:49.000Z",
-    "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 1154,
-    "readingTime": 6,
-    "commits": 4
+    "created": "2026-09-10",
+    "wordCount": 1662,
+    "readingTime": 9,
+    "commits": 5
   },
-  "guide-zero-to-offer/potpourri": {
-    "path": "zero-to-offer/potpourri",
-    "author": "Steven Jarmell",
-    "authorEmail": "sjj27@pitt.edu",
-    "originalAuthor": "Steven Jarmell",
-    "originalAuthorEmail": "sjj27@pitt.edu",
-    "updaters": ["Shreyash Ranjan"],
-    "updaterEmails": ["56934841+codingshreyash@users.noreply.github.com"],
-    "lastModified": "2023-11-28T19:56:49.000Z",
-    "created": "2023-11-28T19:56:49.000Z",
-    "wordCount": 318,
-    "readingTime": 2,
+  "guide-zero-to-offer/resume": {
+    "path": "zero-to-offer/resume",
+    "author": "PittCSC",
+    "authorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "originalAuthor": "PittCSC",
+    "originalAuthorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "updaters": [],
+    "updaterEmails": [],
+    "lastModified": "2026-11-27T23:41:00.000Z",
+    "created": "2026-09-10",
+    "wordCount": 792,
+    "readingTime": 4,
+    "commits": 1
+  },
+  "guide-zero-to-offer/technical-interviews": {
+    "path": "zero-to-offer/technical-interviews",
+    "author": "PittCSC",
+    "authorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "originalAuthor": "PittCSC",
+    "originalAuthorEmail": "56934841+codingshreyash@users.noreply.github.com",
+    "updaters": [],
+    "updaterEmails": [],
+    "lastModified": "2026-11-27T23:41:00.000Z",
+    "created": "2026-09-10",
+    "wordCount": 1022,
+    "readingTime": 6,
     "commits": 3
   }
 }
