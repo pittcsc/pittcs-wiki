@@ -1,6 +1,6 @@
 ---
 title: "Zero to Offer"
-guides_blurb: "PittCSC's playbook for landing SWE and tech internships, from building real projects and passing ATS screens to behavioral prep, T.A.C.O. technical rounds, and navigating offers."
+guides_blurb: "PittCSC's playbook for landing SWE and tech internships, from building real projects and passing ATS screens to behavioral prep, technical interviews, and navigating offers."
 search_tags:
   [
     "internship",
