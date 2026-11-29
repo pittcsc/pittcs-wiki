@@ -23,15 +23,13 @@ export const getMDFrontMatter = (md: string) => {
     ? data.related.map(String)
     : []
 
-  const author = typeof data.author === "string" ? data.author : ""
-
   return {
     title: data.title || "",
     guides_blurb: data.guides_blurb || "",
     href: "",
     search_tags: searchTags,
     related,
-    author,
+    author: "",
     order: data.order,
   } as MDFrontMatterType
 }
