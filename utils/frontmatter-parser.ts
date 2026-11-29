@@ -19,9 +19,7 @@ export const getMDFrontMatter = (md: string) => {
       ? [data.search_tags.trim()]
       : []
 
-  const related = Array.isArray(data.related)
-    ? data.related.map(String)
-    : []
+  const related = Array.isArray(data.related) ? data.related.map(String) : []
 
   return {
     title: data.title || "",
