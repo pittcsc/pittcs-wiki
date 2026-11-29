@@ -7,7 +7,7 @@ date: "2026-09-10"
 
 > This is a part of a series of guides called Zero to Offer aimed to help you navigate the internship process. We recommend you start [here](/guides/zero-to-offer/)!
 
-Coding Interviews are tough, but with practice you'll be able to pass them with ease. Before continuing, you should *really* read the following Tech Interview Handbook pages:
+Coding Interviews are tough, but with practice you'll be able to pass them with ease. Before continuing, you should _really_ read the following Tech Interview Handbook pages:
 
 - [Coding Round Overview](https://www.techinterviewhandbook.org/software-engineering-interview-guide/) (5 minute read)
 - [Picking a Language](https://www.techinterviewhandbook.org/programming-languages-for-coding-interviews/) (5 minute read)
@@ -43,7 +43,7 @@ Some companies might also ask questions that are less "LeetCode"-y and more prac
 LeetCode and NeetCode teach you how to solve problems alone, not how to pass live interviews where you have to talk through your thinking. Use **T.A.C.O.** as both your priority order and your step-by-step order:
 
 1. **T (Think):** Read the prompt twice and **take notes directly in the interview file** (companies review that file afterward). Write down **Input, Output, Directions/Constraints, and Edge Cases** before touching code. Mentioning a brute-force approach first is completely fine.
-2. **A (Articulate):** *"A confused interviewer is worse than no solution."* Treat your interviewer like a teammate, check in with *"Does this direction look reasonable?"* or *"Is there anything you'd improve?"* before coding, and ask for a small hint rather than sitting silent for five minutes.
+2. **A (Articulate):** _"A confused interviewer is worse than no solution."_ Treat your interviewer like a teammate, check in with _"Does this direction look reasonable?"_ or _"Is there anything you'd improve?"_ before coding, and ask for a small hint rather than sitting silent for five minutes.
 3. **C (Code):** Use a language you know cold, and strongly consider **Python** for interviews (`{}` beats typing `std::unordered_map<std::string, std::string>;` under a 45-minute clock). **Don't force memorized patterns**: fit the solution to the problem, not the other way around.
 4. **O (Organize):** Block out your logic with brief comments or pseudocode if it helps, use clean variable names, dry-run a test case line by line, and state your **time and space complexity** at the end.
 
@@ -71,6 +71,6 @@ Because solo LeetCode doesn't test communication, open a ticket in PittCSC Disco
 
 ### A Note on AI in Prep & OAs
 
-Using AI as a tutor to explain a tricky DP transition or check your Big-O analysis while studying is fine. **Never** use AI to cheat on OAs or live interviews: proctoring, keystroke tracking, and follow-up live verification rounds will get you blacklisted. Just as importantly, don't let AI write solutions for you before you've built DS&A fundamentals yourself; *"brain rot"* shows up fast the moment an interviewer asks you to modify your code live.
+Using AI as a tutor to explain a tricky DP transition or check your Big-O analysis while studying is fine. **Never** use AI to cheat on OAs or live interviews: proctoring, keystroke tracking, and follow-up live verification rounds will get you blacklisted. Just as importantly, don't let AI write solutions for you before you've built DS&A fundamentals yourself; _"brain rot"_ shows up fast the moment an interviewer asks you to modify your code live.
 
 _Next: [Post-Interview, Offers & Rejection](/guides/zero-to-offer/post-interview)_

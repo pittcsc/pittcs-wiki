@@ -43,7 +43,7 @@ Note that the job process is not perfect. You could have been the perfect candid
 
 ### Rejection Autopsy: Diagnose Your Funnel
 
-Once the sting fades, look at *where* in the pipeline you're dropping off so you fix the actual bottleneck instead of grinding the wrong thing:
+Once the sting fades, look at _where_ in the pipeline you're dropping off so you fix the actual bottleneck instead of grinding the wrong thing:
 
 - **Zero OAs or phone screens:** Fix your [Resume & ATS](/guides/zero-to-offer/resume), apply earlier ([Overview & AEAP](/guides/zero-to-offer/overview)), or strengthen your projects ([Building Your Case](/guides/zero-to-offer/building-your-case)).
 - **Failing OAs:** Work on LeetCode/NeetCode pattern speed and CodeSignal `1 → 2 → 4 → 3` pacing ([Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews)).
@@ -78,6 +78,7 @@ I hope you're doing well! I wanted to share a quick update: I recently received 
 Thank you for your help!
 Best,
 [Your Name]
+
 </div>
 
 ### Evaluating & Negotiating Offers
@@ -103,6 +104,7 @@ I hope you have been doing well. I am excited about the offer for the internship
 
 Best,
 XXX
+
 </div>
 
 ### Reneging

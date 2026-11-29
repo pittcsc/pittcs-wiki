@@ -21,7 +21,7 @@ Not every project belongs on your resume.
 
 If you're stuck staring at a blank screen, stop guessing and read 2–3 job descriptions for roles you actually want:
 
-1. Highlight the domain problems and tools they mention (for example, *"large-scale chemical databases"* and *"virtual screening"* for a scientific SWE role, or *"REST APIs"*, *"caching"*, and *"PostgreSQL"* for backend).
+1. Highlight the domain problems and tools they mention (for example, _"large-scale chemical databases"_ and _"virtual screening"_ for a scientific SWE role, or _"REST APIs"_, _"caching"_, and _"PostgreSQL"_ for backend).
 2. Pick one concrete slice of that problem and build a small, working version of it.
 3. Deploy it and measure something (latency, throughput, users, or accuracy) so you have real numbers for your resume and behavioral stories.
 
@@ -33,7 +33,7 @@ A note on AI tools: tech companies are pouring hundreds of billions into AI infr
 
 ## 5-Minute Software Architecture Primer
 
-If terms like *API*, *backend*, or *cloud* freeze you up, don't fall into analysis paralysis. Just start building. Most modern apps follow the same four-piece loop:
+If terms like _API_, _backend_, or _cloud_ freeze you up, don't fall into analysis paralysis. Just start building. Most modern apps follow the same four-piece loop:
 
 - **Frontend (what users see):** Runs in the browser or on mobile (React, Next.js, TailwindCSS) and sends requests when a user clicks a button.
 - **API (the waiter):** The HTTP contract (`/login`, `/items`) that carries requests from the frontend to the server and returns JSON responses.
@@ -54,7 +54,7 @@ Here are a few ways to build those skills at Pitt:
 - **Teaching Assistantships:** To qualify to be a [UTA](/guides/academics/uta), you need strong grades; to be a good TA, you need to explain hard technical concepts clearly.
 - **Research:** Research involves communicating with others and solving hard, open-ended problems, and the barrier to entry is often way lower than industry internships if you **cold-email Pitt professors** whose work interests you. Learn more in our [Undergraduate Research](/guides/academics/research) guide.
 - **GPA:** Doing well in your CS courses means actually understanding the material and finishing your course projects, which makes you a stronger programmer.
-- **Personal Website (Optional):** Once you have real projects or research to showcase, a clean [personal website](/guides/skills/personal-website) is a nice bonus. Just don't make it your *first* project before you have anything to put on it.
+- **Personal Website (Optional):** Once you have real projects or research to showcase, a clean [personal website](/guides/skills/personal-website) is a nice bonus. Just don't make it your _first_ project before you have anything to put on it.
 
 You obviously do not need to do all of these things. Pick what is important and interesting to you, and go for it. When you do these things, your resume will build itself. By focusing on becoming a better software engineer instead of merely focusing on your resume, you learn what matters to you and finish work you can actually defend.
 

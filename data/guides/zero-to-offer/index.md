@@ -1,7 +1,25 @@
 ---
 title: "Zero to Offer"
 guides_blurb: "PittCSC's playbook for landing SWE and tech internships, from building real projects and passing ATS screens to behavioral prep, T.A.C.O. technical rounds, and navigating offers."
-search_tags: ["internship", "google", "meta", "microsoft", "job", "career", "summer", "leetcode", "interview", "resume", "behavioral", "oa", "career fair", "networking", "projects", "quant"]
+search_tags:
+  [
+    "internship",
+    "google",
+    "meta",
+    "microsoft",
+    "job",
+    "career",
+    "summer",
+    "leetcode",
+    "interview",
+    "resume",
+    "behavioral",
+    "oa",
+    "career fair",
+    "networking",
+    "projects",
+    "quant",
+  ]
 ---
 
 Zero to Offer (Z2O) is PittCSC's career series. Every fall, officers who have interned across Big Tech, quant trading, startups, and Pittsburgh companies run workshops, resume reviews, and mock interviews to help Pitt students land offers.

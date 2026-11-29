@@ -24,13 +24,13 @@ Once you have a draft, run it through **[VMock Pitt](https://www.vmock.com/pitt)
 
 ## Write Bullets With the Google XYZ Formula
 
-Weak bullets just list job duties (*"Worked with a team on backend APIs"*). Instead, use the **Google XYZ formula**: **Accomplished `[X]` as measured by `[Y]` by doing `[Z]`**.
+Weak bullets just list job duties (_"Worked with a team on backend APIs"_). Instead, use the **Google XYZ formula**: **Accomplished `[X]` as measured by `[Y]` by doing `[Z]`**.
 
-- **Weak:** *"Helped build caching for a microservice at Prudential."*
-- **Strong (XYZ):** *"Decreased database queries by 25% for one microservice by implementing caching using AWS Elasticache."*
-- **Strong (XYZ):** *"Developed tooling for an internal customer management system, resulting in a 15% decrease in cumulative service time."*
+- **Weak:** _"Helped build caching for a microservice at Prudential."_
+- **Strong (XYZ):** _"Decreased database queries by 25% for one microservice by implementing caching using AWS Elasticache."_
+- **Strong (XYZ):** _"Developed tooling for an internal customer management system, resulting in a 15% decrease in cumulative service time."_
 
-Lead with strong action verbs (**Built, Developed, Implemented, Optimized, Reduced, Led**) instead of passive openers (**Assisted, Helped, Worked with**, or **Collaborated** unless you quantify your exact part). Where it reads naturally, include both abbreviations and full terms (like *"AI (artificial intelligence)"* or *"ML (machine learning)"*) so keyword filters catch both. And always put your strongest bullets, best projects, and most relevant skills at the top so a 7-second skim hits your best work first.
+Lead with strong action verbs (**Built, Developed, Implemented, Optimized, Reduced, Led**) instead of passive openers (**Assisted, Helped, Worked with**, or **Collaborated** unless you quantify your exact part). Where it reads naturally, include both abbreviations and full terms (like _"AI (artificial intelligence)"_ or _"ML (machine learning)"_) so keyword filters catch both. And always put your strongest bullets, best projects, and most relevant skills at the top so a 7-second skim hits your best work first.
 
 ## Section-by-Section Quick Rules
 
@@ -40,7 +40,7 @@ Lead with strong action verbs (**Built, Developed, Implemented, Optimized, Reduc
 - **Projects:** Include personal, team, hackathon, and open-source projects. **Skip dates on projects**, leave off basic tutorial or class-assignment clones, and make sure you can explain every project on your page in depth.
 - **Skills:** Group them cleanly (Languages, Frameworks/Libraries, Tools like Git, Docker, or Postman). Never use `4/5` skill bars or progress ratings, and never list a tool you can't defend in a technical interview.
 
-Drop high school activities and awards as soon as you have college work (*"like a hot potato"*), don't write like a LinkedIn post, spell-check everything, and never lie about metrics or tools. If you're applying to specialized tracks alongside general SWE (like Game Dev, PM, Security, or AI/ML), keep separate tailored versions ready instead of sending one generalist resume everywhere.
+Drop high school activities and awards as soon as you have college work (_"like a hot potato"_), don't write like a LinkedIn post, spell-check everything, and never lie about metrics or tools. If you're applying to specialized tracks alongside general SWE (like Game Dev, PM, Security, or AI/ML), keep separate tailored versions ready instead of sending one generalist resume everywhere.
 
 ## Keep a Brag Sheet & Networking Rolodex
 

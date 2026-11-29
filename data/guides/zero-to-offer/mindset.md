@@ -87,7 +87,7 @@ However, luck is what happens when preparation meets opportunity. We think of lu
 
 Work hard. Follow the steps laid out in the [Building Your Case](/guides/zero-to-offer/building-your-case) section and seek out opportunities. Go to events, meet people, and be proactive about your career.
 
-And keep shooting. As NBA guard Dion Waiters famously put it: *"I'd rather go 0-for-30 than 0-for-9, because you go 0-for-9, that means you stopped shooting. That means you lost confidence."*
+And keep shooting. As NBA guard Dion Waiters famously put it: _"I'd rather go 0-for-30 than 0-for-9, because you go 0-for-9, that means you stopped shooting. That means you lost confidence."_
 
 Good luck!
 

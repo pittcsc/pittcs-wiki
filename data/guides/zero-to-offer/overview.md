@@ -50,7 +50,7 @@ Timing matters almost as much as volume. Many companies review rolling applicati
 
 A few tools keep this from eating your whole week:
 
-1. Bookmark the **PittCSC & Simplify Internships GitHub repo** (search *"PittCSC internships repo"*), which updates daily during peak season.
+1. Bookmark the **PittCSC & Simplify Internships GitHub repo** (search _"PittCSC internships repo"_), which updates daily during peak season.
 2. Install [Simplify Copilot](https://simplify.jobs/) so repetitive Workday forms take under a minute instead of ten.
 3. Keep your resume PDF saved on your phone so you can apply the second a posting drops.
 4. Track everything in a simple spreadsheet (company, role, date applied, OA/interview status) so follow-ups and deadlines don't slip.
