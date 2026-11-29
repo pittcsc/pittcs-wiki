@@ -5,20 +5,10 @@ search_tags: [help, pitt, resources, contact]
 
 ## Pitt CS Community
 
-If you have a question that is not listed here - definitely reach out to pittcsc@gmail.com and join
-our Slack!
-
-Here is an additional list of people who would love to help out!
-
-- [Shreyash Ranjan](https://www.linkedin.com/in/shreyash-ranjan/) - Pitt CSC Pres '25
-- [Rohit Ganguly](https://www.linkedin.com/in/rohit-ganguly/) - Pitt CSC Pres '18 '19
-- [Mat Varughese](https://www.linkedin.com/in/matvarughese/) - Pitt CSC Vice Pres '18 '19
-- [Ming Wang](https://www.linkedin.com/in/zhengmingwang/) - Pitt CSC Pres '20
-- [Alex Zharichenko](https://www.linkedin.com/in/azharichenko/) - Pitt CSC Business Manager '18 '19
+If you have a question that is not listed here, reach out to `pittcsc@gmail.com` or join our [Discord](https://discord.gg/wzPeq2GCRT)!
 
 ## Pitt Resources
 
-- [Pitt School of Computing Website](http://sci.pitt.edu/)
-- [Undergraduate TA Lounge - In Sennott Square 5806](https://www.sci.pitt.edu//degrees/bachelors/resources-opportunities/crc)
-- [Peer Tutoring Center - In Sennott Square 5710](https://www.sci.pitt.edu//degrees/bachelors/resources-opportunities/crc)
-- [Counseling Center](https://www.studentaffairs.pitt.edu/cc/)
+- [Pitt School of Computing and Information Website](https://www.sci.pitt.edu/)
+- [SCI Student Resources (Peer Tutoring & UTA Lounge in Sennott Square)](https://www.sci.pitt.edu/student-resources)
+- [University Counseling Center](https://www.studentaffairs.pitt.edu/counseling)

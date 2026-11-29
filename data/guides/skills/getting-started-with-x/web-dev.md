@@ -20,7 +20,7 @@ A **Back-End Web Developer's** work lies behind the scenes but is generally cruc
 
 Well now you made a website, but how do you get it up on the internet?
 
-**Hosting** a website or server can be an extremely daunting task, and it is tough to know where to even begin. Luckily, there are services out there that both simplify the process and are free forever for hobby-level projects. A great example is [Netlify](https://www.netlify.com/), which can deploy a site by simply dragging and dropping code, or even connecting the service to a GitHub repository for continuous development. It's simple and easy to understand for beginners but also has features for more experienced developers to truly tailor their hosting. Best of all, it's free. The only caveat is that Netlify requires a serverless project, meaning that if you built an entire backend or are using a SQL server for your data, it most likely won't be able to be hosted on Netlify. A free solution for projects with servers is [Heroku](https://www.heroku.com/). It is more involved in its setup process compared to Netlify but is still an amazingly powerful service.
+**Hosting** a website or server can be an extremely daunting task, and it is tough to know where to even begin. Luckily, there are services out there that both simplify the process and offer free tiers for hobby-level projects. A great example is [Netlify](https://www.netlify.com/) (or [Vercel](https://vercel.com/)), which can deploy a site by connecting a GitHub repository for continuous deployment. The only caveat is that Netlify is built around static sites and serverless functions rather than traditional long-running backend servers. For full backend servers and databases, services like [Render](https://render.com/), [Railway](https://railway.com/), or [Fly.io](https://fly.io/) are popular options (note that Heroku no longer offers a free tier).
 
 ## Recommended Resources
 
@@ -29,8 +29,8 @@ Well now you made a website, but how do you get it up on the internet?
 
 ### React
 
-- [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html) have good beginner tutorials.
-- [NextJS Docs](https://nextjs.org/learn/basics/create-nextjs-app) have good beginner tutorials.
+- [React Docs](https://react.dev/learn) have good beginner tutorials.
+- [NextJS Docs](https://nextjs.org/learn) have good beginner tutorials.
 
 ### TypeScript
 
@@ -68,8 +68,8 @@ Once you finished those videos, a great project to build is a personal website w
 
 ### Richie Goulazian - 5/4/2021
 
-I recommend starting with the basics and working your way up to more shiny libraries and frameworks. Fancy libraries like [React](https://reactjs.org/) have very clear motivations that are easy to see once you've gained some experience writing web applications the more traditional way.
+I recommend starting with the basics and working your way up to more shiny libraries and frameworks. Fancy libraries like [React](https://react.dev/) have very clear motivations that are easy to see once you've gained some experience writing web applications the more traditional way.
 
-I'd say start with raw HTML/JS, then once you're comfortable with those, pick a library like [React](https://reactjs.org/) (the one I personally use) or find another that better suits your needs.
+I'd say start with raw HTML/JS, then once you're comfortable with those, pick a library like [React](https://react.dev/) (the one I personally use) or find another that better suits your needs.
 
 If you feel like taking the React track, once you're comfortable with it I'd recommend looking into [NextJS](https://nextjs.org/) and [Vercel](https://vercel.com/). They're a pretty empowering combo. NextJS abstracts away a lot of boilerplate and makes writing some pretty useful web applications rather easy. NextJS saved the [VaccinatePA team](https://www.cs.pitt.edu/news/2021-cs-students-create-vaccinatepa-org) lots of hours of development time, and Vercel saved us many dollars in hosting costs (VaxPA source code can be found [here](https://github.com/VaccinatePA/Vaccinate-PA) if you're curious).

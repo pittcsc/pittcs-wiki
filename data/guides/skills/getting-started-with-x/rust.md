@@ -4,7 +4,7 @@ title: "Getting Started with Rust"
 
 Rust is a general-purpose programming language designed for safety and performance. It has been the ["most loved language" on StackOverflow](https://insights.stackoverflow.com/survey/2020#share-most-loved-dreaded-and-wanted) for several years in a row! Although primarily aimed towards a low-level, systems-programming audience, it can be also written at a high level without incurring runtime penalties. Programs written in Rust have certain guarantees provided at compile-time, including type- and memory-safety. These language features are not without drawbacks, such as increased language complexity and learning time. However, once learned, Rust can be written very efficiently and debugging time can be reduced greatly thanks to compile-time guarantees.
 
-This guide is still a work-in-progress, so check out our [beginner guides section](#beginner-guides) for a more complete intro to the language. If you want to contribute, check it out on [GitHub](https://github.com/PittCSWiki/pittcswiki)!
+This guide is still a work-in-progress, so check out our [beginner guides section](#beginner-guides) for a more complete intro to the language. If you want to contribute, check it out on [GitHub](https://github.com/pittcsc/pittcs-wiki)!
 
 ## Rust Overview
 
@@ -38,11 +38,11 @@ This guide is still a work-in-progress, so check out our [beginner guides sectio
     - This also makes things more difficult for OSs like OpenBSD that don't have OS-level backwards compatibility
 - You want a short compile time
   - Compilation in Rust, generally speaking, is slow, but it _is_ incremental (don't have to recompile everything if you only change a single file)
-- Your employer/upper management is afraid of "immature" languages, see [here](https://codecs.multimedia.cx/2020/09/why-rust-is-not-a-mature-programming-language/) for a similar opinion
+- Your employer/upper management is afraid of newer languages
   - Rust technically does not have a formal language specification
   - `rustc` is not self-hosted -- it requires bootstrapping
   - Rust has essentially only one complete compiler implementation (`rustc`), though `mrustc` is promising
-  - Rust still doesn't have great assembly support (though the `asm!` macro is almost there)
+  - Inline assembly (`asm!`) is now stabilized (since Rust 1.59), though it is still a low-level niche feature compared to C/C++
   - If you are using `nightly` (the unstable branch of rust), then some things in your code might break whenever rust is updated
     - Though this is less of an issue while using the `stable` branch
 
@@ -135,10 +135,9 @@ governance structure -->
 
 ### IDE Language Support
 
-- [rust-analyzer](https://rust-analyzer.github.io/) is a must-have for beginners who want IDE support
-  - Supports many IDEs/text editors, such as VSCode/VSCodium, NeoVim, Emacs, Sublime Text 3, Eclipse, Kate Text Editor, and more, see [the manual](https://rust-analyzer.github.io/manual.html) for all supported platforms.
-  - Much better than the "official" [VSCode extension](https://github.com/rust-lang/vscode-rust)
-- [IntelliJ Rust](https://www.jetbrains.com/rust/) - for IntelliJ-based IDEs
+- [rust-analyzer](https://rust-analyzer.github.io/) is the official Rust language server and a must-have for IDE support
+  - Supports many IDEs/text editors, such as VSCode/VSCodium, NeoVim, Emacs, Sublime Text, Eclipse, Kate Text Editor, and more, see [the manual](https://rust-analyzer.github.io/manual.html) for all supported platforms.
+- [RustRover](https://www.jetbrains.com/rust/) - JetBrains' dedicated IDE for Rust (plus IntelliJ IDEA Ultimate plugin)
 - [Corrosion](https://github.com/eclipse/corrosion) - for Eclipse-based IDEs
 
 ### Beginner Guides
@@ -180,4 +179,4 @@ governance structure -->
 
 Though I am by no means an expert in Rust, I really appreciate the features of the language. The compile-time checks can be frustrating -- I often call debugging "boxing with the compiler" -- but it is very satisfying to understand what things are determined to be safe and why. It has really helped me to organize my code better and think "is this really a safe thing to do?", even when programming in other languages.
 
-Though I probably wouldn't recommend Rust to an absolute beginner, it is my language of choice in terms of general-purpose programming. Of course, some language are better suited for specific purposes, such as Python for rapid prototyping or C for low-level portability. The number of things you can build with Rust nowadays is massive, ranging from fullstack web dev with [Seed](https://seed-rs.org/) and [Rocket](https://rocket.rs/) to building an operating system such as [Redox](https://www.redox-os.org/) to making Discord bots with [Serenity](https://github.com/serenity-rs/serenity) to creating faster command-line utilities such as [ripgrep](https://github.com/BurntSushi/ripgrep). I truly think that Rust will continue to grow in the coming years and gain a stronger foothold in industry, competing for market share in areas that currently use C++.
+Though I probably wouldn't recommend Rust to an absolute beginner, it is my language of choice in terms of general-purpose programming. Of course, some language are better suited for specific purposes, such as Python for rapid prototyping or C for low-level portability. The number of things you can build with Rust nowadays is massive, ranging from web backends with [Axum](https://github.com/tokio-rs/axum) and [Rocket](https://rocket.rs/) to building an operating system such as [Redox](https://www.redox-os.org/) to making Discord bots with [Serenity](https://github.com/serenity-rs/serenity) to creating faster command-line utilities such as [ripgrep](https://github.com/BurntSushi/ripgrep). I truly think that Rust will continue to grow in the coming years and gain a stronger foothold in industry, competing for market share in areas that currently use C++.

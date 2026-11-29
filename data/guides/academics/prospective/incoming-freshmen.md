@@ -15,7 +15,7 @@ In this guide, we'll try to give a brief rundown of what to consider when choosi
 
 Try to take one class of Computer Science in high school and see if you enjoy it. If you enjoy it, the best thing you can do is take AP Computer Science and get a 4 or 5 on the test - it'll give you a nice level of confidence when coding and should adequately prep you for an introductory course in CS or the next level up (if your school accepts the AP credit).
 
-Our advice - study what you think you'll enjoy or study what you'll enjoy at least a little - there's too many people in this field studying CS purely for the money and getting burnt out by the (rapidly increasing) level of competition in the field. By taking a class in high school, you'll have a better understanding of whether you like it or not. Taking CS 0401 (Intro to Programming) and deciding if it's for you also won't hurt if you're an undecided major.
+Our advice - study what you think you'll enjoy or study what you'll enjoy at least a little - there's too many people in this field studying CS purely for the money and getting burnt out by the (rapidly increasing) level of competition in the field. By taking a class in high school, you'll have a better understanding of whether you like it or not. Taking CMPINF 0401 (Intermediate Programming) and deciding if it's for you also won't hurt if you're an undecided major.
 
 ## Why \_\_\_ CS? Why Pitt CS?
 

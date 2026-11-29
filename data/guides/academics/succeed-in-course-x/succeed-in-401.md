@@ -8,13 +8,13 @@ search_tags: ["401", "CMPINF0401", "Intermediate Programming", "Java"]
 
 Java is a high-level, object-oriented programming language that runs on billions of devices worldwide. Java is used across the industry and easier to learn than many other programming languages, making it a good language to learn and become proficient in.
 
-## Should I Take CMPINF-0401 or CS-007?
+## Should I Take CMPINF-0401 or CS-0007?
 
-This is a common question many students have when deciding if they should skip CS-007 and take CMPINF-0401 directly. Learning Java can be daunting for various reasons, from the verbose syntax to the logic required to construct programs. If you don’t have _any_ experience with Java or other programming languages, I recommend taking CS-007 before CMPINF-0401. CS-007 will provide you with a programming foundation that CMPINF-0401 will build off of. Another viable option is learning programming fundamentals and Java on your own before taking CMPINF-0401. This is a good option, but you will need to put in a reasonable amount of effort outside of the classroom. If you choose this option, try to complete your independent learning _before_ the class starts to be prepared from day one. If you have experience with Java or other programming languages, you should have little to no trouble taking CMPINF-0401 without taking CS-007 beforehand.
+This is a common question many students have when deciding if they should skip CS-0007 and take CMPINF-0401 directly. Learning Java can be daunting for various reasons, from the verbose syntax to the logic required to construct programs. If you don’t have _any_ experience with Java or other programming languages, I recommend taking CS-0007 before CMPINF-0401. CS-0007 will provide you with a programming foundation that CMPINF-0401 will build off of. Another viable option is learning programming fundamentals and Java on your own before taking CMPINF-0401. This is a good option, but you will need to put in a reasonable amount of effort outside of the classroom. If you choose this option, try to complete your independent learning _before_ the class starts to be prepared from day one. If you have experience with Java or other programming languages, you should have little to no trouble taking CMPINF-0401 without taking CS-0007 beforehand.
 
 ## What Does This Course Cover?
 
-- Concepts from CS 007 (Covered During the Beginning of the Course)
+- Concepts from CS 0007 (Covered During the Beginning of the Course)
   - Java Basics – Variables, Operators, Data Types, Compiling and Running Java programs.
   - Console I/O – Reading arguments from the command line when a Java program is run and printing to the terminal.
   - Loops – Code structures that allow for the repeated execution of a block of code until a condition is met. There are two types you should know:

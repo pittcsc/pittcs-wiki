@@ -13,18 +13,15 @@ complete the program. You can learn more about the program [here](https://www.cs
 ## Requirements for Admission
 
 - 96 credits of undergraduate coursework, with 37 credits of CS coursework
-- 11-12 credits in Math/Stat
-- 22 credits of specific CS courses and 18 credits of specific Math/Stat courses (specified below)
 - All general education requirements
-- Maintaining a GPA (grade point achievement) of 3.3 overall and in computer science
+- Maintaining a GPA (grade point average / QPA) of 3.3 overall and in computer science
 - Complete either CS1510 or CS1511 (can be counted for both BS and MS credits)
 
 ## How to Apply
 
-- Talk with senior SCI official/professor and acquire checklist sheet
-- Ensure you meet the checklist requirements
-- Fill out application at [ApplyYourself](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=up-is "ApplyYourself Application")
-- Make sure to acquire to two recommendations for this application
+- Talk with your SCI advisor / senior SCI official and acquire the BS+MS checklist sheet
+- Ensure you meet the checklist requirements (check the current SCI BS+MS page on `sci.pitt.edu` for the GradCAS application portal)
+- Make sure to acquire two recommendations for this application
 
 ## Degree Coursework
 
@@ -56,7 +53,7 @@ complete the program. You can learn more about the program [here](https://www.cs
 
 ## Specific Courses Necessary (Undergrad)
 
-- Core CS Courses: CS 0401, CS 0441, CS 0445, CS 0447, CS 0449
-- Upper-Level CS Courses: CS 1501, CS 1502, CS 1550
-- Upper-Level Elective Courses: Five additional 1000-level courses
-- Math/Stat Courses: MATH 0220, MATH 0230, and either STAT 1000, STAT 1100, STAT 1151
+- Core CS Courses: CMPINF 0401, CS 0441, CS 0445, CS 0447, CS 0449
+- Upper-Level CS Courses: CS 1501, CS 1502, CS 1503
+- Upper-Level Elective Courses: Six additional 1000-level CS courses
+- Math/Stat Courses: MATH 0220 and MATH 0280 (or honors MATH 1180 / 1185)

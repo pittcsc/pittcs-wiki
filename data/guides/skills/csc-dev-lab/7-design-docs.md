@@ -397,7 +397,7 @@ Make a copy of this [Design Doc Template](https://docs.google.com/document/d/1Tg
 - [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) - How Google uses design docs
 - [A guide on how to write TDDs](https://medium.com/@kevinmwita7/a-guide-on-how-to-write-technical-design-documentations-tdds-be818da550c2) - Medium Article
 - [How to Write a Technical Spec](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/) - Stack Overflow's guide
-- **Diagram Tools:** [draw.io](https://draw.io/), [Excalidraw](https://excalidraw.com/), [Mermaid](https://mermaid-js.github.io/)
+- **Diagram Tools:** [draw.io](https://draw.io/), [Excalidraw](https://excalidraw.com/), [Mermaid](https://mermaid.js.org/)
 
 ## Next Steps
 

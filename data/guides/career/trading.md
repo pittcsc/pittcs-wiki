@@ -57,22 +57,21 @@ You do not need to be a finance major to get into a quantitative trading firm - 
 - **Trading**
   - This is the process of being at the forefront of decisions for handling financial instruments such as options, commodities, and futures.
 
-- **Prop/Proprietary Trading Firm**
-  - This is a term given to companies who trade using their own capital. Firms like Citadel or Two Sigma are given money by a set of investors (sometimes public, mostly private), and their purpose as a company is to provide them with consistent returns on the money they are given, while taking a portion of the profits.
-  - Proprietary trading companies, such as Jane Street, SIG, and Optiver handle their own funds, meaning that they don't provide a service to anyone. Their existence is to utilize their trading prowess to earn more money. This generally results in a slightly higher hiring bar for positions that manage those funds.
-
-- **"Algorithmic/Strategic/Quantitative/Automated **\_\_** Engineer"**
-  - Generally, this is used for a position that applies algorithmic knowledge in the writing and development of trading 'strategies', which is a term used for _anything that acts upon an input and produces an output that can be boiled down to a basic decision_. Not all strategies will trade directly (meaning that your code may not interact directly with an exchange, but is still important overall). There are many strategies, for both market making, market taking, and .
+- **Hedge Funds vs. Prop (Proprietary) Trading Firms**
+  - Hedge funds like Citadel LLC or Two Sigma Investments manage money given to them by outside investors (mostly institutional/private), aiming to deliver consistent returns while taking a portion of the profits.
+  - Proprietary trading companies, such as Jane Street, SIG, Optiver, and Citadel Securities, trade using their own capital rather than managing outside client funds.
+- **"Algorithmic/Strategic/Quantitative/Automated \_\_\_\_ Engineer"**
+  - Generally, this is used for a position that applies algorithmic knowledge in the writing and development of trading 'strategies', which is a term used for _anything that acts upon an input and produces an output that can be boiled down to a basic decision_. Not all strategies will trade directly (meaning that your code may not interact directly with an exchange, but is still important overall). There are many strategies for both market making and market taking.
   - An app that takes in financial data and sounds an alarm whenever there is a good deal is an example of a strategy that doesn't rely on market execution.
 
 - **Market Making and Market Taking**
-  - Many trading firms have an obligation set by the SEC to be what's known as _market makers_. This means that the firm is required to give quotes for a buy and a sell price for a certain security (such as a stock, option, or future). The reason they're required to is because the SEC wants markets to be _liquid_, essentially meaning that they want an easy way to go from money to a security. There is a lot of mathematics that is used for producing quotes for the market, as firms need to set prices that others will use but will also remain profitable.
-  - Market taking is the process of participating in the market, meaning that you see a good deal, you want to fulfill that trade.
+  - Many trading firms register with exchanges (such as NYSE, Nasdaq, Cboe, or CME) to act as _market makers_, which carry quoting obligations. This means that the firm is required to continuously quote a buy and a sell price for a certain security (such as a stock, option, or future) so markets stay _liquid_. There is a lot of mathematics used for producing quotes, as firms need to set prices that others will trade against while remaining profitable.
+  - Market taking is the process of participating in the market, meaning that you see a good deal and fulfill that trade.
   - The CME Group has a great explanation and education section for terms like this [here.](https://www.cmegroup.com/education/courses/trading-and-analysis/market-makers-vs-market-takers.html#:~:text=Market%20makers%20generally%20try%20to,in%20the%20current%20last%20price.&text=Market%20takers%20are%20less%20concerned,the%20best%20bid%20or%20offer)
 
 - **Frequency & Latency**
   - When reading about trading firms, you may hear a lot of terms such as "HFT", "MFT", "LFT", and so on. These terms stand for High/Mid/Low Frequency Trading. High frequency trading firms execute huge amounts of orders in an incredibly short amount of time. HFT requires low latency programming, meaning that you need to get from your strategy/order execution to the exchange _extremely quick, and quicker than your rivals_. Read a super entertaining article on this [_here._](https://www.bloomberg.com/news/features/2019-03-08/the-gazillion-dollar-standoff-over-two-high-frequency-trading-towers)
-  - High Frequency Trading isn't necessarily 'better' than other frequencies of trading but it is something you'll hear about more often, simply due to "HFT" being a massive buzzword. Two Sigma and Jane Street, despite being two of the biggest names in the trading industry, are not high frequency trading firms.
+  - High Frequency Trading isn't necessarily 'better' than other frequencies of trading, but it is something you'll hear about more often because "HFT" is a common buzzword. Many top firms (including Two Sigma's hedge fund and Jane Street) aren't purely HFT shops—they span longer horizons alongside low-latency electronic market making (such as Two Sigma Securities).
     In general, latency matters less the less frequent you trade (for example, if you trade once a day, a second or two won't hurt you in the long run). If you're interested in low level or FPGA programming, this field has plenty of need for you.
 
 ## Trading vs Technology at a Trading Firm
