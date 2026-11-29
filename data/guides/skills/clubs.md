@@ -28,7 +28,7 @@ CSC's programs include:
 
 - Zero to Offer
   - Seminar series dedicated to helping students of all backgrounds accelerate their tech careers
-  - Personal guidance, resume reviews, mock interviews, networking opportunities, and certification are all provided!
+  - Personal guidance, resume reviews, mock interviews, and networking opportunities are all provided!
 - Mentorship
   - Looking for a helping hand? Pitt CSC's mentorship program pairs distinguished upperclassmen with underclassmen looking for any kind of advice.
   - Past mentees have looked for advice relating to:
@@ -44,9 +44,8 @@ CSC's programs include:
 - Corporate & Alumni Networking Events
   - Network with tech giants & awesome alumni through CSC networking meet and greets, tech talks, and company site visits!
   - Some past company partners include:
-    - Argo AI
     - Google
-    - Facebook
+    - Meta
 
 Interested? Check out Pitt CSC's website [here](https://pittcsc.org/) for more information!
 

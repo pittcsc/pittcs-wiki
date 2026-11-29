@@ -344,4 +344,4 @@ Example: `nitpick: This variable name could be more descriptive`
 - Set up branch protection on your main branch requiring PR reviews
 - Create a PR template for your Dev Lab project
 - Review the next PR from your teammate using the checklist in this guide
-- Read [DevLab 6: Writing Design Docs](/guides/skills/csc-dev-lab/6-design-docs) for planning larger features
+- Read [DevLab 7: Writing Design Docs](/guides/skills/csc-dev-lab/7-design-docs) for planning larger features

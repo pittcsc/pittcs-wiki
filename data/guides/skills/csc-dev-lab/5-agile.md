@@ -197,6 +197,6 @@ The goal is to work iteratively and communicate well, not to follow a process pe
 
 ## Next Steps
 
-- Read [DevLab 5: Code Review Best Practices](/guides/skills/csc-dev-lab/5-code-review) to learn how to review each other's work
+- Read [DevLab 6: Code Review Best Practices](/guides/skills/csc-dev-lab/6-code-review) to learn how to review each other's work
 - Set up your project board on [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 - Schedule your first sprint planning session

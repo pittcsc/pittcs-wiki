@@ -404,4 +404,4 @@ Make a copy of this [Design Doc Template](https://docs.google.com/document/d/1Tg
 - Create a design doc template for your Dev Lab project
 - Write a design doc for your next major feature
 - Share it with your team and get feedback
-- Read [DevLab 7: Team Workflows](/guides/skills/csc-dev-lab/7-team-workflows) for managing communication and meetings
+- Read [DevLab 8: When to Use AI](/guides/skills/csc-dev-lab/8-when-to-use-ai) for guidance on using AI tools without skipping core engineering skills

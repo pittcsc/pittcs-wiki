@@ -1,10 +1,5 @@
 import { HeadingType } from "./WikiArticle"
 
-const truncate = (word: string) => {
-  if (word.length > 28) return word.substring(0, 18) + "..."
-  return word
-}
-
 // Create URL-safe slugs that match rehypeSlug behavior
 const createSlug = (text: string) => {
   return text
@@ -30,15 +25,15 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
         return (
           <li
             key={i}
-            className={`font-bold toc-heading-depth-${heading.depth} ${
+            className={`toc-heading-depth-${heading.depth} ${
               isSectionHeader ? "sidebar-section-header" : ""
             } ${isSubsection ? "sidebar-subsection" : ""}`}
           >
             <a
-              className={`sidebar-nav-link ${isSectionHeader ? "" : ""}`}
+              className="sidebar-nav-link block leading-snug break-words"
               href={"#" + createSlug(heading.value)}
             >
-              {truncate(heading.value)}
+              {heading.value}
             </a>
           </li>
         )

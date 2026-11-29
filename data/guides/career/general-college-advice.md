@@ -122,7 +122,7 @@ We have an [extensive guide](https://pittcs.wiki/career/career-fair/) on going t
 
 People who want top job offers usually end up applying to every position they find. If you're successful at the career fair and don't want to work at a top company yet, then you don't need to try as hard, but it is a very insightful experience regardless!
 
-From 2020-present, CSC runs the internet's [most popular internship job board](https://github.com/pittcsc/Summer2024-Internships). Try to apply to as many companies there as possible. People often apply to several hundred postings!
+From 2020-present, PittCSC and Simplify run the internet's [most popular internship job board](https://github.com/SimplifyJobs). Try to apply to as many companies there as possible. People often apply to several hundred postings!
 
 #### TA/Peer Tutor/Research
 
