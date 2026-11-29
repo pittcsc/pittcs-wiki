@@ -104,8 +104,12 @@ function markdownResponse(content: string) {
 }
 
 export async function GET(request: NextRequest) {
-  const { searchParams } = new URL(request.url)
-  const rawPath = (searchParams.get("path") || "/").trim()
+  const { pathname, searchParams } = new URL(request.url)
+  const rawPath = (
+    searchParams.get("path") ||
+    request.headers.get("x-wiki-md-path") ||
+    (pathname !== "/api/markdown" ? pathname : "/")
+  ).trim()
   const cleanPath = rawPath.replace(/\.md$/i, "").replace(/^\/+|\/+$/g, "")
 
   if (!cleanPath || cleanPath === "index") {

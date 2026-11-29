@@ -23,10 +23,16 @@ export function middleware(request: NextRequest) {
         return NextResponse.rewrite(new URL("/404", request.url))
       }
     }
+    const requestHeaders = new Headers(request.headers)
+    requestHeaders.set("x-wiki-md-path", clean)
     const url = request.nextUrl.clone()
     url.pathname = "/api/markdown"
     url.search = `?path=${encodeURIComponent(clean)}`
-    return NextResponse.rewrite(url)
+    return NextResponse.rewrite(url, {
+      request: {
+        headers: requestHeaders,
+      },
+    })
   }
 
   // Check that a class page we route to is valid
