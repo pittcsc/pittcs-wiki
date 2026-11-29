@@ -24,30 +24,26 @@ However, that doesn't mean you shouldn't join other non-CS related organizations
 
 Pitt Computer Science Club (or CSC for short) is Pitt's largest CS student organization on campus. Open to all majors, CSC hosts a wide variety of events and programs for their members to advance their careers, develop their programming skills, and join Pitt's CS community.
 
-CSC's programs include:
+CSC's programs evolve as each year's officer team tries new things. Some notable examples include:
 
 - Zero to Offer
-  - Seminar series dedicated to helping students of all backgrounds accelerate their tech careers
-  - Personal guidance, resume reviews, mock interviews, and networking opportunities are all provided!
-- Mentorship
-  - Looking for a helping hand? Pitt CSC's mentorship program pairs distinguished upperclassmen with underclassmen looking for any kind of advice.
-  - Past mentees have looked for advice relating to:
-    - Courses and Scheduling
-    - Professional Career Development
-    - Adjusting to College
-- Programming Projects + Hackathons
-  - CSC runs a wide variety of programming events and competitions, such as a month-long project competition called CSC Hacks!
-  - [This wiki](https://github.com/PittCSWiki/pittcswiki), [Pitt API](https://github.com/Pitt-CSC/PittAPI), and [Panther View](https://github.com/Pitt-CSC/PantherView) were all built by CSC members!
-- Branches
-  - Connect with a community of students interested in similar areas of technology to share resources and grow your skills! Some current branches include web development, iOS/Swift development, game development, and financial technology.
-  - Not finding a branch you're looking for? Start your own!
-- Corporate & Alumni Networking Events
-  - Network with tech giants & awesome alumni through CSC networking meet and greets, tech talks, and company site visits!
-  - Some past company partners include:
-    - Google
-    - Meta
+  - Student-run fall workshop series covering resumes, recruiting, and interviews for landing your first tech internship
+  - Includes personal guidance, resume reviews, mock interviews, and networking opportunities
+- Foundry
+  - A smaller community for consistent builders focused on interview practice, project work, presentations, and peer accountability
+- Dev Lab & Consulting
+  - [CSC Dev Lab](/guides/skills/csc-dev-lab/0-what-is-csc-dev-lab) lets you pitch or join a semester-long project team practicing Git, PR reviews, testing, and deployments
+  - Consulting pairs small semester-long engineering teams with partner companies to build and ship real software
+- Hackathons & Projects
+  - [CSC Hacks](https://pittcsc.org/initiatives/csc-hacks/) (our 48-hour internal hackathon) and [SteelHacks](https://steelhacks.org) (Pitt's free annual hackathon hosted by CSC and SCI)
+  - [This wiki](https://github.com/pittcsc/pittcs-wiki), [Pitt API](https://github.com/pittcsc/PittAPI), and [Panther View](https://github.com/pittcsc/PantherView) were all built by CSC members!
+- Bit/Byte Mentorship
+  - Pairs underclassmen with Pitt CS upperclassmen for class advice, resume help, and a friendly face in the club
+- Corporate, Alumni & Social Events
+  - Tech talks, site visits (Google, Duolingo, Aurora), Fireside Chats with alumni and founders, and social events like Jeopardy nights and the Tech Club Formal
+  - Past company partners include Google, Meta, and many others
 
-Interested? Check out Pitt CSC's website [here](https://pittcsc.org/) for more information!
+Plus more—check out [pittcsc.org/initiatives](https://pittcsc.org/initiatives/) and [pittcsc.org](https://pittcsc.org/) for the full current lineup!
 
 ## Women in Computer Science (WiCS)
 
