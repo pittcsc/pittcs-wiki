@@ -25,6 +25,7 @@ export async function GET() {
     "## Discovery & Search",
     `- [Sitemap](${BASE_URL}/sitemap.xml): Full XML sitemap of all guides and courses.`,
     `- [Agent Search Endpoint](${BASE_URL}/.well-known/search?q=example): Search wiki markdown chunks and courses by keyword.`,
+    `- Raw Markdown: Append \`.md\` to any guide or course URL (for example, ${BASE_URL}/guides/career/job-success.md).`,
     `- [Course Explorer](${BASE_URL}/courses): Browse University of Pittsburgh CS/SCI courses, prerequisites, and syllabi.`,
     `- [Syllabi Library](${BASE_URL}/courses/syllabi): Collected Pitt CS course syllabi.`,
     "",
