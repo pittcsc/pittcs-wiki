@@ -11,6 +11,16 @@ const nextConfig = {
       },
     ]
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          source: "/:path*.md",
+          destination: "/api/markdown?path=/:path*",
+        },
+      ],
+    }
+  },
   webpack: (config) => {
     config.module.rules.push({
       test: /\.md$/,
