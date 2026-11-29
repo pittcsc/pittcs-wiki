@@ -36,7 +36,9 @@ function splitMarkdownIntoChunks(
 ): { section: string; markdown: string }[] {
   const endOfFrontmatter = rawContent.indexOf("---", 3)
   const body =
-    endOfFrontmatter !== -1 ? rawContent.slice(endOfFrontmatter + 3).trim() : rawContent.trim()
+    endOfFrontmatter !== -1
+      ? rawContent.slice(endOfFrontmatter + 3).trim()
+      : rawContent.trim()
 
   const lines = body.split("\n")
   const chunks: { section: string; markdown: string }[] = []
@@ -83,7 +85,10 @@ function scoreText(terms: string[], text: string, weight: number): number {
   return score
 }
 
-async function runSearch(query: string, limit: number): Promise<SearchChunkResult[]> {
+async function runSearch(
+  query: string,
+  limit: number
+): Promise<SearchChunkResult[]> {
   const normalized = query.trim().toLowerCase()
   const terms = normalized.split(/\s+/).filter(Boolean)
   if (terms.length === 0) return []
@@ -113,7 +118,11 @@ async function runSearch(query: string, limit: number): Promise<SearchChunkResul
         scoreText(terms, (fm.search_tags || []).join(" "), 3)
 
       const chunks = splitMarkdownIntoChunks(raw)
-      let bestChunk: { section: string; markdown: string; score: number } | null = null
+      let bestChunk: {
+        section: string
+        markdown: string
+        score: number
+      } | null = null
 
       for (const chunk of chunks) {
         const chunkScore =
@@ -173,12 +182,15 @@ export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url)
   const query = searchParams.get("q") || searchParams.get("query") || ""
   const rawLimit = Number(searchParams.get("limit") || "10")
-  const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(rawLimit, 1), 25) : 10
+  const limit = Number.isFinite(rawLimit)
+    ? Math.min(Math.max(rawLimit, 1), 25)
+    : 10
 
   if (!query.trim()) {
     return NextResponse.json(
       {
-        error: "Missing required query parameter 'q'. Example: /.well-known/search?q=zero+to+offer",
+        error:
+          "Missing required query parameter 'q'. Example: /.well-known/search?q=zero+to+offer",
       },
       { status: 400 }
     )
@@ -198,9 +210,16 @@ export async function GET(request: NextRequest) {
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json()
-    const query = typeof body?.query === "string" ? body.query : typeof body?.q === "string" ? body.q : ""
+    const query =
+      typeof body?.query === "string"
+        ? body.query
+        : typeof body?.q === "string"
+          ? body.q
+          : ""
     const rawLimit = Number(body?.limit ?? 10)
-    const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(rawLimit, 1), 25) : 10
+    const limit = Number.isFinite(rawLimit)
+      ? Math.min(Math.max(rawLimit, 1), 25)
+      : 10
 
     if (!query.trim()) {
       return NextResponse.json(
@@ -210,7 +229,11 @@ export async function POST(request: NextRequest) {
     }
 
     const results = await runSearch(query, limit)
-    return NextResponse.json({ query: query.trim(), count: results.length, results })
+    return NextResponse.json({
+      query: query.trim(),
+      count: results.length,
+      results,
+    })
   } catch {
     return NextResponse.json({ error: "Invalid JSON body." }, { status: 400 })
   }
