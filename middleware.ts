@@ -15,7 +15,9 @@ const checkIfValidPage = (id: string) => {
 export function middleware(request: NextRequest) {
   // Check that a class page we route to is valid
   if (request.nextUrl.pathname.startsWith("/courses/")) {
-    if (!checkIfValidPage(request.nextUrl.pathname.split("/")[2])) {
+    const rawSlug = request.nextUrl.pathname.split("/")[2]
+    const slug = rawSlug.endsWith(".md") ? rawSlug.slice(0, -3) : rawSlug
+    if (!checkIfValidPage(slug)) {
       return NextResponse.rewrite(new URL("/404", request.url))
     }
   }
