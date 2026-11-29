@@ -43,7 +43,7 @@ CSC's programs evolve as each year's officer team tries new things. Some notable
   - Tech talks, site visits (Google, Duolingo, Aurora), Fireside Chats with alumni and founders, and social events like Jeopardy nights and the Tech Club Formal
   - Past company partners include Google, Meta, and many others
 
-Plus more—check out [pittcsc.org/initiatives](https://pittcsc.org/initiatives/) and [pittcsc.org](https://pittcsc.org/) for the full current lineup!
+Plus more! Check out [pittcsc.org/initiatives](https://pittcsc.org/initiatives/) and [pittcsc.org](https://pittcsc.org/) for the full current lineup.
 
 ## Women in Computer Science (WiCS)
 

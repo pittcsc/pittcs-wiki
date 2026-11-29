@@ -71,7 +71,7 @@ You do not need to be a finance major to get into a quantitative trading firm - 
 
 - **Frequency & Latency**
   - When reading about trading firms, you may hear a lot of terms such as "HFT", "MFT", "LFT", and so on. These terms stand for High/Mid/Low Frequency Trading. High frequency trading firms execute huge amounts of orders in an incredibly short amount of time. HFT requires low latency programming, meaning that you need to get from your strategy/order execution to the exchange _extremely quick, and quicker than your rivals_. Read a super entertaining article on this [_here._](https://www.bloomberg.com/news/features/2019-03-08/the-gazillion-dollar-standoff-over-two-high-frequency-trading-towers)
-  - High Frequency Trading isn't necessarily 'better' than other frequencies of trading, but it is something you'll hear about more often because "HFT" is a common buzzword. Many top firms (including Two Sigma's hedge fund and Jane Street) aren't purely HFT shops—they span longer horizons alongside low-latency electronic market making (such as Two Sigma Securities).
+  - High Frequency Trading isn't necessarily 'better' than other frequencies of trading, but it is something you'll hear about more often because "HFT" is a common buzzword. Many top firms (including Two Sigma's hedge fund and Jane Street) aren't purely HFT shops: they span longer horizons alongside low-latency electronic market making (such as Two Sigma Securities).
     In general, latency matters less the less frequent you trade (for example, if you trade once a day, a second or two won't hurt you in the long run). If you're interested in low level or FPGA programming, this field has plenty of need for you.
 
 ## Trading vs Technology at a Trading Firm
