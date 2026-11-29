@@ -25,12 +25,12 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
         return (
           <li
             key={i}
-            className={`toc-heading-depth-${heading.depth} ${
+            className={`max-w-full toc-heading-depth-${heading.depth} ${
               isSectionHeader ? "sidebar-section-header" : ""
             } ${isSubsection ? "sidebar-subsection" : ""}`}
           >
             <a
-              className="sidebar-nav-link block leading-snug break-words"
+              className="sidebar-nav-link block max-w-full whitespace-normal leading-snug break-words"
               href={"#" + createSlug(heading.value)}
             >
               {heading.value}

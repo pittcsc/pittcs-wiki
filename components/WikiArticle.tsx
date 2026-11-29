@@ -55,7 +55,12 @@ const WikiArticle = ({
 
   const headingsArray: HeadingType[] = hashLines.map((line) => {
     const depth = line.lastIndexOf("#") + 1 // Count the number of '#' characters
-    let value = line.trim().replaceAll("#", "").replaceAll("*", "")
+    let value = line
+      .trim()
+      .replaceAll("#", "")
+      .replaceAll("*", "")
+      .replace(/(^|\s)_+|_+(\s|[?!.,:;]|$)/g, "$1$2")
+      .trim()
     return {
       depth: depth,
       value: value,
