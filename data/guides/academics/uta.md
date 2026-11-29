@@ -19,8 +19,7 @@ Have you gotten an A in a CS class? Do you want to get better at explaining tech
 
 ## What is the difference between a UTA and a Peer Tutor?
 
-Whereas a UTA is more specialized in a particular class, and closer in communication with a specific professor, a Peer Tutor is open to offer help to any student who stumbles into the CRC.
-Whereas a UTA is more specialized in a particular class, and closer in communication with a specific professor, a Peer Tutor offers schedules tutoring sessions that students can then book.
+Whereas a UTA is more specialized in a particular class, and closer in communication with a specific professor, a Peer Tutor offers scheduled tutoring sessions that students can book.
 
 ## What do I need to apply as a UTA?
 
@@ -60,7 +59,6 @@ I always believe that the amount you need to prepare is conditional on the diffi
 
 ## How reachable should I be?
 
-You should try to be as reachable as possible. You don’t need to dedicate an immense amount of time to being a TA, but you should try to be as active as possible. Students understand that as a TA, you have to balance schoolwork on top of your duties as a TA. If a student sends you an email with a question, try to answer it within a couple hours. Additionally, try to set up a Discord Server or some method of communication where students can communicate with each other, and you can monitor their whereabouts. Oftentimes, when a student has a question about a concept or code, by answering it in a shared Discord Channel, it may help answer another student’s question.
 You should try to be as reachable as possible. You don't need to dedicate an immense amount of time to being a TA, but you should try to be as active as possible. Students understand that as a TA, you have to balance schoolwork on top of your duties as a TA. If a student sends you an email with a question, try to answer it within a couple hours.
 
 Most communication happens through Canvas and email - stay active on both! Some classes also use Discord servers or other platforms as an additional way for students to communicate with each other and ask questions. If your class uses one of these, try to monitor it when you can. Oftentimes, when a student has a question about a concept or code, by answering it publicly, it may help answer another student's question too.

@@ -335,7 +335,6 @@ Example: `nitpick: This variable name could be more descriptive`
 
 - [Google's Code Review Developer Guide](https://google.github.io/eng-practices/review/) - Comprehensive guide
 - [How to Make Your Code Reviewer Fall in Love with You](https://mtlynch.io/code-review-love/) - Practical PR tips
-- [The Art of Giving and Receiving Code Reviews Gracefully](https://www.alexandra-hill.com/2018/06/25/the-art-of-giving-and-receiving-code-reviews/) - The human side
 - [How to Write the Perfect Pull Request](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/) - GitHub's advice
 - [Conventional Comments](https://conventionalcomments.org/) - Structured comment format
 
@@ -344,4 +343,4 @@ Example: `nitpick: This variable name could be more descriptive`
 - Set up branch protection on your main branch requiring PR reviews
 - Create a PR template for your Dev Lab project
 - Review the next PR from your teammate using the checklist in this guide
-- Read [DevLab 6: Writing Design Docs](/guides/skills/csc-dev-lab/6-design-docs) for planning larger features
+- Read [DevLab 7: Writing Design Docs](/guides/skills/csc-dev-lab/7-design-docs) for planning larger features

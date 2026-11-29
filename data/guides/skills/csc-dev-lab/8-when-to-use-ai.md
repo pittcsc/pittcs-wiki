@@ -201,8 +201,8 @@ If you're not sure whether using AI for a specific task is appropriate, ask your
 ## Next Steps
 
 - Check out [DevLab 3: Writing Clean Code](/guides/skills/csc-dev-lab/3-clean-code): learn what good code looks like so you can evaluate AI output later
-- Read [DevLab 4: Agile & Project Management](/guides/skills/csc-dev-lab/4-agile): understand how to break down problems so you can solve them yourself
-- Review [DevLab 5: Code Review Best Practices](/guides/skills/csc-dev-lab/5-code-review): practice explaining code in reviews to build the skills you need
+- Read [DevLab 5: Agile & Project Management](/guides/skills/csc-dev-lab/5-agile): understand how to break down problems so you can solve them yourself
+- Review [DevLab 6: Code Review Best Practices](/guides/skills/csc-dev-lab/6-code-review): practice explaining code in reviews to build the skills you need
 
 ---
 

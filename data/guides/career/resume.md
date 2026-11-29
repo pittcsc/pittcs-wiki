@@ -60,7 +60,7 @@ Make sure you are contactable! Use professional email names (like john.doe@gmail
 
 The importance of the Education section of a resume really varies with the stage of your career. As a college student, it should be one of your first items on the resume. As your career progresses, your education becomes less important in favor of your professional experience.
 
-In general, your education details should consist of: College, Graduation Year, Major, GPA, Relevant Coursework, [Study Abroad](/academics/study-abroad), Academic awards, and extracurricular activities.
+In general, your education details should consist of: College, Graduation Year, Major, GPA, Relevant Coursework, [Study Abroad](/guides/academics/study-abroad), Academic awards, and extracurricular activities.
 
 As a college student expect this section to be pretty comprehensive. However, as a full time professional, the education should be much more succinct.
 
@@ -93,7 +93,7 @@ When putting Projects on your resume, follow these guidelines:
 - Limit the use of technical jargon. You want your recruiter to be able to have a clear understanding of what you did!
 - Put information that you can readily talk and answer questions about. Anything on your resume is fair game so you don't want to be caught off guard because you were lying.
 
-Curious about how to start a project? [Consult our Projects guide to learn more!](/skills/getting-started-with-x/projects/)
+Curious about how to start a project? [Consult our Projects guide to learn more!](/guides/skills/getting-started-with-x/projects)
 
 ### Skills Section
 

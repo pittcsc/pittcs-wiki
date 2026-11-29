@@ -53,7 +53,7 @@ First things first, let's go over the most commonly used Capstone course.
 
 _Minor note - this assumes you're trying to get a **SUMMER** internship approved. If you're trying to get a mid-semester internship approved, the steps will be similar except for when you enroll in the CS 1900 course - talk to your advisor for any clarification you need_.
 
-**In order to qualify as eligible to enroll in the CS 1900 Capstone Course, you must be a declared CS major - this requires you to have a C or better in all 0400-level classes - CS 0401, CS 0441, CS 0445, CS 0447, and CS 0449. Additionally, you'll need to have Junior academic standing (at least 60 credits completed).**
+**In order to qualify as eligible to enroll in the CS 1900 Capstone Course, you must be a declared CS major - this requires you to have a C or better in all core classes (CMPINF 0401, CS 0441, CS 0445, CS 0447, CS 0449, and CS 1501). Additionally, you'll need to have Junior academic standing (at least 60 credits completed).**
 
 Here's the description of what kind of position qualifies as eligible for CS 1900.
 
@@ -78,7 +78,7 @@ The entire faculty mentor part of this process is a pretty outdated rule that is
 
 You said you loved forms and bureaucracy earlier, right? Awesome!
 
-Once you get everything there done, then Emily Bennett, the Director of Experiential Learning at the SCI, will send you an email with the go-ahead to apply for a permission number for CS 1900.
+Once you get everything there done, Emily Bennett, SCI's Manager of Experiential Learning, will send you an email with the go-ahead to apply for a permission number for CS 1900 (note that `CS 1900` / `CS 1950` experience approvals are now routed through Handshake as well).
 
 Screenshot this email, convert that screenshot to PDF (there are sites online that do this for you), and attach it to a permission number request form that you can create [_here_](https://courses.sci.pitt.edu/permission). Log in with the same credentials you use to sign into MyPitt.
 
@@ -110,7 +110,7 @@ _Important note - for the CS major (SCI), you're expected to do 2 rotations of t
 
 This one's certainly more reasonable. You do research with a CS faculty member, and all you need to fill out the CS 1950 Learning Agreement form.
 
-Where's that form? Good question, it's not online, and as of the time of this article, the SCI office where you can get the form is closed due to COVID-19.
+Where's that form? Check with your faculty advisor or SCI advising (and check Handshake's Experiences workflow) for the current CS 1950 Learning Agreement form.
 
 Thanks to a helpful Pitt CSC member, Avi Glozman, we have a digital + fillable version of the form available for you [HERE](https://drive.google.com/file/d/1TOjq1xK27TLPqedb2r-NwEroCjuHHm1L/view?usp=sharing).
 
@@ -126,7 +126,7 @@ You'll get a permission number via email, and you can then register for the CS 1
 
 This is by far the easiest process to sign up for a Capstone.
 
-1. Be a declared CS major (CS 0401, CS 0441, CS 0445, CS 0447, and CS 0449 completed with a C or better + academic declaration of major made (talk to your advisor for this one)).
+1. Be a declared CS major (CMPINF 0401, CS 0441, CS 0445, CS 0447, and CS 0449 completed with a C or better + academic declaration of major made (talk to your advisor for this one)).
 
 2. Have a Junior+ standing (60+ credits completed)
 

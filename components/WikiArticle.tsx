@@ -40,12 +40,28 @@ const WikiArticle = ({
 
   const lines = relevantContent.split("\n")
 
-  // Filter lines that start with '#'
-  const hashLines = lines.filter((line) => line.trim().startsWith("#"))
+  // Filter lines that start with '#' outside fenced code blocks
+  const hashLines: string[] = []
+  let inCodeBlock = false
+  for (const line of lines) {
+    if (line.trim().startsWith("```")) {
+      inCodeBlock = !inCodeBlock
+      continue
+    }
+    if (!inCodeBlock && line.trim().startsWith("#")) {
+      hashLines.push(line)
+    }
+  }
 
   const headingsArray: HeadingType[] = hashLines.map((line) => {
     const depth = line.lastIndexOf("#") + 1 // Count the number of '#' characters
-    let value = line.trim().replaceAll("#", "").replaceAll("*", "")
+    let value = line
+      .trim()
+      .replace(/<!--[\s\S]*?-->/g, "")
+      .replaceAll("#", "")
+      .replaceAll("*", "")
+      .replace(/(^|\s)_+|_+(\s|[?!.,:;]|$)/g, "$1$2")
+      .trim()
     return {
       depth: depth,
       value: value,

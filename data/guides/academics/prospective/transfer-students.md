@@ -6,7 +6,7 @@ related:
   ["Guide for Incoming Freshmen", "/academics/prospective/incoming-freshmen"]
 ---
 
-The goal of this article is to give transfer students (or those considering starting at a community college before transferring to Pitt) and idea of the challenges they might face. This will be mostly angled towards those who are set on Pitt CS (although some of the advice is applicable to all transfer students), if you are considering the Pitt CS program I'd recommend you read the [guide for incoming freshmen](/academics/prospective/incoming-freshmen), specifically the "Why Pitt CS" section.
+The goal of this article is to give transfer students (or those considering starting at a community college before transferring to Pitt) and idea of the challenges they might face. This will be mostly angled towards those who are set on Pitt CS (although some of the advice is applicable to all transfer students), if you are considering the Pitt CS program I'd recommend you read the [guide for incoming freshmen](/guides/academics/prospective/incoming-freshmen), specifically the "Why Pitt CS" section.
 
 ## My Story
 

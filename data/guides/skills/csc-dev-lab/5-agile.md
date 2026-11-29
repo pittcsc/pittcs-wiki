@@ -122,7 +122,7 @@ The main principle is to **limit work in progress (WIP)**—don't start too many
 
 - "We spent too much time in meetings—let's combine sprint planning and backlog grooming."
 - "The build kept breaking because we weren't running tests locally first—let's set up pre-commit hooks."
-- "Great job unblocking each other quickly on Slack—keep it up!"
+- "Great job unblocking each other quickly on Discord, keep it up!"
 
 **For Dev Lab:** 15-20 minutes after your sprint review. Keep it simple: what worked, what didn't, one thing to change.
 
@@ -197,6 +197,6 @@ The goal is to work iteratively and communicate well, not to follow a process pe
 
 ## Next Steps
 
-- Read [DevLab 5: Code Review Best Practices](/guides/skills/csc-dev-lab/5-code-review) to learn how to review each other's work
+- Read [DevLab 6: Code Review Best Practices](/guides/skills/csc-dev-lab/6-code-review) to learn how to review each other's work
 - Set up your project board on [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 - Schedule your first sprint planning session

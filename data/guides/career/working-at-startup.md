@@ -263,7 +263,7 @@ Before committing, evaluate these factors:
 - **Lean Startup** by Eric Ries - Classic book on startup methodology
 - **The Hard Thing About Hard Things** by Ben Horowitz - Founders' perspective on challenges
 - **Crunchbase News** - Industry news and funding announcements
-- **Startup podcasts** - How I Built This, The Podium, etc.
+- **Startup podcasts** - How I Built This, The Pitch, etc.
 
 ### Pitt Resources
 
@@ -274,7 +274,7 @@ Before committing, evaluate these factors:
 
 ### Networking
 
-- **Startup events in Pittsburgh** - AlliancePittsburgh, TechCrunch Disrupt, local pitch competitions
+- **Startup events in Pittsburgh** - Innovation Works / AlphaLab, Ascender, Pittsburgh Technology Council events, and local pitch competitions
 - **Meetup.com** - Find local startup and tech groups
 - **Twitter/X** - Follow founders, VCs, and startup communities
 

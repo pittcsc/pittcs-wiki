@@ -14,7 +14,7 @@ As a game developer, you can choose from a variety of different layers of abstra
 
 1. **Starting at the graphics API level** by using something like [OpenGL](https://en.wikipedia.org/wiki/OpenGL) and building an engine on top of it. This is a great way to learn about low-level graphics, and it also allows you much more freedom with how your engine works. This lower-level control allows game engines to be much more specialized and optimized for their particular purpose.
 2. **Starting at the game framework / library level** by using something like [raylib](https://www.raylib.com/) (C++), [MonoGame](https://www.monogame.net/) (C#, Stardew Valley and Terraria used this), [lwjgl](https://www.lwjgl.org/) (Java, Minecraft used this). Libraries and frameworks like these abstract away most of the low-level details of interfacing with the Graphics Processing Unit (GPU) and other components, essentially providing you with the ability to draw to the screen and play sounds, leaving the rest of the engine up to you. If it is a framework, this functionality is often accompanied by a built-in [game-loop](https://gamedevelopment.tutsplus.com/articles/gamedev-glossary-what-is-the-game-loop--gamedev-2469), which handles the various timings required to run the game smoothly, leaving you with the job of just creating all of the game-related logic. Game libraries and frameworks are often a great way to have high control over your game engine, while leaving out some of the more complicated low-level details.
-3. **Starting at the game engine / development platform level** by using something like [Unity](www.unity.com) (freemium, closed-source), [Unreal Engine](www.unrealengine.com) (freemium, restricted open source), or [Godot](https://godotengine.org/) (free and open source). These are tools intended to maximize development velocity by providing you with a fully-functional and often feature-rich game engine and abstracting away most of the low-level details. There is still room for programming here in the form of scripting the behavior of the game within the engine. This is a good place to start if you are serious about game development and intend to actually release a game (especially because tools like these often have support for shipping to many different devices), or when developer velocity is otherwise more important than learning the low-level tech of game development. Many well-known games are made using these tools:
+3. **Starting at the game engine / development platform level** by using something like [Unity](https://unity.com/) (freemium, closed-source), [Unreal Engine](https://www.unrealengine.com/) (source-available, royalty-based commercial license), or [Godot](https://godotengine.org/) (free and open source). These are tools intended to maximize development velocity by providing you with a fully-functional and often feature-rich game engine and abstracting away most of the low-level details. There is still room for programming here in the form of scripting the behavior of the game within the engine. This is a good place to start if you are serious about game development and intend to actually release a game (especially because tools like these often have support for shipping to many different devices), or when developer velocity is otherwise more important than learning the low-level tech of game development. Many well-known games are made using these tools:
    - **Unity:** Hollow Knight, Cuphead, Rust, Stranded Deep, Hearthstone, Cities: Skylines
    - **Unreal Engine:** Fortnite, Ark, Biomutant, Yoshi’s Crafted World, Street Fighter V, Borderlands 3
 
@@ -55,7 +55,7 @@ For games that are intended to be sold, they may also require a **publisher** to
 
 - [Open Game Art](https://opengameart.org/) has free 2D, 3D, and audio assets for use in games
 - [Brackeys’ website](https://brackeys.com/) has completely free 2D and 3D assets you can use anywhere
-- [Epic Game Store](https://www.epicgames.com/store/en-US/) gives you access to Unreal Engine 5 in ~~early access~~ which has 15,000+ free assets to use in addition to the Unreal Engine Asset Store
+- [Epic Games / Fab](https://www.fab.com/) is Unreal Engine's asset marketplace (replacing the older Unreal Engine Marketplace) with thousands of free and paid 3D/2D assets alongside the [Epic Games Launcher](https://www.unrealengine.com/) for Unreal Engine 5.
 - [Unity Asset Store](https://assetstore.unity.com/) is another plethora of game dev assets including scripts
 
 > _Unreal Engine 5 was released from Beta April 5, 2022_
@@ -69,7 +69,7 @@ For games that are intended to be sold, they may also require a **publisher** to
 
 ### Networking
 
-- [Photon Engine](https://www.photonengine.com/) is an awesome and free place to host your multiplayer servers
+- [Photon Engine](https://www.photonengine.com/) is a multiplayer networking/relay service with a free tier (up to 20 concurrent users) for getting started.
 
 ### Music
 

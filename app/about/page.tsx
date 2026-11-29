@@ -27,7 +27,11 @@ export default function AboutPage() {
           <Link href="/feedback">filling out this form!</Link> If you are
           interested in the technical details of the wiki, everything is open
           source and documented on{" "}
-          <a href="https://github.com/pittcsc/pittcs-wiki" target="_none">
+          <a
+            href="https://github.com/pittcsc/pittcs-wiki"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             the GitHub repo!
           </a>
         </p>
@@ -35,7 +39,7 @@ export default function AboutPage() {
         <p>Hope its helpful.</p>
         <i>Created by: The 2019 Pitt CSC Officers</i>
         <p></p>
-        <i>Updated by: The 2025 Pitt CSC Officers</i>
+        <i>Updated by: The PittCSC Officers</i>
       </div>
     </>
   )

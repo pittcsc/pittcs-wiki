@@ -44,7 +44,7 @@ You are required to take this course as part of the computer science degree.
 
 **Matrices and Linear Algebra**
 [MATH0280](https://catalog.upp.pitt.edu/preview_course_nopop.php?catoid=5&coid=6923): The principal topics which this course will cover include vectors, matrices, determinants, linear transformations, eigenvalues and eigenvectors, and selected applications.
-You are required to take this course as part of the computer science degree.
+You are required to take this course (or its honors version, MATH 1180 / MATH 1185) as part of the computer science degree.
 
 **Probability Theory and Mathematical Statistics**:
 [STAT1151](https://catalog.upp.pitt.edu/preview_course_nopop.php?catoid=210&coid=1097490): This course presents at both a theoretical and applied level the basic probability concepts required for statistical inference. Topics include set theory and basic probability, independence and Bayes’ theorem, discrete random variables and their distributions—Bernoulli, Binomial, Poisson, and geometric, continuous random variables and their distributions—uniform, exponential, gamma, beta, and normal, transformation of random variables, moment and moment generating functions, multivariate discrete distribution, marginal and conditional distribution and independent variables.
@@ -83,9 +83,9 @@ We have coursework in the following:
 [Computer Vision](https://courses.sci.pitt.edu/courses/view/CS-1674) is about how computers can gather information from images, such as object detection, activity recognition, and feature extraction.
 [Machine Learning](https://courses.sci.pitt.edu/courses/view/CS-1675) is a general course that spans many topics across machine learning and deep learning, but does not go into any specific in great detail.
 [Deep Learning](https://courses.sci.pitt.edu/courses/view/CS-1678) is a course that looks into deep learning techniques and applications, computer vision, reinforcement learning, and natural language processing are a result of deep learning advancements.
-[Reinforcement Learning](https://courses.sci.pitt.edu/courses/view/CS-2078) is a branch of machine learning that allows models to get better by trial and error.
+[CS-2078](https://courses.sci.pitt.edu/courses/view/CS-2078) is the graduate Introduction to Deep Learning course (the grad counterpart to CS 1678).
 
-Many of these courses only have a pre-requisite of 1501 (Intro to AI only needs 441 and 445, and machine learning also needs a stats class), so you can take these courses as soon as your sophomore year.
+Many of these courses only have a pre-requisite of CS 1501 (Intro to AI requires CS 1501 and CS 1502, and Machine Learning also needs CS 1503 or a probability/stats class), so you can take them once you finish the core sequence.
 
 ### Computer Science Coursework
 

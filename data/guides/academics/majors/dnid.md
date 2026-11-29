@@ -69,13 +69,13 @@ This track is for:
 
 [Critical Making Sheet](https://drive.google.com/file/d/1j6Dem-6xtNcK4E8xi9nasaWxSq77iT_k/view?usp=sharing)
 
-## Still New...
+## Still Growing...
 
-Digital Narrative and Interactive Design as a major is still in its infancy and currently has only one specialized course, aptly named "Digital Narrative and Interactive Design" (ENGCMP 1201). As time passes, more specialization in the course options and more graduates will hopefully appear for students who want a more catered experience. However, this allows the tracks to be far from permanent once chosen. A student can easily change their path due to the shared general education requirements between them.
+Digital Narrative and Interactive Design started in 2019 and has expanded its specialized `CMPINF` / `ENGCMP` course offerings (such as `ENGCMP 1201`, `CMPINF 1205`, and `CMPINF 1207`). That flexibility also means the tracks are far from permanent once chosen: a student can easily change their path due to the shared general education requirements between them.
 
 ## Before Declaring
 
-Students must take one of two Gateway courses before declaring the DNID major. Either Narrative and Technology (ENGLIT 0512) or Digital Humanity (ENCGMP 0425 or HAA 0425) fulfill this requirement. Beyond the other gen-eds required for the major, the world is your oyster! There are a variety of electives to choose from that suffice the tracks previously mentioned.
+Students must take one of two Gateway courses before declaring the DNID major. Either Narrative and Technology (ENGLIT 0512) or Digital Humanity (ENGCMP 0425 or HAA 0425) fulfill this requirement. Beyond the other gen-eds required for the major, the world is your oyster! There are a variety of electives to choose from that suffice the tracks previously mentioned.
 
 ## Some Courses You'll See
 
@@ -92,4 +92,4 @@ In-class projects might require special equipment, so it's important to remember
 ## Resources
 
 Further DNID resources can be found [here](https://drive.google.com/file/d/1SCA9CJ6gx60XFC1pUULt61i27KWOzvSY/view?usp=sharing)
-For any questions regarding the major, reach out to the DNID Assistant Director, Dr. Jessica FitzPatrick, at JLF115@pitt.edu.
+For any questions regarding the major, reach out to the DNID Director, Dr. Jessica FitzPatrick, at JLF115@pitt.edu.

@@ -135,7 +135,7 @@ git checkout -b feature/user-auth
 You can delete branches safely after merging. They are lightweight and disposable:
 
 ```bash
-git checkout -b main
+git checkout main
 git branch -d feature/user-auth
 ```
 
@@ -362,7 +362,7 @@ Follow this _almost_ every time:
 
 ---
 
-## 14. Resources to Learn More
+## 13. Resources to Learn More
 
 ### Learn Git Visually
 
@@ -376,7 +376,7 @@ Follow this _almost_ every time:
 
 ### Best Practices
 
-- [https://chris.beams.io/posts/git-commit/](https://chris.beams.io/posts/git-commit/)
+- [https://chris.beams.io/git-commit/](https://chris.beams.io/git-commit/)
 - [https://google.github.io/eng-practices/review/](https://google.github.io/eng-practices/review/)
 
 ---
