@@ -13,10 +13,25 @@ const checkIfValidPage = (id: string) => {
 }
 
 export function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl
+
+  if (pathname.endsWith(".md")) {
+    const clean = pathname.slice(0, -3)
+    if (clean.startsWith("/courses/")) {
+      const slug = clean.split("/")[2]
+      if (slug && !checkIfValidPage(slug)) {
+        return NextResponse.rewrite(new URL("/404", request.url))
+      }
+    }
+    const url = request.nextUrl.clone()
+    url.pathname = "/api/markdown"
+    url.search = `?path=${encodeURIComponent(clean)}`
+    return NextResponse.rewrite(url)
+  }
+
   // Check that a class page we route to is valid
-  if (request.nextUrl.pathname.startsWith("/courses/")) {
-    const rawSlug = request.nextUrl.pathname.split("/")[2]
-    const slug = rawSlug.endsWith(".md") ? rawSlug.slice(0, -3) : rawSlug
+  if (pathname.startsWith("/courses/")) {
+    const slug = pathname.split("/")[2]
     if (!checkIfValidPage(slug)) {
       return NextResponse.rewrite(new URL("/404", request.url))
     }
@@ -25,5 +40,5 @@ export function middleware(request: NextRequest) {
 
 // See "Matching Paths" below to learn more
 export const config = {
-  matcher: "/courses/:path*",
+  matcher: ["/courses/:path*", "/:path*.md"],
 }
