@@ -45,7 +45,7 @@ Note that the job process is not perfect. You could have been the perfect candid
 
 Once the sting fades, look at _where_ in the pipeline you're dropping off so you fix the actual bottleneck instead of grinding the wrong thing:
 
-- **Zero OAs or phone screens:** Fix your [Resume & ATS](/guides/zero-to-offer/resume), apply earlier ([Overview & AEAP](/guides/zero-to-offer/overview)), or strengthen your projects ([Building Your Case](/guides/zero-to-offer/building-your-case)).
+- **Zero OAs or phone screens:** Fix your [Resume & ATS](/guides/zero-to-offer/resume), apply earlier ([Overview & AEAP](/guides/zero-to-offer/overview)), or strengthen your projects ([Building Projects & Experience](/guides/zero-to-offer/building-your-case)).
 - **Failing OAs:** Work on LeetCode/NeetCode pattern speed and CodeSignal `1 → 2 → 4 → 3` pacing ([Technical Interviews & OAs](/guides/zero-to-offer/technical-interviews)).
 - **Failing live technical rounds:** Your bottleneck is usually articulation, so practice **T.A.C.O.** and book a session in `#mock-interview`.
 - **Failing recruiter screens or final-round behaviorals:** Tighten your linear **STAR** stories, prep company values, and review [Behavioral Interviews](/guides/zero-to-offer/behavioral-interviews).
