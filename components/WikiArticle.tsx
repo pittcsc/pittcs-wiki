@@ -57,6 +57,7 @@ const WikiArticle = ({
     const depth = line.lastIndexOf("#") + 1 // Count the number of '#' characters
     let value = line
       .trim()
+      .replace(/<!--[\s\S]*?-->/g, "")
       .replaceAll("#", "")
       .replaceAll("*", "")
       .replace(/(^|\s)_+|_+(\s|[?!.,:;]|$)/g, "$1$2")
