@@ -21,7 +21,7 @@ CS 1501 is an in-depth exploration of surface level algorithms. The course is de
 
 Topics vary semester to semester and teacher to teacher, but usually include the following:
 
-> 🌪 emoji used to denote topics which are often substituted in and out or vary by professor. # of topics != higher course focus
+> `[Varies by professor]` denotes topics which are often substituted in and out or vary by professor. # of topics != higher course focus
 
 - Trees: A progression from the arrays and linked lists you are familiar with from CS445 and prior courses. Trees allow you to solve new problems, as well as solve ones you may have previously encountered more efficiently. A common topic for the trees unit is the concept of _searching_. Trees have many applications to _searching_ problems (think search engines, databases) as well as compression, networks, parsing, graphics / computational geometry, ordering, and logic/state.
   - Binary trees
@@ -80,20 +80,20 @@ Topics vary semester to semester and teacher to teacher, but usually include the
   - Substring searching
     - Longest common subsequence
     - Knuth Morris Pratt algorithm
-- 🌪 Encryption: A process used to protect data.
+- [Varies by professor] Encryption: A process used to protect data.
   - Symmetric Cyphers
   - Secret vs Public key encryption
   - RSA
   - Cryptographically secure hashing
-- 🌪 Arithmetic: How can we multiply, exponentiate, and find the GCD of _really_ large integers _faster_?
+- [Varies by professor] Arithmetic: How can we multiply, exponentiate, and find the GCD of _really_ large integers _faster_?
   - Karatsuba's algorithm
   - Exponentiation
   - Euclid's algorithm
     - Extended Euclidean algorithm
-- 🌪 Intractable problems and NP-Completeness
+- [Varies by professor] Intractable problems and NP-Completeness
   - P vs NP
   - NP Completeness
-- 🌪 Machine Learning: Overview of the algorithmic foundations of machine learning.
+- [Varies by professor] Machine Learning: Overview of the algorithmic foundations of machine learning.
   - Approaches
     - Supervised learning
     - Unsupervised learning
@@ -104,9 +104,9 @@ Topics vary semester to semester and teacher to teacher, but usually include the
       - Initial assignment
       - Lloyd's algorithm
       - Distance metric
-- 🌪 Point In Polygon: Determine if a point lies within a polygon
+- [Varies by professor] Point In Polygon: Determine if a point lies within a polygon
   - Raycasting
-- 🌪 Linear Programming (LP): Problem-solving model for optimal allocation of scarce resources
+- [Varies by professor] Linear Programming (LP): Problem-solving model for optimal allocation of scarce resources
   - Objective function (maximize or minimize a linear expression)
   - Constraints as linear equations or inequalities
   - Extreme point (vertex) optimality
@@ -182,7 +182,7 @@ You do not want to be holding on to an incomplete project the last 2-3 days befo
 
 ### **Tests**
 
-Tests are challenging in 1501 because of the breadth of the information you are expected to know and the depth at which you are supposed to understand it (graph joke 😉). Memorization will be required to remember vocabulary and algorithms, however comprehension is going to be far more pivotal. Test weighting and policies vary between professors, but will be important either way.
+Tests are challenging in 1501 because of the breadth of the information you are expected to know and the depth at which you are supposed to understand it (graph joke). Memorization will be required to remember vocabulary and algorithms, however comprehension is going to be far more pivotal. Test weighting and policies vary between professors, but will be important either way.
 
 Most test questions revolve around tracing algorithms by hand. So, make sure you can "step through" algorithms on paper for any given input. This will likely require you to come up with some strategies and _build up speed_ by practicing. Quizzes and practice tests are great for assessing your knowledge and familiarizing yourself with the format of the upcoming test before taking it.
 
