@@ -137,9 +137,6 @@ const FeedbackForm = ({ setFormState, show }: FeedbackFormProps) => {
                     onChange={handleSentimentChange}
                     className="sr-only"
                   />
-                  <div className="text-3xl mb-2 transition-transform hover:scale-110">
-                    😭
-                  </div>
                   <span
                     className={`text-sm font-medium text-center ${
                       sentiment === "poor"
@@ -165,9 +162,6 @@ const FeedbackForm = ({ setFormState, show }: FeedbackFormProps) => {
                     onChange={handleSentimentChange}
                     className="sr-only"
                   />
-                  <div className="text-3xl mb-2 transition-transform hover:scale-110">
-                    😐
-                  </div>
                   <span
                     className={`text-sm font-medium text-center ${
                       sentiment === "okay"
@@ -193,9 +187,6 @@ const FeedbackForm = ({ setFormState, show }: FeedbackFormProps) => {
                     onChange={handleSentimentChange}
                     className="sr-only"
                   />
-                  <div className="text-3xl mb-2 transition-transform hover:scale-110">
-                    🤩
-                  </div>
                   <span
                     className={`text-sm font-medium text-center ${
                       sentiment === "great"

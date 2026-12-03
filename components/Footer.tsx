@@ -12,7 +12,7 @@ const Footer = (): JSX.Element => {
   return (
     <footer className="md:flex mt-auto text-center p-8 bg-gray-100 dark:bg-[#1a1a1a] border-t border-gray-200 dark:border-[#333333]">
       <div className="m-auto text-gray-600 dark:text-gray-300">
-        © {new Date().getFullYear()}, Built with ❤️ by{" "}
+        © {new Date().getFullYear()}, Built by{" "}
         <Link
           className="text-gray-800 dark:text-[#fbbf24] font-bold hover:text-[#FFB81C] transition-colors duration-200"
           href="https://pittcsc.org"
