@@ -111,7 +111,7 @@ Your future teammates, coworkers, and even _you_ will read this history.
 
 ---
 
-## 5. Branching 🪾
+## 5. Branching
 
 According to the git docs, a branch is a movable pointer to a commit.
 

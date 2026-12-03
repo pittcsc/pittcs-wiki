@@ -55,10 +55,7 @@ const SocialShare = ({ title, url: initialUrl }: SocialShareProps) => {
                 <span className="ml-2">Copied</span>
               </>
             ) : (
-              <>
-                <span>📋</span>
-                <span className="ml-2">Copy Link</span>
-              </>
+              <span>Copy Link</span>
             )}
           </button>
           <button
@@ -66,8 +63,7 @@ const SocialShare = ({ title, url: initialUrl }: SocialShareProps) => {
             className="inline-flex items-center justify-center px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md text-sm font-medium text-gray-700 dark:text-gray-300 bg-white dark:bg-[#333333] hover:bg-gray-50 dark:hover:bg-[#404040] transition-colors"
             title="Share via email"
           >
-            <span>📧</span>
-            <span className="ml-2">Email</span>
+            <span>Email</span>
           </button>
         </div>
       </div>
