@@ -1,0 +1,9 @@
+# Micronit approves a pull request only when a complete review found nothing,
+# the change is small, and the risk estimate is low. See the Micronit README.
+approve:
+  mode: safe
+  allow_unreviewed:
+    - "**/*.png"
+    - "**/*.jpg"
+    - "**/*.jpeg"
+    - "**/*.webp"
