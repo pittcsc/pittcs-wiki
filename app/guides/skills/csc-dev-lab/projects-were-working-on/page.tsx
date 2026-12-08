@@ -114,13 +114,29 @@ export default function ProjectsWereWorkingOnPage() {
           </div>
         </section>
 
+        <section className="mb-16" aria-labelledby="devlab-proposals">
+          <h2
+            id="devlab-proposals"
+            className="mb-6 inline-block border-b-4 border-[#ffb81c] pb-2 text-3xl font-bold"
+          >
+            Project Proposals
+          </h2>
+          <h3 className="mb-2 text-2xl font-bold">Hillman study room alerts</h3>
+          <p className="mb-3 text-lg text-gray-700 dark:text-gray-300">
+            Try a local app that watches for available group study rooms at
+            Hillman Library and links to Pitt to book an opening.
+          </p>
+          <a href="https://github.com/braynguyen/hillman-alerts">
+            View the prototype on GitHub
+          </a>
+        </section>
+
         {/* Want to Help Section */}
         <section className="bg-[#243e8b] rounded-2xl p-8 sm:p-12 text-center text-white mb-32">
           <h2 className="text-3xl font-bold mb-4">Want to help?</h2>
           <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
-            All of our projects welcome new contributors. Click &quot;Join this
-            project&quot; on any project above to express your interest, and
-            we&apos;ll reach out with next steps.
+            To contribute to an active DevLab project, use its &quot;Join this
+            project&quot; link. The team will follow up with next steps.
           </p>
         </section>
       </main>
