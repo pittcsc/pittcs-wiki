@@ -1,8 +1,11 @@
+import io
 import json
 import unittest
+from contextlib import redirect_stderr
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from urllib.error import URLError
 
 from refresh import ADMT_URL, parse_sci, refresh
 
@@ -49,3 +52,19 @@ class RefreshTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     refresh(path)
             self.assertEqual(path.read_bytes(), valid)
+
+    def test_admt_outage_keeps_the_successful_directory_refresh(self):
+        with TemporaryDirectory() as working:
+            path = Path(working) / "snapshot.json"
+            with patch("refresh.fetch", side_effect=[directory(), FAQ]):
+                self.assertEqual(refresh(path), 2)
+
+            with (
+                patch("refresh.fetch", side_effect=[directory("Current Faculty"), URLError("unavailable")]),
+                redirect_stderr(io.StringIO()) as stderr,
+            ):
+                self.assertEqual(refresh(path), 1)
+
+            (row,) = json.loads(path.read_bytes())["opportunities"]
+            self.assertEqual(row["faculty"], "Current Faculty")
+            self.assertIn("Skipping the ADMT listing", stderr.getvalue())

@@ -7,6 +7,7 @@ from argparse import ArgumentParser
 from datetime import datetime
 from html import unescape
 from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import quote, urljoin, urlsplit
@@ -207,7 +208,11 @@ def atomic_publish(snapshot, destination):
 def refresh(destination=SNAPSHOT):
     checked_at = datetime.now(PACIFIC).date().isoformat()
     snapshot = parse_sci(fetch(SCI_URL), checked_at)
-    admt = parse_admt(fetch(ADMT_URL), checked_at)
+    try:
+        admt = parse_admt(fetch(ADMT_URL), checked_at)
+    except (OSError, ValueError, HTTPException) as error:
+        print(f"Skipping the ADMT listing for this refresh. {error}", file=sys.stderr)
+        admt = None
     if admt:
         snapshot["opportunities"].append(admt)
     atomic_publish(snapshot, destination)
