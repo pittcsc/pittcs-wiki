@@ -28,7 +28,7 @@ jobs:
         id: app
         continue-on-error: true
         with:
-          app-id: ${{ secrets.MICRONIT_APP_ID }}
+          client-id: Iv23linipApd6MbKfg53
           private-key: ${{ secrets.MICRONIT_APP_PRIVATE_KEY }}
       - uses: pittcsc/micronit@7e382708ee37e50359c20c3ce01027748e7cd1c5 # main, 2026-12-08
         with:
