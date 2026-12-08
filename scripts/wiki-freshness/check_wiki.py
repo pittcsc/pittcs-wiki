@@ -11,9 +11,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urldefrag, urljoin, urlsplit
-from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from markdown_it import MarkdownIt
@@ -27,6 +25,7 @@ from application_cycles import (
     dated_application_url,
     past_cycles,
 )
+from public_http import http_result
 
 WIKI = "https://pittcs.wiki"
 SCOPES = {
@@ -273,26 +272,6 @@ def selected_scopes(guide: Guide) -> set[str]:
     label = f"{guide.title} {' '.join(guide.relative_path.with_suffix('').parts)}"
     label = re.sub(r"[-_]", " ", label)
     return {scope for scope, pattern in SCOPES.items() if pattern.search(label)}
-
-
-def http_result(url: str, timeout: float) -> tuple[str, str]:
-    request = Request(url, headers={"User-Agent": "Pitt-CS-Wiki-Freshness/1.0"})
-    try:
-        with urlopen(request, timeout=timeout) as response:
-            if 200 <= response.status < 300:
-                return "ok", ""
-            return "unchecked", f"HTTP {response.status}"
-    except HTTPError as error:
-        status = error.code
-        proxy_error = "error=" in error.headers.get("Proxy-Status", "")
-        error.close()
-        if proxy_error:
-            return "unchecked", f"HTTP {status} from a proxy"
-        if status in {404, 410}:
-            return "broken-link", f"HTTP {status} from {error.geturl()}"
-        return "unchecked", f"HTTP {status}"
-    except (URLError, OSError, ValueError) as error:
-        return "unchecked", str(error)
 
 
 def local_link(

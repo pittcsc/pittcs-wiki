@@ -1,15 +1,12 @@
-import io
 import unittest
 from datetime import date
-from email.message import Message
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
-from urllib.error import HTTPError, URLError
 
 from application_cycles import past_cycles
-from check_wiki import WIKI, audit, http_result
+from check_wiki import WIKI, audit
 
 
 class GuideAuditTests(unittest.TestCase):
@@ -174,25 +171,6 @@ class DateTests(unittest.TestCase):
         self.assertEqual(past_cycles("12/15/2025", date(2025, 12, 15)), [])
         self.assertEqual(past_cycles("2025 recruiting cycle", date(2026, 1, 1)),
                          ["2025 recruiting cycle"])
-
-
-class StatusTests(unittest.TestCase):
-    def test_only_a_definitive_origin_error_is_a_broken_link(self):
-        url = "https://public.example/path"
-        for status, expected in [(404, "broken-link"), (410, "broken-link"),
-                                 (403, "unchecked"), (503, "unchecked")]:
-            with self.subTest(status=status), patch(
-                "check_wiki.urlopen", side_effect=HTTPError(url, status, "", Message(), io.BytesIO()),
-            ):
-                self.assertEqual(http_result(url, 1)[0], expected)
-        gateway_headers = Message()
-        gateway_headers["Proxy-Status"] = "proxy.example; error=http_request_denied"
-        with patch(
-            "check_wiki.urlopen", side_effect=HTTPError(url, 404, "", gateway_headers, io.BytesIO()),
-        ):
-            self.assertEqual(http_result(url, 1)[0], "unchecked")
-        with patch("check_wiki.urlopen", side_effect=URLError("DNS failed")):
-            self.assertEqual(http_result(url, 1)[0], "unchecked")
 
 
 if __name__ == "__main__":

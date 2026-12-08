@@ -3,7 +3,7 @@
 The weekly [Wiki freshness workflow](https://github.com/pittcsc/pittcs-wiki/actions/workflows/wiki-freshness.yml)
 checks advising, teaching-assistant, and recruiting guides.
 Open a run to see the totals and download the `wiki-freshness` artifact.
-Its JSON report includes the guide path, line number, destination, and reason for each finding.
+Its JSON report includes the guide path, line number, destination, and reason for each finding. HTTP checks connect directly to public addresses and validate each redirect before following it.
 
 - **Broken links** are missing relative Markdown destinations or public URLs that return HTTP 404 or 410.
 - **Past application cycles** flag a dated deadline or application link for an editor to review.
