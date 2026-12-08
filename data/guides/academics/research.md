@@ -4,6 +4,8 @@ search_tags:
   - "zhen yu ding"
 ---
 
+[Browse undergraduate research openings](/guides/academics/research-openings) to find Pitt labs and their published application instructions.
+
 ## Why do research?
 
 ### Advance the frontier of knowledge.

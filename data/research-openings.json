@@ -1,0 +1,472 @@
+{
+  "directoryUpdatedAt": "2026-09-18",
+  "directoryCheckedAt": "2026-12-08",
+  "opportunities": [
+    {
+      "name": "Dmitriy Babichenko",
+      "faculty": "Dmitriy Babichenko",
+      "department": "Informatics and Networked Systems",
+      "description": "Developing VR environments for cultural preservation, games (game-based learning) tools for education, human-computer interaction/usability studies related to a wide variety of user interfaces.",
+      "topics": [
+        "learning technologies, games, augmented reality, virtual reality, cultural preservation"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Reach out to Dmitriy Babichenko (the faculty contact).",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Dmitriy%20Babichenko",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Raquel Coelho",
+      "faculty": "Raquel Coelho",
+      "department": "Informatics and Networked Systems",
+      "description": "Students can expect to contribute to the development of learning environments for quantum information science and/or artificial intelligence for high school learners. This work may include designing interfaces or developing summer camp curricula…",
+      "topics": [
+        "applied AI and NLP in education; quantum information science education; nlp literacy"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        }
+      ],
+      "deadline": null,
+      "application": "Feel free to send me an email describing your interest and attach your resume.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Raquel%20Coelho",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "HAT Lab",
+      "faculty": "Na Du",
+      "department": "Informatics and Networked Systems",
+      "description": "Projects are always available for students with backgrounds or interests in any of the following areas: human factors/human-computer interaction, intelligent transportation systems, applied data science and machine learning, or UX research/design.",
+      "topics": [
+        "human factors in smart cities, human behavior modeling, human-centered design, automated vehicles, privacy and cybersecurity"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": {
+        "kind": "rolling",
+        "label": "Ongoing inquiries"
+      },
+      "application": "If you are interested in working with Dr. Du, feel free to contact her via email with the title ‘Prospective Undergraduate Student at Pitt’ and include the following information: (1) your CV; (2) a…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Na%20Du",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Sustainable Social Computing Lab",
+      "faculty": "Rosta Farzan",
+      "department": "Informatics and Networked Systems",
+      "description": "Quantitative or qualitative data analysis, software development, conducting user studies and usability studies, working with community members",
+      "topics": [
+        "social computing, human computer interaction, data literacy, user experience design"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Send an email to Dr. Farzan, set up a meeting to discuss interests and goals, attend a lab meeting to get familiar with the lab and the existing projects. You will most likely then be matched to work…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Rosta%20Farzan",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Aakash Gautam",
+      "faculty": "Aakash Gautam",
+      "department": "Computer Science and Information Culture and Data Stewardship",
+      "description": "My lab designs and evaluates technology with the communities it affects. We work with libraries, nonprofits, social service providers, and community groups in Pittsburgh and elsewhere. Current projects fall into four areas: - Community evaluation of…",
+      "topics": [
+        "human-computer interaction, participatory design, community-based design"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid if funded"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Email me at the faculty contact. Tell me which role and project area interest you and why, and suggest a few times you can meet over Zoom.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Aakash%20Gautam",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Sherif Khattab",
+      "faculty": "Sherif Khattab",
+      "department": "Computer Science",
+      "description": "Undergraduates engage in hands-on projects that explore the systems aspects of cybersecurity, focusing on applications in cloud computing and the Internet of Things. Additionally, students interested in interactive animations can work on designing…",
+      "topics": [
+        "Cybersecurity, Cloud Computing, Computer Science Education, Internet of Things, and AI/ML applications."
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        }
+      ],
+      "deadline": null,
+      "application": "Undergraduate students interested in research with me should start by reviewing my research areas and recent publications. Then, they should email me their resume, relevant coursework or projects…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Sherif%20Khattab",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Adriana Kovashka",
+      "faculty": "Adriana Kovashka",
+      "department": "Computer Science",
+      "description": "My lab focuses on examining how objects may appear differently, and be captioned differently, in different cultures/settings; how text-to-image generation methods can produce more creative and persuasive outputs, and how they capture spatial…",
+      "topics": ["computer vision, vision and language"],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Skim recent papers on my website, identify which ones seem most interesting and why, send me an email with this info and your background in AI.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Adriana%20Kovashka",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Prashant Krishnamurthy",
+      "faculty": "Prashant Krishnamurthy",
+      "department": "Informatics and Networked Systems",
+      "description": "Work is currently being done on radio spectrum and quantum networking areas. There are research questions of technical importance, but also those related to national security and governance issues. Most projects will need reading, modeling…",
+      "topics": [
+        "radio spectrum, 5G/6G networks, quantum networks, cybersecurity, governance"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Please contact Dr. Krishnamurthy via email or on Teams with subject 'undergraduate research'. Include your CV, relevant classes taken with grades, and a brief description of your background and…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Prashant%20Krishnamurthy",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Alison Langmead",
+      "faculty": "Alison Langmead",
+      "department": "Information Culture & Data Stewardship and Department of History of Art and Architecture",
+      "description": "The Visual Media Workshop is a humanities lab focused on the investigation of material and visual culture, whether historical or contemporary, in an environment that encourages technological experimentation. This unique pedagogical workspace…",
+      "topics": [
+        "digital humanities; information studies; art history; science and technology studies; cultural heritage informatics"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        }
+      ],
+      "deadline": null,
+      "application": "Email with your interests.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Alison%20Langmead",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Xiang (Lorraine) Li",
+      "faculty": "Xiang (Lorraine) Li",
+      "department": "Computer Science",
+      "description": "Students will work on research projects that apply LLMs in high-impact domains such as education and law. Applying these techniques in such settings raises technical challenges, including limited data, multiple valid opinions, and subjective tasks.…",
+      "topics": ["NLP, ML, LLM in education, LLM Applications, Reasoning"],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Interested students should fill in the Pitt Prospective Student Form with a brief note describing their research interests, relevant coursework or programming experience (e.g., Python, machine…",
+      "applyUrl": "https://forms.gle/1YUhvYUXn5kSRQw17",
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Xiang%20%28Lorraine%29%20Li",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "PICSO Lab",
+      "faculty": "Yu-Ru Lin",
+      "department": "Informatics and Networked Systems",
+      "description": "The research project is interdisciplinary and requires students with different skill sets. Students with strong communication skills but little programming experience can contribute to research on social media narrative or discourse analysis, which…",
+      "topics": [
+        "computational social science, social networks & social media, cyber-social influence, ethical and accountable AI, digital accountability"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Please fill out this application form and we will contact you if there is a fit.",
+      "applyUrl": "https://forms.gle/k1mNEYpdTHqSDCfVA",
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Yu-Ru%20Lin",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Diane Litman",
+      "faculty": "Diane Litman",
+      "department": "Computer Science",
+      "description": "Leverage and advance natural language processing (NLP) software to support development of educational technologies such as an automated writing evaluation system.",
+      "topics": [
+        "artificial intelligence for education, AI, natural language processing"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Sometimes paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Please email Prof. Litman with (1) a resume, (2) a transcript, and (3) details indicating how you match the requirements. If there is both a match and availability, you will be contacted about the…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Diane%20Litman",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Nils Murrugarra-Llerena",
+      "faculty": "Nils Murrugarra-Llerena",
+      "department": "Computer Science",
+      "description": "I value students with a good GPA, motivated to learn more about AI, and self-learners (of course, I am happy to advise and provide feedback).",
+      "topics": [
+        "Multimodal Learning Computer Vision Natural Language Processing Deep Learning Machine Learning"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Send me an email to the faculty contact with the title \"Interest in Undergrad Research\" with your transcript, and why you want to do undergrad research.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Nils%20Murrugarra-Llerena",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Balaji Palanisamy",
+      "faculty": "Balaji Palanisamy",
+      "department": "Informatics and Networked Systems",
+      "description": "Projects include developing prototypes and demonstration toolkits for research solutions developed in our group, surveying the literature on emerging security threats, and identifying and developing new applications of blockchain technology.",
+      "topics": [
+        "blockchains; cybersecurity; cryptocurrency; data privacy; virtual reality security and privacy"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Review one or more of my recent publications. If the topic is of interest to you, contact me by email to discuss your interests and potential research opportunities.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Balaji%20Palanisamy",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Ryan Shi",
+      "faculty": "Ryan Shi",
+      "department": "Computer Science",
+      "description": "Our lab collaborates with multiple external stakeholders to develop AI algorithms to address societal challenges in food security, environmental conservation, healthcare, and poverty reduction. We plan to recruit 5-10 undergraduate students to carry…",
+      "topics": [
+        "AI for social good, machine learning, language models, multi-agent system, sequential decision making"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Please apply using this form.",
+      "applyUrl": "https://forms.gle/GyMTv6WWVQBb2pjJA",
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Ryan%20Shi",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Angela Stewart",
+      "faculty": "Angela Stewart",
+      "department": "Informatics and Networked Systems",
+      "description": "I have a variety of positions open for undergraduates, including creation of computing education and AI curricula, design of dialogue for social robots, qualitative and quantitative data analysis, data cleaning and processing. Precisely what you…",
+      "topics": [
+        "equity in STEM education, HCI, social computing, social robots"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        },
+        {
+          "kind": "credit",
+          "label": "For credit"
+        }
+      ],
+      "deadline": null,
+      "application": "Email me with a description of what you are interested in as it relates to my work.",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Angela%20Stewart",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Nadine von Frankenberg",
+      "faculty": "Nadine von Frankenberg",
+      "department": "Computer Science",
+      "description": "Undergraduates in my lab will work on designing and developing interactive systems that address real-world challenges in ubiquitous computing, digital health, and educational research. Projects may involve building and evaluating technologies for…",
+      "topics": [
+        "Ubiquitous computing, human-computer interaction, Digital health Educational research"
+      ],
+      "funding": [
+        {
+          "kind": "credit",
+          "label": "For credit"
+        },
+        {
+          "kind": "volunteer",
+          "label": "Volunteer"
+        }
+      ],
+      "deadline": null,
+      "application": "Undergraduate students interested in my research should email me with a brief introduction, their resume, relevant coursework or experience, and a short explanation of why they are interested in…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Nadine%20von%20Frankenberg",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "FACETLab",
+      "faculty": "Erin Walker",
+      "department": "Computer Science",
+      "description": "Many students in my lab do web development, UX design, design of AI models, machine learning, and educational data mining. Students can also design and run studies, do qualitative or quantitative data analysis, and do curriculum design.",
+      "topics": [
+        "educational technology, artificial intelligence, social robotics, collaborative learning, culturally-responsive design"
+      ],
+      "funding": [
+        {
+          "kind": "paid",
+          "label": "Paid"
+        }
+      ],
+      "deadline": null,
+      "application": "Feel free to send me an email describing your interest in research and attach your resume. I will then reach out to you to let you know if there is current availability in the lab and to schedule a…",
+      "applyUrl": null,
+      "source": "https://www.sci.pitt.edu/research/undergraduate-research-opportunities#:~:text=Erin%20Walker",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "name": "Advanced Data Management Technologies Lab",
+      "faculty": "Alexandros Labrinidis",
+      "department": "Computer Science",
+      "description": "Explore research in data management or data science.",
+      "topics": ["databases", "ADMT", "data management", "data science"],
+      "funding": [],
+      "deadline": {
+        "kind": "rolling",
+        "label": "Ongoing inquiries"
+      },
+      "application": "Read the lab FAQ for instructions on joining the group.",
+      "source": "https://labrinidis.com/faq/",
+      "checkedAt": "2026-12-08"
+    }
+  ]
+}

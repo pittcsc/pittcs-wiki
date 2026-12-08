@@ -1,0 +1,51 @@
+name: Refresh research openings
+
+on:
+  schedule:
+    - cron: "21 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-openings-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'pittcsc/pittcs-wiki' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh the snapshot
+        run: |
+          python -m unittest discover -s scripts/research-openings -v
+          python scripts/research-openings/refresh.py --output "$RUNNER_TEMP/snapshot.json"
+
+      - name: Publish to the data branch
+        run: |
+          branch=research-openings-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            git fetch --no-tags --depth=1 origin "refs/heads/$branch"
+            git switch --detach FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+            git switch --orphan "$branch"
+          fi
+          cp "$RUNNER_TEMP/snapshot.json" snapshot.json
+          git add snapshot.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh research openings"
+          git push origin "HEAD:refs/heads/$branch"
