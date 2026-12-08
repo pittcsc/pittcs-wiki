@@ -35,3 +35,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 temp_course_page.html
+
+# Python checks
+.venv/
+__pycache__/
