@@ -1,7 +1,7 @@
 # First contributions
 
 The Wiki board displays starter examples and checks issue status against GitHub when a reader opens the page.
-The example contact is illustrative. Confirmed nominations appear when GitHub confirms the issue is open.
+The example contact is illustrative. Confirmed nominations stay visible if GitHub status is unavailable. Check the linked issue for its current status before starting work.
 
 ## Add a nomination
 

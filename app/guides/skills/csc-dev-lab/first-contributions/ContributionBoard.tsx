@@ -113,7 +113,7 @@ export default function ContributionBoard() {
   const inRepository = (issue: Example) =>
     !selected || issue.repository === selected
   const available = nominations.filter((issue) => {
-    return statuses[issuePath(issue)]?.state === "open" && inRepository(issue)
+    return inRepository(issue) && statuses[issuePath(issue)]?.state !== "closed"
   })
 
   return (
