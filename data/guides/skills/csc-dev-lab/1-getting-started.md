@@ -17,6 +17,8 @@ This guide walks through _a general workflow_ that you will use in (hopefully) m
 
 ---
 
+Looking for a task? Browse [First contributions](/guides/skills/csc-dev-lab/first-contributions) for starter issues in the Wiki and PittAPI.
+
 ## 1. Forking: Creating Your Own Copy
 
 Most Dev Lab projects live in CSC-owned GitHub repositories. You **do not** push directly to these repositories.
