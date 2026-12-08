@@ -135,9 +135,8 @@ export default function ProjectsWereWorkingOnPage() {
         <section className="bg-[#243e8b] rounded-2xl p-8 sm:p-12 text-center text-white mb-32">
           <h2 className="text-3xl font-bold mb-4">Want to help?</h2>
           <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
-            All of our projects welcome new contributors. Click &quot;Join this
-            project&quot; on any project above to express your interest, and
-            we&apos;ll reach out with next steps.
+            To contribute to an active DevLab project, use its &quot;Join this
+            project&quot; link. The team will follow up with next steps.
           </p>
         </section>
       </main>
