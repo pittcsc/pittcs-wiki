@@ -14,7 +14,7 @@ search_tags:
   ]
 ---
 
-One thing I think we don't do enough of as undergrads is read research papers. A lot of us learn how to use certain technologies without ever really understanding how they work, why certain design decisions were made, or what problems they were originally trying to solve.
+One thing we think we don't do enough of as undergrads is read research papers. A lot of us learn how to use certain technologies without ever really understanding how they work, why certain design decisions were made, or what problems they were originally trying to solve.
 
 Reading papers can be intimidating at first, which is partly why we want to do it together.
 
