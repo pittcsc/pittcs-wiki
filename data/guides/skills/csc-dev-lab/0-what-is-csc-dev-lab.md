@@ -43,6 +43,10 @@ You aren't hacking together a prototype in 24 hours like at [SteelHacks](/guides
 3.  **Real Tech Stacks:** We use industry-standard tools. Check out our [Requests for Projects](/guides/skills/csc-dev-lab/requests-for-projects) to see what we're building. You'll learn the frameworks and languages you'll actually use in your career.
 4.  **Actual Impact:** Your code ships to real users. We are building the digital infrastructure for CSC and Pitt, making you a key part of the best engineering hub on campus.
 
+### Paper Reading Group
+
+Dev Lab also runs a weekly [Paper Reading Group](/guides/skills/csc-dev-lab/paper-reading-group). We read a research paper together, talk through it, and members present topics they are curious about. You don't need to be on a project team to join.
+
 ### Why Join?
 
 This is the bridge between coursework and your career. You walk away with a deployed project, a network of engineers, and the confidence that you can contribute to a professional codebase from day one.
