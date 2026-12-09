@@ -45,4 +45,4 @@ For our first semester, we'll focus on understanding how modern AI models actual
 
 ## Who can join?
 
-Anyone! You don't need to be part of an existing Dev Lab project or have any prior research experience. Some familiarity with Python and linear algebra will help, but we'll spend the first two weeks building up the necessary foundations.
+Anyone! You don't need to be part of an existing Dev Lab project or have any prior research experience.
