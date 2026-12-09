@@ -29,7 +29,7 @@ We'll meet for an hour every week.
 
 ## What we expect from you
 
-- Spend at least 20 minutes reading the paper before coming. We'll highlight which sections and figures to prioritize if you're short on time.
+- Spend about an hour a week reading papers. We'll highlight which sections and figures to prioritize if you're short on time.
 - Post at least one question or something you found interesting before the session.
 - Lead a discussion at least once during the semester. You'll do this alongside another member, and by no means do we expect you to be an expert on the paper.
 
