@@ -1,4 +1,3 @@
-import Link from "next/link"
 import Breadcrumb from "@/components/Breadcrumb"
 import { CheckCircle2, XCircle } from "lucide-react"
 
@@ -11,10 +10,9 @@ type ProjectIdea = {
   title: string
   description: string
   tags: string[]
-  formLink: string // Placeholder for now
 }
 
-const ProjectItem = ({ title, description, tags, formLink }: ProjectIdea) => (
+const ProjectItem = ({ title, description, tags }: ProjectIdea) => (
   <div className="mb-8 border border-transparent border-b-gray-200 dark:border-b-gray-800 pb-8 last:border-0 hover:bg-gray-50 dark:hover:bg-transparent dark:hover:border-[#ffb81c] -mx-4 px-4 py-6 rounded-2xl transition-all duration-200">
     <h3 className="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">
       {title}
@@ -22,7 +20,7 @@ const ProjectItem = ({ title, description, tags, formLink }: ProjectIdea) => (
     <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
       {description}
     </p>
-    <div className="flex flex-wrap gap-2 mb-6">
+    <div className="flex flex-wrap gap-2">
       {tags.map((tag) => (
         <span
           key={tag}
@@ -32,27 +30,6 @@ const ProjectItem = ({ title, description, tags, formLink }: ProjectIdea) => (
         </span>
       ))}
     </div>
-    <a
-      href={formLink}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="inline-flex items-center text-sm font-semibold text-[#243e8b] dark:text-[#ffb81c] hover:underline"
-    >
-      I&apos;m interested in building this
-      <svg
-        className="ml-1 w-4 h-4"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M17 8l4 4m0 0l-4 4m4-4H3"
-        />
-      </svg>
-    </a>
   </div>
 )
 
@@ -63,21 +40,18 @@ export default function RequestsForProjectsPage() {
       description:
         "Nobody likes walking all the way to the new Rec Center just to find out it's packed. Build a system that tracks crowd density in real-time. This would involve working with Pitt staff to run data analytics on the badging system at the rec center. The goal is to give students a live 'busyness' score so they can optimize their workout times.",
       tags: ["Data Science", "Real-time Data", "Mobile App"],
-      formLink: "https://forms.google.com/your-form-url", // TODO: Replace with actual form
     },
     {
       title: "Library Occupancy Monitor",
       description:
         "Finding a seat at Hillman during finals week is a battle. Create a solution that estimates how full different floors or sections of the library are. Similar to the Rec Center project, this could leverage Wi-Fi density data or NFC check-in tags at tables. A successful implementation would help students find quiet study spots instantly without wandering up and down the stairs.",
       tags: ["IoT", "Data Visualization", "API Integration"],
-      formLink: "https://forms.google.com/your-form-url",
     },
     {
       title: "Pitt2Pit Travel Share",
       description:
         "Rides to the airport (PIT) can be expensive. Pitt2Pit helps students coordinate travel pooling during peak times (Thanksgiving, Winter, Spring breaks) by grouping users into optimal 'pods' to split Uber/Lyft costs or organize carpools. We understand the 28X Flyer serves this purpose, but sometimes you'd rather travel in comfort and spend less time on an already long commute. This is just the beginning - the platform could expand to other car-dependent trips like Costco runs, allowing students to pair with drivers and share costs.",
       tags: ["Matching Algorithm", "Social Graph", "Cost Sharing"],
-      formLink: "https://forms.google.com/your-form-url",
     },
   ]
 
