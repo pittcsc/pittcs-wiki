@@ -9,7 +9,7 @@ export type CourseInfoDataType = {
 
 export const CourseInfoData: CourseInfoDataType = {
   "metadata": {
-    "generated": "2026-12-13T00:42:10.412Z"
+    "generated": "2026-12-20T00:33:18.638Z"
   },
   "courses": [
     {
@@ -24,17 +24,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Amy Vaught",
-        "Anna Hermann",
-        "Emily Bennett",
-        "Emily Park",
-        "Jen Gentzel",
-        "Jennifer Welton",
-        "John Faulkner",
-        "Kristine Pugliese",
-        "Lynnsey Doane"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -67,7 +57,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Rachel Parkes"
+        "Anna Hermann"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -101,8 +91,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Joseph Graham",
-        "William Garrison"
+        "Joseph Graham"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -136,8 +125,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Joseph Graham",
-        "William Garrison"
+        "Joseph Graham"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -974,7 +962,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "John Ramirez",
+        "Michael Devine",
         "Nadine v. F. u. Ludwigsdorff",
         "Timothy Hoffman"
       ],
@@ -1074,7 +1062,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Christopher MaverickPat Healy"
+        "Jessica FitzPatrickDmitriy Babichenko"
       ],
       "typically_offered": "Spring",
       "term_offerings": [
@@ -1141,9 +1129,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Anna Kasunic"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -1255,9 +1241,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [
-        "Alawya Alawami"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
         {
@@ -1289,9 +1273,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Sean Huff"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -1324,7 +1306,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Alexandros Labrinidis"
+        "Alexandros Labrinidis",
+        "Michael Yoder"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -1357,7 +1340,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [],
+      "instructors": [
+        "Philip Grosse"
+      ],
       "typically_offered": "Spring, Summer",
       "term_offerings": [
         {
@@ -1389,7 +1374,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [],
+      "instructors": [
+        "Marcela Gomez"
+      ],
       "typically_offered": "Spring, Summer",
       "term_offerings": [
         {
@@ -1421,7 +1408,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [],
+      "instructors": [
+        "Dmitriy Babichenko"
+      ],
       "typically_offered": "Spring, Summer",
       "term_offerings": [
         {
@@ -1453,9 +1442,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Konstantinos Pelechrinis"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -1521,9 +1508,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": true
       },
-      "instructors": [
-        "Emma Jordan"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Summer",
       "term_offerings": [
         {
@@ -1654,9 +1639,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Michael Devine",
-        "Olena Sherbinin",
-        "Timothy Hoffman"
+        "Donald Bonidie",
+        "Michael Devine"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -1668,7 +1652,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 12
+          "sections": 11
         },
         {
           "term": "2277",
@@ -1754,7 +1738,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Nils Murrugarra LLerena"
+        "Patrick Skeba"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -1788,8 +1772,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Matt de Lima Barbosa",
-        "Michael Devine"
+        "Matt de Lima Barbosa"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -1850,12 +1833,12 @@ export const CourseInfoData: CourseInfoDataType = {
       "description": "This course will provide a basic understanding of the methods and techniques of developing a simple to moderately complex web site.  Using the current standard web page language, students will be instructed on creating and maintaining a simple web site.  After the foundation language has been established, the aid of an internet editor will be introduced.  A second web-based language will be included to further enhance the web sites.",
       "requirements": "",
       "terms_offered": {
-        "FALL": false,
+        "FALL": true,
         "SPRING": true,
         "SUMMER": false
       },
       "instructors": [],
-      "typically_offered": "Spring",
+      "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
           "term": "2271",
@@ -1865,7 +1848,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 0
+          "sections": 1
         },
         {
           "term": "2277",
@@ -1947,11 +1930,11 @@ export const CourseInfoData: CourseInfoDataType = {
       "requirements": "PREQ: CS 0007 or 0134 or 0401 or INFSCI 0017 (Min Grade 'C' or Transfer)",
       "terms_offered": {
         "FALL": true,
-        "SPRING": false,
+        "SPRING": true,
         "SUMMER": false
       },
       "instructors": [],
-      "typically_offered": "Fall",
+      "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
           "term": "2271",
@@ -1983,9 +1966,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Donald Bonidie",
-        "Nils Murrugarra LLerena",
-        "William Garrison"
+        "Nils Murrugarra LLerena"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2019,8 +2000,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Sherif Khattab",
-        "Timothy James"
+        "John Ramirez",
+        "Timothy Hoffman"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2032,7 +2013,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 15
+          "sections": 12
         },
         {
           "term": "2277",
@@ -2054,7 +2035,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Luis F. N. Q. d. Oliveira"
+        "Luis F. N. Q. d. Oliveira",
+        "Sherif Khattab"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2188,6 +2170,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
+        "Brian Nixon",
         "Nicholas Farnan",
         "Sherif Khattab"
       ],
@@ -2223,7 +2206,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Thumrongsak Kosiyatrakul"
+        "Thumrongsak Kosiyatrakul",
+        "William Garrison"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2291,9 +2275,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Kirk Pruhs"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -2358,7 +2340,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Brian Nixon"
+        "Brian Nixon",
+        "Nicholas Farnan"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2391,7 +2374,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Thumrongsak Kosiyatrakul"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -2424,7 +2409,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Nadine v. F. u. Ludwigsdorff"
+        "Sohel Sarwar"
       ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
@@ -2471,7 +2456,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Xulong Tang"
+      ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -2503,9 +2490,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [
-        "Stephen Lee"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
         {
@@ -2538,7 +2523,6 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
-        "Brian Nixon",
         "Marina Barsky"
       ],
       "typically_offered": "Fall, Spring, Summer",
@@ -2572,9 +2556,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Thumrongsak Kosiyatrakul"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -2672,7 +2654,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Junyu Liu"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -2834,9 +2818,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Jacob Biehl"
-      ],
+      "instructors": [],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -2901,7 +2883,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Daniel Mosse"
+        "Emma Jordan"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -2998,7 +2980,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Amy Babay"
+      ],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -3030,7 +3014,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": true
       },
-      "instructors": [],
+      "instructors": [
+        "William Garrison"
+      ],
       "typically_offered": "Fall, Summer",
       "term_offerings": [
         {
@@ -3077,8 +3063,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Alexandros Labrinidis",
-        "Emma Jordan"
+        "Alexandros Labrinidis"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3177,9 +3162,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Nicholas Farnan"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -3212,7 +3195,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Michael Yoder"
+        "Lorraine Li"
       ],
       "typically_offered": "Fall",
       "term_offerings": [
@@ -3245,9 +3228,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Nils Murrugarra LLerena"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -3280,7 +3261,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Patrick Skeba"
+        "Ryan Shi"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3345,7 +3326,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Lorraine Li"
+        "Michael Yoder"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3357,7 +3338,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 0
+          "sections": 1
         },
         {
           "term": "2277",
@@ -3379,7 +3360,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Emma Jordan"
+        "Nadine v. F. u. Ludwigsdorff",
+        "Sherif Khattab"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3583,7 +3565,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Daniel Mosse"
+        "Emma Jordan"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3618,22 +3600,23 @@ export const CourseInfoData: CourseInfoDataType = {
       },
       "instructors": [
         "Adam Lee",
-        "Adriana Kovashka",
         "Alexandros Labrinidis",
+        "Amy Babay",
         "Bruce Childers",
         "Daniel Mosse",
         "Diane Litman",
         "Erin Walker",
         "Jacob Biehl",
         "John Lange",
+        "Junyu Liu",
         "Kirk Pruhs",
         "Longfei Shangguan",
         "Lorraine Li",
         "Milos Hauskrecht",
         "Panos Chrysanthis",
+        "Paul Cohen",
         "Stephen Lee",
-        "Wonsun Ahn",
-        "Xiaowei Jia",
+        "Xulong Tang",
         "Youtao Zhang"
       ],
       "typically_offered": "Fall, Spring, Summer",
@@ -3667,9 +3650,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Adriana Kovashka"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -3701,7 +3682,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "TBD"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -3733,9 +3716,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Milos Hauskrecht"
-      ],
+      "instructors": [],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -3767,9 +3748,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Kirk Pruhs"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -3801,7 +3780,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": true
       },
-      "instructors": [],
+      "instructors": [
+        "Nicholas Farnan"
+      ],
       "typically_offered": "Fall, Spring, Summer",
       "term_offerings": [
         {
@@ -3866,7 +3847,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Nadine v. F. u. Ludwigsdorff"
+        "Sohel Sarwar"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -3963,7 +3944,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Xulong Tang"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4092,7 +4075,6 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Brian Nixon",
         "Marina Barsky"
       ],
       "typically_offered": "Fall, Spring",
@@ -4126,7 +4108,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Alexandros Labrinidis"
+      ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
@@ -4225,7 +4209,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Michael Yoder"
+        "Lorraine Li"
       ],
       "typically_offered": "Spring",
       "term_offerings": [
@@ -4258,9 +4242,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Nils Murrugarra LLerena"
-      ],
+      "instructors": [],
       "term_offerings": [
         {
           "term": "2271",
@@ -4292,7 +4274,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Patrick Skeba"
+        "Ryan Shi"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -4357,7 +4339,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Lorraine Li"
+        "Michael Yoder"
       ],
       "typically_offered": "Spring",
       "term_offerings": [
@@ -4369,7 +4351,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 0
+          "sections": 1
         },
         {
           "term": "2277",
@@ -4391,7 +4373,8 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [
-        "Emma Jordan"
+        "Nadine v. F. u. Ludwigsdorff",
+        "Sherif Khattab"
       ],
       "typically_offered": "Fall, Spring",
       "term_offerings": [
@@ -4456,7 +4439,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Thumrongsak Kosiyatrakul"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4488,9 +4473,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Youtao Zhang"
-      ],
+      "instructors": [],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4554,7 +4537,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Xulong Tang"
+      ],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -4586,7 +4571,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Luis F. N. Q. d. Oliveira"
+      ],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -4618,9 +4605,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Amy Babay"
-      ],
+      "instructors": [],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4666,7 +4651,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Marina Barsky"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4762,9 +4749,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Milos Hauskrecht"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -4796,9 +4781,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Lorraine Li"
-      ],
+      "instructors": [],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4830,9 +4813,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [
-        "Ryan Shi"
-      ],
+      "instructors": [],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4896,7 +4877,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": true,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Adriana Kovashka"
+      ],
       "typically_offered": "Spring",
       "term_offerings": [
         {
@@ -4928,9 +4911,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [
-        "Junyu Liu"
-      ],
+      "instructors": [],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -5036,20 +5017,20 @@ export const CourseInfoData: CourseInfoDataType = {
         "Adriana Kovashka",
         "Alexandros Labrinidis",
         "Amy Babay",
-        "Bruce Childers",
         "Daniel Mosse",
         "Diane Litman",
         "Erin Walker",
         "Jacob Biehl",
+        "John Lange",
+        "Junyu Liu",
         "Kirk Pruhs",
         "Longfei Shangguan",
         "Lorraine Li",
-        "Luis F. N. Q. d. Oliveira",
+        "Michael Yoder",
         "Milos Hauskrecht",
-        "Nils Murrugarra LLerena",
+        "Nadine v. F. u. Ludwigsdorff",
         "Panos Chrysanthis",
         "Paul Cohen",
-        "Ryan Shi",
         "Stephen Lee",
         "Xiaowei Jia",
         "Xulong Tang",
@@ -5092,6 +5073,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "Adriana Kovashka",
         "Alexandros Labrinidis",
         "Amy Babay",
+        "Bruce Childers",
         "Daniel Mosse",
         "Diane Litman",
         "Erin Walker",
@@ -5100,11 +5082,12 @@ export const CourseInfoData: CourseInfoDataType = {
         "Kirk Pruhs",
         "Longfei Shangguan",
         "Lorraine Li",
-        "Luis F. N. Q. d. Oliveira",
+        "Michael Yoder",
         "Milos Hauskrecht",
         "Nils Murrugarra LLerena",
         "Panos Chrysanthis",
         "Paul Cohen",
+        "Ryan Shi",
         "Stephen Lee",
         "Xiaowei Jia",
         "Xulong Tang",
@@ -5155,9 +5138,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "Kirk Pruhs",
         "Longfei Shangguan",
         "Lorraine Li",
-        "Luis F. N. Q. d. Oliveira",
         "Milos Hauskrecht",
-        "Nils Murrugarra LLerena",
         "Panos Chrysanthis",
         "Paul Cohen",
         "Stephen Lee",
@@ -5646,7 +5627,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "SPRING": false,
         "SUMMER": false
       },
-      "instructors": [],
+      "instructors": [
+        "Alexandros Labrinidis"
+      ],
       "typically_offered": "Fall",
       "term_offerings": [
         {
@@ -5657,7 +5640,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2274",
           "name": "Spring 2027",
-          "sections": 0
+          "sections": 1
         },
         {
           "term": "2277",
@@ -5679,6 +5662,7 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": true
       },
       "instructors": [
+        "Aakash Gautam",
         "Adam Lee",
         "Adriana Kovashka",
         "Alexandros Labrinidis",
@@ -5689,10 +5673,9 @@ export const CourseInfoData: CourseInfoDataType = {
         "Erin Walker",
         "Jacob Biehl",
         "John Lange",
+        "Junyu Liu",
         "Kirk Pruhs",
-        "Longfei Shangguan",
         "Lorraine Li",
-        "Luis F. N. Q. d. Oliveira",
         "Milos Hauskrecht",
         "Panos Chrysanthis",
         "Paul Cohen",
