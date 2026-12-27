@@ -9,7 +9,7 @@ export type CourseInfoDataType = {
 
 export const CourseInfoData: CourseInfoDataType = {
   "metadata": {
-    "generated": "2026-12-20T00:33:18.638Z"
+    "generated": "2026-12-27T00:35:05.394Z"
   },
   "courses": [
     {
@@ -1358,7 +1358,7 @@ export const CourseInfoData: CourseInfoDataType = {
         {
           "term": "2277",
           "name": "Summer 2027",
-          "sections": 1
+          "sections": 0
         }
       ]
     },
@@ -3295,6 +3295,38 @@ export const CourseInfoData: CourseInfoDataType = {
         "SUMMER": false
       },
       "instructors": [],
+      "term_offerings": [
+        {
+          "term": "2271",
+          "name": "Fall 2026",
+          "sections": 0
+        },
+        {
+          "term": "2274",
+          "name": "Spring 2027",
+          "sections": 0
+        },
+        {
+          "term": "2277",
+          "name": "Summer 2027",
+          "sections": 0
+        }
+      ]
+    },
+    {
+      "sci_href": "https://courses.sci.pitt.edu/courses/view/CS-1679",
+      "title": "INTRODUCTION TO REINFORCEMENT LEARNING",
+      "id": "CS1679",
+      "credits": 3,
+      "description": "This undergraduate and graduate combined course will introduce the fundamentals of  solving sequential decision-making problems using reinforcement learning. The first part of  the course will build intuition for how agents learn through interaction, then formalize this  using mathematical models of bandit and Markov decision problems. The second part will  cover solution techniques for these problems, spanning both tabular methods and  function approximation, including the use of neural networks. In addition to attending  lectures, students will complete homework assignments involving both mathematical  derivations and programming, and will be evaluated through exams. This course will make  use of the Python programming language for coding-based assignments.",
+      "requirements": "",
+      "terms_offered": {
+        "FALL": true,
+        "SPRING": true,
+        "SUMMER": false
+      },
+      "instructors": [],
+      "typically_offered": "Fall, Spring",
       "term_offerings": [
         {
           "term": "2271",
