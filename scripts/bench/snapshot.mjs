@@ -26,17 +26,19 @@ const BUILD_TIME = {
  * ids and chunk lists all vary with stream timing or bundling, so references are
  * replaced by the rows they point at and modules by their export name.
  */
-const canonicalFlight = (text) => {
+const parseFlight = (text) => {
   const buf = Buffer.from(text)
   const rows = new Map()
   for (let i = 0; i < buf.length; ) {
     const colon = buf.indexOf(":", i)
+    if (colon === -1) throw new Error("row without an id")
     const id = buf.toString("utf8", i, colon)
     if (buf[colon + 1] === 0x54) {
       // T<hex byte length>,<text>
       const comma = buf.indexOf(",", colon)
       const end =
         comma + 1 + parseInt(buf.toString("utf8", colon + 2, comma), 16)
+      if (comma === -1 || !(end <= buf.length)) throw new Error("cut-off text")
       rows.set(id, buf.toString("utf8", comma + 1, end))
       i = end
     } else {
@@ -77,6 +79,16 @@ const canonicalFlight = (text) => {
       unused.map((id) => JSON.stringify(rows.get(id))).sort(),
     ])
   )
+}
+
+// A malformed payload is kept as it came, so it shows up as a difference
+// instead of ending the run or passing unnoticed.
+const canonicalFlight = (text) => {
+  try {
+    return parseFlight(text)
+  } catch (error) {
+    return `<malformed payload: ${error.message}> ${normalise(text)}`
+  }
 }
 
 const PUSH = /<script>self\.__next_f\.push\((.*?)\)<\/script>/gs

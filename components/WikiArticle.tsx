@@ -35,8 +35,9 @@ const WikiArticle = ({
   lastUpdatedString,
   metadata,
 }: WikiArticleProps) => {
-  let startIndex = file.indexOf("---", 2)
-  let relevantContent = file.slice(startIndex, -1)
+  // Same slice as scripts/guide-html-loader.js: all of it without frontmatter
+  const startIndex = file.startsWith("---") ? file.indexOf("---", 2) : -1
+  const relevantContent = startIndex === -1 ? file : file.slice(startIndex, -1)
 
   const lines = relevantContent.split("\n")
 

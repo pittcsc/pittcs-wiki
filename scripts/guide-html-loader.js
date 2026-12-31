@@ -37,16 +37,23 @@ async function render(source, isIndex) {
   const toHtml = (markdown, plugins) =>
     renderToStaticMarkup(createElement(Markdown, plugins, markdown))
 
-  const frontmatterEnd = source.indexOf("---", 2)
+  // Where the closing "---" starts, or -1 if the guide has no frontmatter
+  const frontmatterEnd = source.startsWith("---")
+    ? source.indexOf("---", 2)
+    : -1
+  const hasFrontmatter = frontmatterEnd !== -1
   return {
     // The guide's own page
-    article: toHtml(source.slice(frontmatterEnd, -1), {
-      remarkPlugins: [remarkGfm],
-      rehypePlugins: [rehypeRaw, rehypeSlug],
-    }),
+    article: toHtml(
+      hasFrontmatter ? source.slice(frontmatterEnd, -1) : source,
+      {
+        remarkPlugins: [remarkGfm],
+        rehypePlugins: [rehypeRaw, rehypeSlug],
+      }
+    ),
     // The introduction above a folder's guide cards (index.md only)
     folder: isIndex
-      ? toHtml(source.slice(frontmatterEnd + 3, -1), {
+      ? toHtml(hasFrontmatter ? source.slice(frontmatterEnd + 3, -1) : source, {
           rehypePlugins: [rehypeRaw],
         })
       : "",
