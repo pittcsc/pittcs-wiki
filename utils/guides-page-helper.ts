@@ -30,48 +30,29 @@ export const GetFolderInformation = async (curPath: string) => {
     }
   })
 
-  // Initialize array to hold return information
-  let fileTitles: FileTitlesType[] = []
-
-  // Get information for each file
-  for (let fileName of fileInfo) {
-    // Import file
-    const filePath = path.resolve(safePath, fileName)
+  const readTitle = async (
+    name: string,
+    relativePath: string
+  ): Promise<FileTitlesType | null> => {
+    const filePath = path.resolve(safePath, relativePath)
     // Ensure file is within the allowed directory
     if (!filePath.startsWith(safeBasePath + path.sep)) {
-      continue // Skip files outside the allowed directory
+      return null // Skip files outside the allowed directory
     }
-    const curFile = await fs.readFile(filePath, "utf-8")
-
-    // Get its frontmatter
-    let fileFrontMatter: any = getMDFrontMatter(curFile)
-
-    fileTitles.push({
-      title: fileFrontMatter.title,
-      href: "/guides/" + curPath + "/" + fileName,
-      order: fileFrontMatter.order,
-    })
+    const frontMatter = getMDFrontMatter(await fs.readFile(filePath, "utf-8"))
+    return {
+      title: frontMatter.title,
+      href: `/guides/${curPath}/${name}`,
+      order: frontMatter.order,
+    }
   }
 
-  // Get information for the folders
-  for (let folderName of folderInfo) {
-    const folderPath = path.resolve(safePath, folderName, "index.md")
-    // Ensure folder is within the allowed directory
-    if (!folderPath.startsWith(safeBasePath + path.sep)) {
-      continue // Skip folders outside the allowed directory
-    }
-    let folderIndexFile = await fs.readFile(folderPath, "utf-8")
+  // Read together, since each sequential read waits several event loop turns.
+  // Promise.all keeps the order: files first, then folders by their index.md.
+  const fileTitles = await Promise.all([
+    ...fileInfo.map((name) => readTitle(name, name)),
+    ...folderInfo.map((name) => readTitle(name, `${name}/index.md`)),
+  ])
 
-    // Get the frontmatter from the index
-    const folderFileFrontMatter = getMDFrontMatter(folderIndexFile)
-
-    // Add it as a title
-    fileTitles.push({
-      title: folderFileFrontMatter.title,
-      href: `/guides/${curPath}/${folderName}`,
-      order: folderFileFrontMatter.order,
-    })
-  }
-
-  return fileTitles
+  return fileTitles.filter((item): item is FileTitlesType => item !== null)
 }
