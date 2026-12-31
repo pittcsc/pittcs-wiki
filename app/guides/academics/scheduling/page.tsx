@@ -44,6 +44,7 @@ export default async function SchedulingPage() {
 
     const fileFrontMatter = getMDFrontMatter(curFile)
     const html = await loadGuideHtml(curPath + extension)
+    if (!html) notFound()
     const guideId = `guide-${curPath}`
 
     let metadata = undefined

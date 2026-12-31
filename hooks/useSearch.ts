@@ -63,6 +63,7 @@ export const useSearch = () => {
       setQuery(newQuery)
       setIsLoading(!!newQuery.trim())
       loadIndex()
+      pendingQueryRef.current = null // superseded by this one
 
       if (debounceTimerRef.current) {
         clearTimeout(debounceTimerRef.current)

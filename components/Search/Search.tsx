@@ -4,6 +4,7 @@ import { useRef, useEffect, useState, useCallback } from "react"
 import { createPortal } from "react-dom"
 import { useRouter } from "next/navigation"
 import { useSearch } from "@/hooks/useSearch"
+import type { SearchResult } from "@/utils/search"
 import SearchResults from "./SearchResults"
 
 const SearchIcon = ({ className }: { className?: string }) => (
@@ -34,6 +35,8 @@ const Search = () => {
   const containerRef = useRef<HTMLDivElement>(null)
   const inlineInputRef = useRef<HTMLInputElement>(null)
   const paletteInputRef = useRef<HTMLInputElement>(null)
+  // Enter was pressed before the results arrived
+  const enterPendingRef = useRef(false)
   const router = useRouter()
 
   useEffect(() => {
@@ -90,7 +93,24 @@ const Search = () => {
     }
   }, [isPaletteOpen, loadIndex])
 
+  const openResult = useCallback(
+    (target: SearchResult) => {
+      router.push(target.href)
+      closeAll()
+      inlineInputRef.current?.blur()
+    },
+    [router, closeAll]
+  )
+
+  // Honour an early Enter, unless search was closed in the meantime
+  useEffect(() => {
+    if (!enterPendingRef.current || isLoading) return
+    enterPendingRef.current = false
+    if (results[0] && (isPaletteOpen || isDropdownOpen)) openResult(results[0])
+  }, [isLoading, results, isPaletteOpen, isDropdownOpen, openResult])
+
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    enterPendingRef.current = false
     setQuery(e.target.value)
     setActiveIndex(-1)
     if (!isPaletteOpen) {
@@ -122,6 +142,12 @@ const Search = () => {
       return
     }
 
+    if (e.key === "Enter" && isLoading && results.length === 0) {
+      e.preventDefault()
+      enterPendingRef.current = true
+      return
+    }
+
     if (results.length === 0) return
     if (!isPaletteOpen && !isDropdownOpen) return
 
@@ -134,11 +160,7 @@ const Search = () => {
     } else if (e.key === "Enter") {
       e.preventDefault()
       const target = results[activeIndex] ?? results[0]
-      if (target) {
-        router.push(target.href)
-        closeAll()
-        inlineInputRef.current?.blur()
-      }
+      if (target) openResult(target)
     }
   }
 

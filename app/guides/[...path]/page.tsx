@@ -87,6 +87,7 @@ export default async function GuidePage({
     }
 
     const html = await loadGuideHtml(actualFilePath)
+    if (!html) notFound()
 
     return (
       <WikiArticle
@@ -116,6 +117,7 @@ export default async function GuidePage({
   }
 
   const html = await loadGuideHtml(curPath + "/index.md")
+  if (!html) notFound()
 
   const indexFileFrontMatter = getMDFrontMatter(pageIndexFile)
 
