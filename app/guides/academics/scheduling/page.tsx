@@ -5,14 +5,9 @@ import { notFound } from "next/navigation"
 import { promises as fs } from "fs"
 import path from "path"
 import { loadGuideMetadataServer } from "@/utils/guide-metadata"
-import dynamic from "next/dynamic"
 
 import ElectivesRankingTable from "@/components/ElectivesRankingTable"
-
-const PrereqGraph = dynamic(() => import("@/components/Graph/PrereqGraph"), {
-  ssr: false,
-  loading: () => <p>Loading graph...</p>,
-})
+import PrereqGraph from "@/components/Graph/LazyPrereqGraph"
 
 export default async function SchedulingPage() {
   try {
