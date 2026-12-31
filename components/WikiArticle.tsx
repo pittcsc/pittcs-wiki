@@ -7,7 +7,8 @@ import EditOnGithub from "./EditOnGithub"
 import SocialShare from "./SocialShare"
 import ExportPDFButton from "./ExportPDFButton"
 import { MDFrontMatterType } from "@/utils/frontmatter-parser"
-import { GuideMetadata, formatDate } from "@/utils/guide-metadata"
+import { formatDate } from "@/utils/format-date"
+import { GuideMetadata } from "@/utils/guide-metadata"
 
 type WikiArticleProps = {
   file: string
