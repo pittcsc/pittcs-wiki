@@ -8,7 +8,7 @@ import { spawn } from "node:child_process"
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import path from "node:path"
-import { arg, processStats, startServer } from "./lib.mjs"
+import { arg, startServer } from "./lib.mjs"
 
 const port = Number(arg("port", 4440))
 const runs = Number(arg("runs", 3))
@@ -147,7 +147,7 @@ async function visit(url) {
         .map((r) => r.url)}`
     )
   }
-  const before = processStats(server.child.pid)
+  const before = await server.stats()
   await cmd("Page.navigate", { url: `http://localhost:${port}${url}` })
   await idle()
   const js = async (expression) =>
@@ -166,7 +166,7 @@ async function visit(url) {
     last = performance.now()
     await idle()
   }
-  const after = processStats(server.child.pid)
+  const after = await server.stats()
   await send("Target.closeTarget", { targetId })
   await send("Target.disposeBrowserContext", { browserContextId })
 
@@ -197,7 +197,7 @@ async function visit(url) {
     ...timing,
     requests: list.length,
     bytes: list.reduce((n, r) => n + r.bytes, 0),
-    cpuMs: (after.cpu - before.cpu) * 1000,
+    cpuMs: after.cpu - before.cpu,
     byKind,
     list: list.map((r) => ({
       kind: kind(r),
