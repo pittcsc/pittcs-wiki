@@ -36,6 +36,9 @@ const nextConfig = {
         __dirname,
         "node_modules/@dagrejs/dagre/dist/dagre.js"
       ),
+      // A JavaScript parser that gray-matter's YAML package loads for a tag that
+      // safe YAML (all that gray-matter uses) rejects anyway.
+      esprima: false,
     }
 
     return config
