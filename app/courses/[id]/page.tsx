@@ -1,10 +1,8 @@
-"use client"
 import Breadcrumb from "@/components/Breadcrumb"
 import TermAvailability from "@/components/Courses/TermAvailability"
+import PageTitle from "@/components/PageTitle"
 import RequirementsListing from "@/components/Requirement/RequirementsListing"
 import { CourseInfoData } from "@/data/CourseInfoData"
-import { SetDocumentTitle } from "@/utils/set-document-title"
-import { useEffect } from "react"
 
 interface CourseRequirements {
   [key: string]: {
@@ -25,12 +23,9 @@ export default function CoursePage({ params }: { params: { id: string } }) {
   const displayCourseId = courseData.id
   const courseTitle = courseData.title
 
-  useEffect(() => {
-    SetDocumentTitle(`${params.id} - ${courseTitle}`)
-  }, [courseTitle, params.id])
-
   return (
     <div className="blog-post-container lg:w-[80vw] mx-auto">
+      <PageTitle title={`${params.id} - ${courseTitle}`} />
       <Breadcrumb slug={`courses/${displayCourseId}`} />
       <div className="blog-post">
         <div className="frontmatter">
