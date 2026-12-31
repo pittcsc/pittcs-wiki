@@ -8,6 +8,7 @@ export const useSearch = () => {
   const debounceTimerRef = useRef<NodeJS.Timeout>()
   const indexRef = useRef<SearchIndex | null>(null)
   const pendingQueryRef = useRef<string | null>(null)
+  const isFetchingRef = useRef(false)
 
   const performSearch = useCallback((searchQuery: string) => {
     if (!indexRef.current) {
@@ -27,41 +28,33 @@ export const useSearch = () => {
   }, [])
 
   // Fetch the prebuilt search index (built server-side; the guide markdown
-  // can't be read in the browser) once on mount.
-  useEffect(() => {
-    let isMounted = true
+  // can't be read in the browser). Called when the user reaches for search, so
+  // pages where nobody searches don't pay for it. Safe to call repeatedly; a
+  // failed load is retried on the next call.
+  const loadIndex = useCallback(async () => {
+    if (indexRef.current || isFetchingRef.current) return
+    isFetchingRef.current = true
 
-    const initializeIndex = async () => {
-      try {
-        // no-cache = revalidate with the server (304 when unchanged) so a
-        // stale cached index doesn't outlive a deploy
-        const response = await fetch("/api/search-index", {
-          cache: "no-cache",
-        })
-        if (!response.ok) {
-          throw new Error(`Failed to load search index: ${response.status}`)
-        }
-        const index: SearchIndex = await response.json()
-        if (isMounted) {
-          indexRef.current = index
-          if (pendingQueryRef.current !== null) {
-            const pending = pendingQueryRef.current
-            pendingQueryRef.current = null
-            performSearch(pending)
-          }
-        }
-      } catch (error) {
-        console.error("Error loading search index:", error)
-        if (isMounted) setIsLoading(false)
+    try {
+      // no-cache = revalidate with the server (304 when unchanged) so a
+      // stale cached index doesn't outlive a deploy
+      const response = await fetch("/api/search-index", {
+        cache: "no-cache",
+      })
+      if (!response.ok) {
+        throw new Error(`Failed to load search index: ${response.status}`)
       }
-    }
-
-    if (!indexRef.current) {
-      initializeIndex()
-    }
-
-    return () => {
-      isMounted = false
+      indexRef.current = (await response.json()) as SearchIndex
+      if (pendingQueryRef.current !== null) {
+        const pending = pendingQueryRef.current
+        pendingQueryRef.current = null
+        performSearch(pending)
+      }
+    } catch (error) {
+      console.error("Error loading search index:", error)
+      setIsLoading(false)
+    } finally {
+      isFetchingRef.current = false
     }
   }, [performSearch])
 
@@ -69,6 +62,7 @@ export const useSearch = () => {
     (newQuery: string) => {
       setQuery(newQuery)
       setIsLoading(!!newQuery.trim())
+      loadIndex()
 
       if (debounceTimerRef.current) {
         clearTimeout(debounceTimerRef.current)
@@ -79,7 +73,7 @@ export const useSearch = () => {
         performSearch(newQuery)
       }, 120)
     },
-    [performSearch]
+    [performSearch, loadIndex]
   )
 
   // Cleanup debounce timer on unmount
@@ -102,6 +96,7 @@ export const useSearch = () => {
     query,
     results,
     isLoading,
+    loadIndex,
     setQuery: handleQueryChange,
     clearSearch,
   }

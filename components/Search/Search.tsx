@@ -25,7 +25,8 @@ const SearchIcon = ({ className }: { className?: string }) => (
 )
 
 const Search = () => {
-  const { query, results, isLoading, setQuery, clearSearch } = useSearch()
+  const { query, results, isLoading, loadIndex, setQuery, clearSearch } =
+    useSearch()
   const [isPaletteOpen, setIsPaletteOpen] = useState(false)
   const [isDropdownOpen, setIsDropdownOpen] = useState(false)
   const [activeIndex, setActiveIndex] = useState(-1)
@@ -79,6 +80,7 @@ const Search = () => {
   // Focus the palette input and lock body scroll while the palette is open
   useEffect(() => {
     if (!isPaletteOpen) return
+    loadIndex()
     // Select any carried-over query so typing replaces it
     paletteInputRef.current?.select()
     const previousOverflow = document.body.style.overflow
@@ -86,7 +88,7 @@ const Search = () => {
     return () => {
       document.body.style.overflow = previousOverflow
     }
-  }, [isPaletteOpen])
+  }, [isPaletteOpen, loadIndex])
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setQuery(e.target.value)
@@ -177,7 +179,11 @@ const Search = () => {
           value={isPaletteOpen ? "" : query}
           onChange={handleInputChange}
           onKeyDown={handleKeyDown}
-          onFocus={() => setIsDropdownOpen(!!query && !isPaletteOpen)}
+          onPointerEnter={loadIndex}
+          onFocus={() => {
+            loadIndex()
+            setIsDropdownOpen(!!query && !isPaletteOpen)
+          }}
           className="h-10 w-full rounded-lg border border-black/10 bg-white/95 pl-10 pr-14 text-sm text-black placeholder:text-black/60 transition-colors hover:border-black/20 focus:border-[#ffb81c] focus:bg-white focus:outline-none focus:ring-[3px] focus:ring-[#ffb81c]/20 dark:border-white/20 dark:bg-white/10 dark:text-white dark:placeholder:text-white/70 dark:hover:border-white/30 dark:focus:bg-white/15"
           aria-label="Search courses, articles, or topics"
           aria-autocomplete="list"
