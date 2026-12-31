@@ -65,22 +65,22 @@ Cold visit in headless Chrome (3 runs, bytes on the wire). First paint locally d
 
 ## Accepted changes
 
-| Commit    | Change                                  | Measured effect                                               | Trade-off                                               |
-| --------- | --------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------- |
-| `68f4c45` | Guides rendered to HTML at build time   | guide CPU 19-23 to 7-8 ms, first request 132 to 75 ms         | webpack loader to maintain                              |
-| `04185af` | No course data in `/courses` HTML       | p50 28 to 14 ms, 74 to 8 KB gz                                | data lives in the JS bundle                             |
-| `ea4a98d` | Agent search index kept in memory       | p50 10.1 to 1.3 ms                                            | 1.6 MB; first query unchanged                           |
-| `2390a4c` | Folder listings read concurrently       | folder p95 under load 404-589 to 152-160 ms (with search)     | none                                                    |
-| `a76544b` | Site map tree built once per process    | `/guides` + `/sitemap` p50 17.6 to 14.4 ms                    | warm instances only                                     |
-| `81f4242` | Course pages rendered on the server     | JS 150 to 107 KB gz (with next row); fixes 8 hydration errors | "as of" uses the server's date                          |
-| `0082438` | Id list for middleware and course links | middleware 360 to 100 KB                                      | second generated file                                   |
-| `1cc7002` | Scheduling graph really loads lazily    | first-load JS 224 to 111 KB gz                                | graph data trimmed to its 8 courses                     |
-| `7bdcf62` | Links prefetch on hover, focus or touch | 132 to 0 prefetches; hovered click 342 to 124 ms              | each hover renders a full page                          |
-| `2f9cd8d` | Search index loads when search is used  | 78 KB less per page locally                                   | first results slower on slow networks (~130 to ~600 ms) |
-| `811750c` | Smaller images                          | slow 4G LCP: home 1950 to 1624 ms, 404 2758 to 880 ms         | lossy WebP, PSNR above 41 dB                            |
-| `410d9e2` | Dates without Intl                      | first request -11 to -13 ms                                   | English only, as before                                 |
-| `2c61bef` | Unused parser left out of the bundle    | first request about -5 ms                                     | none known                                              |
-| `ef56271` | Metadata from two git processes         | 5.5 to 0.45 s, identical output                               | longer script                                           |
+| Commit    | Change                                  | Measured effect                                               | Trade-off                                                  |
+| --------- | --------------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------- |
+| `68f4c45` | Guides rendered to HTML at build time   | guide CPU 19-23 to 7-8 ms, first request 132 to 75 ms         | webpack loader to maintain                                 |
+| `04185af` | No course data in `/courses` HTML       | p50 28 to 14 ms, 74 to 8 KB gz                                | data lives in the JS bundle                                |
+| `ea4a98d` | Agent search index kept in memory       | p50 10.1 to 1.3 ms                                            | 1.6 MB; first query unchanged                              |
+| `2390a4c` | Folder listings read concurrently       | folder p95 under load 404-589 to 152-160 ms (with search)     | none                                                       |
+| `a76544b` | Site map tree built once per process    | `/guides` + `/sitemap` p50 17.6 to 14.4 ms                    | warm instances only                                        |
+| `81f4242` | Course pages rendered on the server     | JS 150 to 107 KB gz (with next row); fixes 8 hydration errors | "as of" uses the server's date                             |
+| `0082438` | Id list for middleware and course links | middleware 360 to 100 KB                                      | second generated file                                      |
+| `1cc7002` | Scheduling graph really loads lazily    | first-load JS 224 to 111 KB gz                                | graph data trimmed to its 8 courses                        |
+| `7bdcf62` | Links no longer prefetch                | 132 to 0 prefetches                                           | none against the original: a click always fetched the page |
+| `2f9cd8d` | Search index loads when search is used  | 78 KB less per page locally                                   | first results slower on slow networks (~130 to ~600 ms)    |
+| `811750c` | Smaller images                          | slow 4G LCP: home 1950 to 1624 ms, 404 2758 to 880 ms         | lossy WebP, PSNR above 41 dB                               |
+| `410d9e2` | Dates without Intl                      | first request -11 to -13 ms                                   | English only, as before                                    |
+| `2c61bef` | Unused parser left out of the bundle    | first request about -5 ms                                     | none known                                                 |
+| `ef56271` | Metadata from two git processes         | 5.5 to 0.45 s, identical output                               | longer script                                              |
 
 `916dd65` fixes three regressions found by an independent review: a stray file beside a guide broke
 the build, Enter pressed before search results arrived was lost, and wrong-case guide URLs gave a
@@ -103,6 +103,10 @@ the build, Enter pressed before search results arrived was lost, and wrong-case 
 | Build-time frontmatter index                        | 4 to 8 ms, first request only                                                  |
 | Faster course lookups                               | scans cost about 1 microsecond                                                 |
 | Hero preload at high priority, CSS purge, AVIF hero | no net gain, or a compatibility risk                                           |
+
+A first version of `7bdcf62` prefetched whole pages on hover, focus or touch (hovered click 342 to
+124 ms). It was dropped: Next reuses such a page for five minutes, so a click 40 seconds after a hover
+made no request, and a tab left open across a deploy could show the old page.
 
 ## Correctness
 

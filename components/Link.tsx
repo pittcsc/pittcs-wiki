@@ -1,40 +1,14 @@
-"use client"
-
 import NextLink from "next/link"
-import { useState, type ComponentProps } from "react"
+import type { ComponentProps } from "react"
 
 /**
- * next/link that prefetches on intent (hover, focus or touch) instead of for
- * every link in the viewport.
+ * next/link without prefetching.
  *
- * Every page here is rendered on demand, so each viewport prefetch costs a
- * server render yet only returns the router tree; the click still has to fetch
- * the page. Waiting for intent makes one request, for the page itself.
+ * Every page here is rendered on demand, so by default each link in view costs
+ * a server render yet only returns the router tree. Prefetching whole pages on
+ * hover is no better: Next reuses them for five minutes, so a tab left open
+ * across a deploy would show the old page.
  */
-export default function Link({
-  onMouseEnter,
-  onTouchStart,
-  onFocus,
-  ...props
-}: ComponentProps<typeof NextLink>) {
-  const [hasIntent, setHasIntent] = useState(false)
-
-  return (
-    <NextLink
-      {...props}
-      prefetch={hasIntent}
-      onMouseEnter={(e) => {
-        setHasIntent(true)
-        onMouseEnter?.(e)
-      }}
-      onTouchStart={(e) => {
-        setHasIntent(true)
-        onTouchStart?.(e)
-      }}
-      onFocus={(e) => {
-        setHasIntent(true)
-        onFocus?.(e)
-      }}
-    />
-  )
+export default function Link(props: ComponentProps<typeof NextLink>) {
+  return <NextLink {...props} prefetch={false} />
 }
