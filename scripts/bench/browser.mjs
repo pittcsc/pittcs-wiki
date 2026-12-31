@@ -9,6 +9,10 @@ import { tmpdir } from "node:os"
 import path from "node:path"
 import { arg, startServer } from "./lib.mjs"
 
+// Checked first, so that no server or browser is left running by the failure.
+if (!globalThis.WebSocket)
+  throw new Error("Use Node 22, or Node 20 with --experimental-websocket")
+
 const port = Number(arg("port", 4440))
 const runs = Number(arg("runs", 3))
 const mobile = arg("mobile", "0") === "1"
