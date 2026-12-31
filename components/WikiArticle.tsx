@@ -8,13 +8,11 @@ import SocialShare from "./SocialShare"
 import ExportPDFButton from "./ExportPDFButton"
 import { MDFrontMatterType } from "@/utils/frontmatter-parser"
 import { GuideMetadata, formatDate } from "@/utils/guide-metadata"
-import Markdown from "react-markdown"
-import remarkGfm from "remark-gfm"
-import rehypeSlug from "rehype-slug"
-import rehypeRaw from "rehype-raw"
 
 type WikiArticleProps = {
   file: string
+  /** The guide's body, from loadGuideHtml() */
+  html: string
   path: string
   frontmatter: MDFrontMatterType
   gitAuthorTime: string
@@ -29,6 +27,7 @@ export type HeadingType = {
 
 const WikiArticle = ({
   file,
+  html,
   path,
   frontmatter,
   gitAuthorTime,
@@ -118,14 +117,10 @@ const WikiArticle = ({
               )}
             </header>
             <FreshnessDisclaimer lastUpdated={gitAuthorTime} />
-            <div className="blog-post-content">
-              <Markdown
-                remarkPlugins={[remarkGfm]}
-                rehypePlugins={[rehypeRaw, rehypeSlug]}
-              >
-                {relevantContent}
-              </Markdown>
-            </div>
+            <div
+              className="blog-post-content"
+              dangerouslySetInnerHTML={{ __html: html }}
+            />
             <RelatedGuides related={frontmatter.related} />
             <SocialShare title={frontmatter.title} />
             <div className={"my-4 sm:w-full md:w-auto"}>

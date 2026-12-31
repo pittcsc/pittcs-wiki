@@ -13,13 +13,14 @@ const nextConfig = {
   },
   webpack: (config) => {
     config.module.rules.push({
-      test: /\.md$/,
-      use: "raw-loader",
-    })
-
-    config.module.rules.push({
-      test: /\.mdx$/,
-      use: "raw-loader",
+      test: /\.mdx?$/,
+      oneOf: [
+        {
+          resourceQuery: /html/,
+          use: path.resolve(__dirname, "scripts/guide-html-loader.js"),
+        },
+        { use: "raw-loader" },
+      ],
     })
 
     config.resolve.fallback = {

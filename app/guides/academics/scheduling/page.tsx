@@ -4,6 +4,7 @@ import WikiArticle from "@/components/WikiArticle"
 import { notFound } from "next/navigation"
 import { promises as fs } from "fs"
 import path from "path"
+import { loadGuideHtml } from "@/utils/guide-html"
 import { loadGuideMetadataServer } from "@/utils/guide-metadata"
 
 import ElectivesRankingTable from "@/components/ElectivesRankingTable"
@@ -17,6 +18,7 @@ export default async function SchedulingPage() {
     const mdxPath = path.resolve(safeBasePath, curPath + ".mdx")
 
     let curFile = null
+    let extension = ".md"
     try {
       if ((await fs.stat(mdPath)).isFile()) {
         curFile = await fs.readFile(mdPath, "utf-8")
@@ -29,6 +31,7 @@ export default async function SchedulingPage() {
       try {
         if ((await fs.stat(mdxPath)).isFile()) {
           curFile = await fs.readFile(mdxPath, "utf-8")
+          extension = ".mdx"
         }
       } catch (e) {
         // .mdx file doesn't exist
@@ -40,6 +43,7 @@ export default async function SchedulingPage() {
     }
 
     const fileFrontMatter = getMDFrontMatter(curFile)
+    const html = await loadGuideHtml(curPath + extension)
     const guideId = `guide-${curPath}`
 
     let metadata = undefined
@@ -54,6 +58,7 @@ export default async function SchedulingPage() {
       <>
         <WikiArticle
           file={curFile}
+          html={html.article}
           path={"guides/" + curPath}
           frontmatter={fileFrontMatter}
           gitAuthorTime=""
