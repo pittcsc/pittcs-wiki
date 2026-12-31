@@ -41,7 +41,7 @@ jobs:
         run: |
           git config --global user.name 'GitHub Action'
           git config --global user.email 'action@github.com'
-          git add data/CourseInfoData.ts
+          git add data/CourseInfoData.ts data/course-ids.json
           # Only commit if there are changes
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update course data" && git push -u origin course-update)
           gh pr create --fill --base main

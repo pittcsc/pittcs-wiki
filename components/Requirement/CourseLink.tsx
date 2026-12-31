@@ -1,17 +1,6 @@
-import { CourseInfoData } from "@/data/CourseInfoData"
+import courseIds from "@/data/course-ids.json"
 import { cleanCourseId } from "@/utils/course-namer"
 import Link from "next/link"
-
-const coursesWithWikiPages = CourseInfoData.courses.reduce(
-  (acc: any, current: any) => {
-    acc[current.id] = true
-    if (current.replaces) {
-      acc[current.replaces] = true
-    }
-    return acc
-  },
-  {}
-)
 
 type CourseLinkProps = {
   id: any
@@ -20,7 +9,7 @@ type CourseLinkProps = {
 const CourseLink = ({ id }: CourseLinkProps) => {
   if (!id || typeof id !== "string") return null
   const cleanedId = cleanCourseId(id)
-  if (coursesWithWikiPages[id]) {
+  if (courseIds.includes(id)) {
     return <Link href={`/courses/${id}`}>{cleanedId}</Link>
   } else {
     return (
