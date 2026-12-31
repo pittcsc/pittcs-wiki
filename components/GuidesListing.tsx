@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/Link"
 // @ts-ignore
 import academicsGuide from "@/data/guides/academics/index.md"
 // @ts-ignore

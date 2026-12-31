@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/Link"
 import { SearchResult } from "@/utils/search"
 import { BookOpen, Code, CornerDownLeft } from "lucide-react"
 

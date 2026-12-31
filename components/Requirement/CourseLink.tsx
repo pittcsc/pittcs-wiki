@@ -1,6 +1,6 @@
 import courseIds from "@/data/course-ids.json"
 import { cleanCourseId } from "@/utils/course-namer"
-import Link from "next/link"
+import Link from "@/components/Link"
 
 type CourseLinkProps = {
   id: any

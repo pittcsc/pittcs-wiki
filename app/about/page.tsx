@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/Link"
 import Breadcrumb from "@/components/Breadcrumb"
 
 export default function AboutPage() {

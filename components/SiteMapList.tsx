@@ -1,6 +1,6 @@
 import { getMDFrontMatter } from "@/utils/frontmatter-parser"
 import { Dirent } from "fs"
-import Link from "next/link"
+import Link from "@/components/Link"
 
 type SiteMapTree = {
   title: string
