@@ -1,9 +1,6 @@
-// Cold-start benchmark: what the first request in a fresh server process costs.
 //   node scripts/bench/cold.mjs [--dir .] [--base ../other] [--port 4500] [--n 8] [--routes home,guide] [--prime /robots.txt] [--json out.json]
-// Every sample is a new `next start` process, and the builds take turns.
-//   boot    spawn until Next is ready, before any request (the app has no say in it)
-//   first   the first request; its CPU includes background JIT and GC threads
-//   second  the same request again, so first - second is the one-off cost
+// The same request is sent twice, so that first - second is the one-off cost.
+// Boot is reported apart because the app has no say in it.
 // --prime requests that URL first, which moves the one-off cost of Next itself and
 // the middleware out of `first` and leaves the cost of the route.
 // The files are in the OS page cache, so a real cold disk is slower than this.
@@ -53,11 +50,11 @@ async function sample(dir, url) {
 }
 
 const samples = dirs.map(() => names.map(() => []))
-for (const dir of dirs) await sample(dir, "/") // fill the page cache
+for (const dir of dirs) await sample(dir, "/") // or the first sample pays for disk reads
 for (let round = 0; round < n; round++)
   for (const [r, name] of names.entries())
     for (let i = 0; i < dirs.length; i++) {
-      const b = (i + round) % dirs.length // AB, BA, AB, ...
+      const b = (i + round) % dirs.length // so neither build always goes first
       samples[b][r].push(await sample(dirs[b], routes[name]))
     }
 

@@ -3,7 +3,7 @@
 import { useEffect } from "react"
 import { SetDocumentTitle } from "@/utils/set-document-title"
 
-/** Sets the tab title from a server component, without shipping page data. */
+// Its own client component, so a page can stay on the server and not ship its data.
 const PageTitle = ({ title }: { title: string }) => {
   useEffect(() => {
     SetDocumentTitle(title)

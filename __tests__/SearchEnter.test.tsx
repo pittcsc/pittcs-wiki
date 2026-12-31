@@ -19,7 +19,6 @@ const index = {
 
 let respond: (response: unknown) => void
 
-/** Type a query and press Enter while the index is still downloading. */
 const searchEarly = async () => {
   global.fetch = jest.fn(() => new Promise((r) => (respond = r))) as any
   render(<Search />)

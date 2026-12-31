@@ -74,7 +74,7 @@ function splitMarkdownIntoChunks(
   return chunks
 }
 
-// Text is lowercased once, when the index is built, not on every query.
+// Lowercased up front so that queries don't each repeat the work.
 type IndexedGuide = {
   title: string
   url: string

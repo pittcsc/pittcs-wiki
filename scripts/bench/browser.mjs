@@ -1,8 +1,7 @@
-// Cold-visit network cost per page, measured in headless Chrome (no dependencies).
 //   node scripts/bench/browser.mjs [--dir .] [--port 4440] [--runs 3] [--mobile 1]
 //     [--scroll 1] [--throttle 1] [--pages /,/courses] [--json out.json]
-// Each visit uses a fresh browser context, so nothing is cached. Bytes are what
-// crossed the wire. --scroll visits every viewport, as a reader would.
+// Each visit uses a fresh browser context, so nothing is cached. --scroll exists
+// because links and images may only load once they come into view.
 // Set CHROME to the browser binary if it is not in the default macOS location.
 import { spawn } from "node:child_process"
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs"
@@ -119,7 +118,7 @@ async function visit(url) {
     mobile,
   })
   if (throttle)
-    // "Slow 4G", as used by Lighthouse
+    // Lighthouse's "Slow 4G", so results can be compared with its reports
     await cmd("Network.emulateNetworkConditions", {
       offline: false,
       latency: 150,
@@ -210,7 +209,8 @@ async function visit(url) {
 
 const out = {}
 try {
-  await visit(pages[0]) // warm the server and the image optimiser
+  // Otherwise the first page is charged for the server's start-up work.
+  await visit(pages[0])
   for (const page of pages) await visit(page)
   for (const page of pages) {
     const all = []

@@ -1,6 +1,6 @@
-// Server benchmark: per-route-class latency, then mixed closed- and open-loop load.
 //   node scripts/bench/server.mjs [--dir .] [--base ../other] [--port 4100] [--n 120] [--seconds 6] [--json out.json]
-// Requires a finished `next build` in each directory. Run it with nothing else busy.
+// Requires a finished `next build` in each directory. Other load on
+// the machine skews the results.
 // With --base both servers run side by side and take turns in short blocks, so
 // machine drift hits both equally; the change is printed next to its noise.
 import { writeFileSync } from "node:fs"
@@ -13,7 +13,7 @@ const ROUNDS = 6
 const port = Number(arg("port", 4100))
 const perRound = Math.ceil(Number(arg("n", 120)) / ROUNDS)
 const seconds = Number(arg("seconds", 6))
-const rate = Number(arg("rate", 40)) // open-loop arrivals per second
+const rate = Number(arg("rate", 40))
 
 const dirs = [arg("base"), arg("dir", ".")].filter(Boolean)
 const builds = []
@@ -48,7 +48,7 @@ const queries = [
 ]
 const classes = {
   home: ["/"],
-  guide: guides, // every guide and guide folder
+  guide: guides,
   guidesIndex: ["/guides"],
   courses: ["/courses"],
   course: all.filter((u) => /^\/courses\/[A-Z]/.test(u)),
@@ -58,7 +58,7 @@ const classes = {
   markdown: guides.map((g) => `${g}.md`),
   searchIndex: ["/api/search-index"],
 }
-// Assumed traffic mix (no analytics available): mostly guides, then courses.
+// An assumption, because no analytics were available.
 const mix = {
   guide: 50,
   home: 15,
@@ -76,13 +76,12 @@ const quantiles = (a) =>
   Object.fromEntries(
     [50, 95, 99].map((p) => [`p${p}`, percentile(sorted(a), p)])
   )
-/** Run fn and return the server CPU ms it used. */
 const cpuOf = async (b, fn) => {
   const before = await b.server.stats()
   await fn()
   return (await b.server.stats()).cpu - before.cpu
 }
-/** Visit the builds in alternating order: AB, BA, AB, ... */
+// Alternates the order, so neither build always runs on the warmer machine.
 const eachBuild = async (round, fn) => {
   for (const b of round % 2 ? [...builds].reverse() : builds) await fn(b)
 }
@@ -117,7 +116,7 @@ for (let round = 0; round < ROUNDS; round++)
       b.classes[name].rounds.push({ ms, ttfb, cpuMs: cpu / perRound })
     })
 
-// Deterministic weighted sequence so every build and run sees the same requests.
+// Seeded, so that every build and run sees the same requests.
 const bag = Object.entries(mix).flatMap(([k, w]) => Array(w).fill(k))
 const random = (seed) => () =>
   (seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 2 ** 32
@@ -129,9 +128,9 @@ const pick = (rand) => {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const slice = (seconds * 1000) / ROUNDS
 
-/** 10 clients in a closed loop: saturates the server, so it measures capacity.
- *  Load continues, unrecorded, until every request begun in the window is done;
- *  otherwise the slowest ones finish on an idle server and look fast. */
+// A closed loop saturates the server, so this measures capacity. Load continues,
+// unrecorded, until every request begun in the window is done; otherwise the
+// slowest ones would finish on an idle server and look fast.
 const closed = async (b, rand, ms) => {
   const lat = []
   let done = 0
@@ -165,8 +164,8 @@ const closed = async (b, rand, ms) => {
     rss: end.rss,
   }
 }
-/** Arrivals on a fixed schedule, timed from when each was due, so a stall is
- *  charged to every request it delays (no coordinated omission). */
+// Timed from when each request was due, so a stall is charged to every request
+// it delays (no coordinated omission).
 const open = async (b, rand, ms) => {
   const lat = []
   const inFlight = []
@@ -248,8 +247,7 @@ for (const r of results) {
   console.table({ "p50 under mixed load": round2(r.loadedP50) })
 }
 
-// Change of --dir against --base over all samples, and the range the paired
-// rounds spanned. Six rounds agree in sign by chance once in 32, so believe a
+// Six rounds agree in sign by chance once in 32, so believe a
 // change only if the range excludes zero AND it beats the noise of an A/A run
 // (--base and --dir the same build).
 let change

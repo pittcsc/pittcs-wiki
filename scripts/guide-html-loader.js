@@ -1,12 +1,10 @@
 const path = require("path")
 
-// Webpack loader for `import("...md?html")`: renders a guide's markdown to HTML
-// at build time, so requests (cold starts included) never run the markdown
-// pipeline. The guide pages insert the result where they used to render
-// <Markdown>. In `next dev`, webpack re-runs this when a guide is edited.
+// Guides only change at deploy, so rendering them at build time spares every
+// request, cold starts included, the markdown pipeline.
 module.exports = function guideHtmlLoader(source) {
   const callback = this.async()
-  // Re-render cached guides when the markdown packages are upgraded.
+  // Otherwise webpack's cache keeps the old HTML when a markdown package is upgraded.
   this.addDependency(path.resolve(__dirname, "../package-lock.json"))
   render(source, this.resourcePath.endsWith("index.md")).then((html) => {
     callback(
@@ -37,14 +35,13 @@ async function render(source, isIndex) {
   const toHtml = (markdown, plugins) =>
     renderToStaticMarkup(createElement(Markdown, plugins, markdown))
 
-  // Where the closing "---" starts, or -1 if the guide has no frontmatter
   const frontmatterEnd = source.startsWith("---")
     ? source.indexOf("---", 2)
     : -1
   const hasFrontmatter = frontmatterEnd !== -1
   return {
-    // The guide's own page. Starts at the closing "---", which Markdown turns into
-    // the line between the guide's header and its text.
+    // The closing "---" is kept on purpose: Markdown turns it into the line
+    // between the guide's header and its text.
     article: toHtml(
       hasFrontmatter ? source.slice(frontmatterEnd, -1) : source,
       {
@@ -52,7 +49,6 @@ async function render(source, isIndex) {
         rehypePlugins: [rehypeRaw, rehypeSlug],
       }
     ),
-    // The introduction above a folder's guide cards (index.md only)
     folder: isIndex
       ? toHtml(hasFrontmatter ? source.slice(frontmatterEnd + 3, -1) : source, {
           rehypePlugins: [rehypeRaw],

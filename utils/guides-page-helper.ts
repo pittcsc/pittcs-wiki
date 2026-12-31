@@ -37,7 +37,7 @@ export const GetFolderInformation = async (curPath: string) => {
     const filePath = path.resolve(safePath, relativePath)
     // Ensure file is within the allowed directory
     if (!filePath.startsWith(safeBasePath + path.sep)) {
-      return null // Skip files outside the allowed directory
+      return null
     }
     const frontMatter = getMDFrontMatter(await fs.readFile(filePath, "utf-8"))
     return {

@@ -133,24 +133,19 @@ function runGit(args, input) {
   return execFileSync("git", args, { input, maxBuffer: Infinity })
 }
 
-/**
- * Path relative to the repository root, with the forward slashes git uses
- */
+// Git uses forward slashes, even on Windows.
 function toGitPath(filePath) {
   return path.relative(process.cwd(), filePath).split(path.sep).join("/")
 }
 
-/**
- * Commits (newest first) that touched each file, keyed by its current path.
- * Same result as running `git log --follow -- <file>` for every file, but one
- * git process reads the history once for all of them.
- */
+// Stands in for `git log --follow -- <file>`, which would start a process per
+// guide and read the whole history each time.
 function readHistories(gitPaths) {
   const histories = new Map(gitPaths.map((p) => [p, { all: [] }]))
-  // The name each file had at the point in history reached so far
+  // Commits come newest first, so older ones may know a guide by an earlier name.
   const nameAtCommit = new Map(gitPaths.map((p) => [p, p]))
 
-  // With -z every field is NUL-terminated; \x01 marks the start of a commit
+  // Paths and names can contain spaces and newlines, hence -z and \x01.
   const output = runGit([
     "log",
     "--find-copies-harder", // --follow also follows copies of unchanged files
@@ -163,7 +158,6 @@ function readHistories(gitPaths) {
     const [hash, date, author_name, author_email, ...changes] =
       record.split("\0")
 
-    // Changed path -> previous path (the same unless renamed or copied)
     const previousNames = new Map()
     for (let i = 0; i < changes.length; ) {
       const status = changes[i].trim()
@@ -189,10 +183,8 @@ function readHistories(gitPaths) {
   return histories
 }
 
-/**
- * File contents for `<commit>:<path>` specs, read by a single git process.
- * Specs that do not exist (e.g. before a rename) are left out of the result.
- */
+// One process for all of them, because starting git for each took most of the
+// script's time.
 function readContents(specs) {
   const contents = new Map()
   if (specs.length === 0) return contents
@@ -200,10 +192,11 @@ function readContents(specs) {
   const output = runGit(["cat-file", "--batch"], specs.join("\n") + "\n")
   let offset = 0
   for (const spec of specs) {
-    // Each entry is "<oid> blob <size>\n<content>\n" or "<spec> missing\n"
+    // Contents can hold newlines, so entries are cut by the size in their header.
     const headerEnd = output.indexOf("\n", offset)
     const header = output.toString("utf-8", offset, headerEnd)
     offset = headerEnd + 1
+    // Expected: a guide has no contents at this path before a rename.
     if (header.endsWith(" missing")) continue
     const size = Number(header.split(" ")[2])
     contents.set(spec, output.toString("utf-8", offset, offset + size))
@@ -212,9 +205,6 @@ function readContents(specs) {
   return contents
 }
 
-/**
- * Read everything getGitMetadata needs from git, for all guides at once
- */
 function readGitHistory(guideFiles) {
   try {
     const histories = readHistories(guideFiles.map(toGitPath))
@@ -235,7 +225,6 @@ async function getGitMetadata(filePath, { histories, contents }) {
   try {
     const relativePath = toGitPath(filePath)
 
-    // Get all commits for this file (newest first)
     const logs = histories.get(relativePath)
 
     if (!logs || logs.all.length === 0) {

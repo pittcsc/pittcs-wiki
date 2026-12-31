@@ -27,10 +27,8 @@ export const useSearch = () => {
     }
   }, [])
 
-  // Fetch the prebuilt search index (built server-side; the guide markdown
-  // can't be read in the browser). Called when the user reaches for search, so
-  // pages where nobody searches don't pay for it. Safe to call repeatedly; a
-  // failed load is retried on the next call.
+  // Called when the user reaches for search, so that pages where nobody
+  // searches don't pay for the index.
   const loadIndex = useCallback(async () => {
     if (indexRef.current || isFetchingRef.current) return
     isFetchingRef.current = true
@@ -63,7 +61,8 @@ export const useSearch = () => {
       setQuery(newQuery)
       setIsLoading(!!newQuery.trim())
       loadIndex()
-      pendingQueryRef.current = null // superseded by this one
+      // Otherwise the older query's results could replace this one's.
+      pendingQueryRef.current = null
 
       if (debounceTimerRef.current) {
         clearTimeout(debounceTimerRef.current)

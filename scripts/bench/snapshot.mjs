@@ -1,31 +1,26 @@
-// Correctness oracle: records status, headers and body of every public URL so two
-// builds can be compared.
 //   node scripts/bench/snapshot.mjs --dir . --port 4200 --out snap.json
-// Covers documents, client navigations and prefetches, HEAD and gzip. It does not
-// run a browser, so client-side behaviour and hydration still need a look.
 //   node scripts/bench/snapshot.mjs --compare a.json b.json
+// No browser is run, so client-side behaviour and hydration still need a look.
 import { readFileSync, writeFileSync } from "node:fs"
 import path from "node:path"
 import { gunzipSync } from "node:zlib"
 import { arg, request, startServer } from "./lib.mjs"
 
-// Things that legitimately differ between builds: asset hashes and the build id.
+// Asset hashes and the build id differ between any two builds.
 const normalise = (s) =>
   s
     .replace(/([-/])[0-9a-f]{16}\.(js|css)/g, "$1<hash>.$2")
     .replace(/(\/_next\/static\/)[\w-]{21}\//g, "$1<id>/")
-    // "buildId" in a document's payload; first element of a navigation payload.
+    // Matched by position: a bare 21-character id could be ordinary text.
     .replace(/("buildId":"|^\[\{"\$":\[")[\w-]{21}(?=")/g, "$1<id>")
 const BUILD_TIME = {
   "/sitemap.xml": /(?<=<lastmod>)[^<]+/g,
   "/api/search-index": /(?<="buildTime":")[^"]+/g,
 }
 
-/**
- * React flight payload as one canonical value. Row ids, row order, client module
- * ids and chunk lists all vary with stream timing or bundling, so references are
- * replaced by the rows they point at and modules by their export name.
- */
+// Row ids, row order, client module ids and chunk lists all vary with stream
+// timing or bundling, so references are replaced by the rows they point at and
+// modules by their export name.
 const parseFlight = (text) => {
   const buf = Buffer.from(text)
   const rows = new Map()
@@ -34,7 +29,7 @@ const parseFlight = (text) => {
     if (colon === -1) throw new Error("row without an id")
     const id = buf.toString("utf8", i, colon)
     if (buf[colon + 1] === 0x54) {
-      // T<hex byte length>,<text>
+      // Text rows can contain newlines, so they carry their length in hex bytes.
       const comma = buf.indexOf(",", colon)
       const end =
         comma + 1 + parseInt(buf.toString("utf8", colon + 2, comma), 16)
@@ -99,10 +94,8 @@ const flightOf = (html) =>
     .map(([, chunk]) => chunk)
     .join("")
 
-// The parts of a response, from most to least noticeable. "visible" is what a
-// reader or crawler sees, stylesheets included; "payload" is what React hydrates
-// or navigates with; "assets" is which framework scripts are requested, which
-// any bundling change alters, so it is counted but is not a failure.
+// Split so that harmless differences don't hide ones a reader would see. Any
+// bundling change alters "assets", so it is counted but is not a failure.
 const SCRIPTS =
   /<script[^>]* src="\/_next\/static\/[^>]*><\/script>|<link rel="preload" as="script"[^>]*>/g
 const split = (url, type = "", body) => {
@@ -116,7 +109,7 @@ const split = (url, type = "", body) => {
     visible: normalise(
       html.replace(SCRIPTS, "").replace(/<!--[\s\S]*?-->/g, "")
     ),
-    // Comments are React's text and Suspense boundaries.
+    // React hydrates by these comments, so a change in them matters.
     payload:
       (html.match(/<!--[\s\S]*?-->/g) ?? []).join("") +
       (flight && canonicalFlight(flight)),
@@ -180,7 +173,7 @@ const guides = pages.filter((u) => u.startsWith("/guides/"))
 const urls = new Set([
   ...pages,
   ...pages.map((u) => (u === "/" ? "/index.md" : `${u}.md`)),
-  ...guides.map((u) => u.replace("/guides", "")), // category redirects
+  ...guides.map((u) => u.replace("/guides", "")),
   ...guides.map((u) => `/guides/.${u.slice(7)}`), // odd but currently accepted
   "/guides/career/resume.md/",
   "/guides/nope",
@@ -238,7 +231,7 @@ const record = (url, r) => ({
     ).toString()
   ),
 })
-// What the client router sends: a navigation from the home page, and a prefetch.
+// With the client router's headers, the same URL returns a different response.
 const RSC = {
   rsc: "1",
   "next-url": "/",

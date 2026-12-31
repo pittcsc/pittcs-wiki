@@ -2,12 +2,8 @@ import { CourseInfoData } from "@/data/CourseInfoData"
 import { CoreCoursesData } from "@/data/CoreCoursesData"
 import { courseCategorizer } from "@/utils/course-categorizer"
 
-// Merge CoreCoursesData into CourseInfoData
 const mergedCourses = CourseInfoData.courses.map((course) => {
-  // Try to find matching core course data
-  // CoreCoursesData keys are like "401", "445" etc.
-  // course.id is like "CS0401", "CS0445"
-  // We need to extract the number part and remove leading zeros (e.g. "CS0445" -> "445")
+  // CoreCoursesData has no prefix or leading zeros: "CS0445" is "445" there.
   const courseNumber = parseInt(course.id.replace(/\D/g, ""), 10).toString()
   const coreData = CoreCoursesData[courseNumber]
 

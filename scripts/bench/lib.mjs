@@ -1,4 +1,3 @@
-// Shared helpers for the benchmark and snapshot scripts. Node built-ins only.
 import { spawn } from "node:child_process"
 import { once } from "node:events"
 import http from "node:http"
@@ -43,8 +42,8 @@ export function request(
 
 const preload = path.join(import.meta.dirname, "stats.cjs")
 
-/** Start `next start` for an already built checkout; resolves once it answers
- *  /robots.txt or, with `cold`, once it is listening but has served nothing. */
+// Checking readiness with a request would warm the server up, so `cold` waits for
+// Next's own ready message instead.
 export async function startServer(
   dir,
   port,
@@ -78,7 +77,6 @@ export async function startServer(
   }
   return {
     child,
-    /** CPU ms used so far and current RSS in MB, from the server itself. */
     stats: async () => {
       child.send("stats")
       return (await once(child, "message"))[0]
@@ -92,6 +90,5 @@ export async function startServer(
   }
 }
 
-/** Nearest-rank percentile of an ascending array. */
 export const percentile = (sorted, p) =>
   sorted[Math.max(0, Math.ceil((p / 100) * sorted.length) - 1)]

@@ -35,7 +35,7 @@ const Search = () => {
   const containerRef = useRef<HTMLDivElement>(null)
   const inlineInputRef = useRef<HTMLInputElement>(null)
   const paletteInputRef = useRef<HTMLInputElement>(null)
-  // Enter was pressed before the results arrived
+  // The index loads on demand, so Enter can come before there are results.
   const enterPendingRef = useRef(false)
   const router = useRouter()
 
@@ -102,7 +102,7 @@ const Search = () => {
     [router, closeAll]
   )
 
-  // Honour an early Enter, unless search was closed in the meantime
+  // Leaving the page after the reader has closed search would surprise them.
   useEffect(() => {
     if (!enterPendingRef.current || isLoading) return
     enterPendingRef.current = false

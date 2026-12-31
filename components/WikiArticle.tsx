@@ -12,7 +12,6 @@ import { GuideMetadata } from "@/utils/guide-metadata"
 
 type WikiArticleProps = {
   file: string
-  /** The guide's body, from loadGuideHtml() */
   html: string
   path: string
   frontmatter: MDFrontMatterType
@@ -35,7 +34,8 @@ const WikiArticle = ({
   lastUpdatedString,
   metadata,
 }: WikiArticleProps) => {
-  // Same slice as scripts/guide-html-loader.js: all of it without frontmatter
+  // Must match the slice in scripts/guide-html-loader.js, or the table of
+  // contents would not fit the article.
   const startIndex = file.startsWith("---") ? file.indexOf("---", 2) : -1
   const relevantContent = startIndex === -1 ? file : file.slice(startIndex, -1)
 

@@ -1,6 +1,4 @@
-// CPU-profile the server under one route class and render a flame graph.
 //   node scripts/bench/profile.mjs --dir . --urls /guides/career/resume,/ --out flame.svg [--port 4300] [--n 200]
-// Writes the SVG, a sibling .cpuprofile, and prints self time by module and function.
 import {
   mkdtempSync,
   readdirSync,
@@ -24,7 +22,8 @@ const server = await startServer(path.resolve(arg("dir", ".")), port, [
 for (let i = 0; i < n; i++) await request(port, urls[i % urls.length])
 await server.stop()
 
-// The server process is the one with the most samples.
+// Every node process writes a profile, but only the server's is of interest, and
+// it has the most samples.
 const profiles = readdirSync(tmp).map((f) => ({
   f,
   p: JSON.parse(readFileSync(path.join(tmp, f), "utf8")),

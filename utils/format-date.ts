@@ -13,11 +13,8 @@ const MONTHS = [
   "December",
 ]
 
-/**
- * "January 5, 2025", or "Jan 5, 2025" with a short month. Same text as
- * toLocaleDateString("en-US"), whose first call in a process loads the locale
- * data and so held up the first page a new server instance rendered.
- */
+// Not toLocaleDateString("en-US"), which gives the same text: its first call in a
+// process loads the locale data, holding up the first page of a new server.
 export function formatDate(
   dateString: string,
   month: "long" | "short" = "long"
