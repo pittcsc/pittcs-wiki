@@ -1,11 +1,10 @@
 #!/usr/bin/env node
 
-const simpleGit = require("simple-git")
+const { execFileSync } = require("child_process")
 const fs = require("fs").promises
 const path = require("path")
 const matter = require("gray-matter")
 
-const git = simpleGit()
 const guidesDir = path.join(process.cwd(), "data/guides")
 const outputDir = path.join(process.cwd(), "public")
 const outputFile = path.join(outputDir, "guide-metadata.json")
@@ -130,15 +129,114 @@ async function getGuideFiles(dirPath, arrayOfFiles = []) {
   return arrayOfFiles
 }
 
+function runGit(args, input) {
+  return execFileSync("git", args, { input, maxBuffer: Infinity })
+}
+
+/**
+ * Path relative to the repository root, with the forward slashes git uses
+ */
+function toGitPath(filePath) {
+  return path.relative(process.cwd(), filePath).split(path.sep).join("/")
+}
+
+/**
+ * Commits (newest first) that touched each file, keyed by its current path.
+ * Same result as running `git log --follow -- <file>` for every file, but one
+ * git process reads the history once for all of them.
+ */
+function readHistories(gitPaths) {
+  const histories = new Map(gitPaths.map((p) => [p, { all: [] }]))
+  // The name each file had at the point in history reached so far
+  const nameAtCommit = new Map(gitPaths.map((p) => [p, p]))
+
+  // With -z every field is NUL-terminated; \x01 marks the start of a commit
+  const output = runGit([
+    "log",
+    "--find-copies-harder", // --follow also follows copies of unchanged files
+    "--name-status",
+    "-z",
+    "--format=%x01%H%x00%aI%x00%aN%x00%aE",
+  ]).toString("utf-8")
+
+  for (const record of output.split("\x01").slice(1)) {
+    const [hash, date, author_name, author_email, ...changes] =
+      record.split("\0")
+
+    // Changed path -> previous path (the same unless renamed or copied)
+    const previousNames = new Map()
+    for (let i = 0; i < changes.length; ) {
+      const status = changes[i].trim()
+      if (status.startsWith("R") || status.startsWith("C")) {
+        previousNames.set(changes[i + 2], changes[i + 1])
+        i += 3
+      } else if (status) {
+        previousNames.set(changes[i + 1], changes[i + 1])
+        i += 2
+      } else {
+        i++
+      }
+    }
+
+    for (const gitPath of gitPaths) {
+      const previousName = previousNames.get(nameAtCommit.get(gitPath))
+      if (previousName === undefined) continue
+      nameAtCommit.set(gitPath, previousName)
+      histories.get(gitPath).all.push({ hash, date, author_name, author_email })
+    }
+  }
+
+  return histories
+}
+
+/**
+ * File contents for `<commit>:<path>` specs, read by a single git process.
+ * Specs that do not exist (e.g. before a rename) are left out of the result.
+ */
+function readContents(specs) {
+  const contents = new Map()
+  if (specs.length === 0) return contents
+
+  const output = runGit(["cat-file", "--batch"], specs.join("\n") + "\n")
+  let offset = 0
+  for (const spec of specs) {
+    // Each entry is "<oid> blob <size>\n<content>\n" or "<spec> missing\n"
+    const headerEnd = output.indexOf("\n", offset)
+    const header = output.toString("utf-8", offset, headerEnd)
+    offset = headerEnd + 1
+    if (header.endsWith(" missing")) continue
+    const size = Number(header.split(" ")[2])
+    contents.set(spec, output.toString("utf-8", offset, offset + size))
+    offset += size + 1
+  }
+  return contents
+}
+
+/**
+ * Read everything getGitMetadata needs from git, for all guides at once
+ */
+function readGitHistory(guideFiles) {
+  try {
+    const histories = readHistories(guideFiles.map(toGitPath))
+    const specs = [...histories].flatMap(([gitPath, { all }]) =>
+      all.map((commit) => `${commit.hash}:${gitPath}`)
+    )
+    return { histories, contents: readContents(specs) }
+  } catch (error) {
+    console.warn("Error reading git history:", error.message)
+    return { histories: new Map(), contents: new Map() }
+  }
+}
+
 /**
  * Extract git metadata for a file with smart author attribution
  */
-async function getGitMetadata(filePath) {
+async function getGitMetadata(filePath, { histories, contents }) {
   try {
-    const relativePath = path.relative(process.cwd(), filePath)
+    const relativePath = toGitPath(filePath)
 
-    // Get all commits for this file (oldest first)
-    const logs = await git.log({ file: relativePath, maxCount: 1000 })
+    // Get all commits for this file (newest first)
+    const logs = histories.get(relativePath)
 
     if (!logs || logs.all.length === 0) {
       console.warn(`No git history found for ${relativePath}`)
@@ -160,10 +258,9 @@ async function getGitMetadata(filePath) {
     const lastCommit = logs.all[0] // Most recent
 
     // Get the original file content (from first commit)
-    let originalContent = ""
-    try {
-      originalContent = await git.show([`${firstCommit.hash}:${relativePath}`])
-    } catch (error) {
+    let originalContent = contents.get(`${firstCommit.hash}:${relativePath}`)
+    if (originalContent === undefined) {
+      originalContent = ""
       // If we can't get original content, try current file
       try {
         originalContent = await fs.readFile(filePath, "utf-8")
@@ -194,10 +291,8 @@ async function getGitMetadata(filePath) {
       }
 
       // Get file content at this commit
-      let commitContent = ""
-      try {
-        commitContent = await git.show([`${commit.hash}:${relativePath}`])
-      } catch (error) {
+      const commitContent = contents.get(`${commit.hash}:${relativePath}`)
+      if (commitContent === undefined) {
         // If we can't get commit content, skip this commit
         continue
       }
@@ -282,6 +377,7 @@ async function generateMetadata() {
     const guideFiles = await getGuideFiles(guidesDir)
     console.log(`Found ${guideFiles.length} guide files`)
 
+    const gitHistory = readGitHistory(guideFiles)
     const metadata = {}
 
     for (const filePath of guideFiles) {
@@ -295,7 +391,7 @@ async function generateMetadata() {
         const { data: frontmatter } = matter(fileContent)
         const wordCount = countWords(fileContent)
         const readingTime = calculateReadingTime(wordCount)
-        const gitData = await getGitMetadata(filePath)
+        const gitData = await getGitMetadata(filePath, gitHistory)
 
         metadata[guideId] = {
           path: relativePath,
