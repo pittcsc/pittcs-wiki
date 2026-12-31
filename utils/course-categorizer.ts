@@ -30,7 +30,7 @@ export const courseCategorizer = (
   }, {})
 
   let categorized = categories.map((category) => {
-    category.courses = category.courses
+    const courses = category.courses
       .flatMap((id: any) => {
         if (courseMap[id]) {
           courseMap[id].used = false
@@ -42,7 +42,7 @@ export const courseCategorizer = (
         }
       })
       .filter((course: CoursesDataType) => !!course)
-    return category
+    return { ...category, courses }
   })
 
   return categorized
