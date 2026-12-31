@@ -43,7 +43,8 @@ async function render(source, isIndex) {
     : -1
   const hasFrontmatter = frontmatterEnd !== -1
   return {
-    // The guide's own page
+    // The guide's own page. Starts at the closing "---", which Markdown turns into
+    // the line between the guide's header and its text.
     article: toHtml(
       hasFrontmatter ? source.slice(frontmatterEnd, -1) : source,
       {
