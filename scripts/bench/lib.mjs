@@ -1,5 +1,6 @@
 // Shared helpers for the benchmark and snapshot scripts. Node built-ins only.
-import { spawn, execFileSync } from "node:child_process"
+import { spawn } from "node:child_process"
+import { once } from "node:events"
 import http from "node:http"
 import path from "node:path"
 
@@ -34,19 +35,23 @@ export function request(
       }
     )
     req.on("error", reject)
+    // A response that never ends must fail the run, not hang it.
+    req.setTimeout(20000, () => req.destroy(new Error(`timeout: ${url}`)))
     req.end(body)
   })
 }
+
+const preload = path.join(import.meta.dirname, "stats.cjs")
 
 /** Start `next start` for an already built checkout; resolves once it answers. */
 export async function startServer(dir, port, nodeArgs = []) {
   const bin = path.join(dir, "node_modules/next/dist/bin/next")
   const child = spawn(
     process.execPath,
-    [...nodeArgs, bin, "start", "-p", String(port)],
+    ["--require", preload, ...nodeArgs, bin, "start", "-p", String(port)],
     {
       cwd: dir,
-      stdio: "ignore",
+      stdio: ["ignore", "ignore", "ignore", "ipc"],
       env: { ...process.env, NODE_ENV: "production" },
     }
   )
@@ -65,6 +70,11 @@ export async function startServer(dir, port, nodeArgs = []) {
   }
   return {
     child,
+    /** CPU ms used so far and current RSS in MB, from the server itself. */
+    stats: async () => {
+      child.send("stats")
+      return (await once(child, "message"))[0]
+    },
     stop: () =>
       new Promise((resolve) => {
         if (exited) return resolve()
@@ -74,32 +84,6 @@ export async function startServer(dir, port, nodeArgs = []) {
   }
 }
 
-/** Cumulative CPU seconds and RSS (MB) of a process and its descendants. */
-export function processStats(pid) {
-  const rows = execFileSync("ps", ["-axo", "pid=,ppid=,time=,rss="], {
-    encoding: "utf8",
-  })
-    .trim()
-    .split("\n")
-    .map((l) => l.trim().split(/\s+/))
-  const pids = new Set([String(pid)])
-  for (let grew = true; grew; ) {
-    grew = false
-    for (const [p, pp] of rows)
-      if (pids.has(pp) && !pids.has(p)) {
-        pids.add(p)
-        grew = true
-      }
-  }
-  let cpu = 0
-  let rss = 0
-  for (const [p, , time, r] of rows) {
-    if (!pids.has(p)) continue
-    cpu += time.split(":").reduce((acc, part) => acc * 60 + Number(part), 0)
-    rss += Number(r) / 1024
-  }
-  return { cpu, rss }
-}
-
+/** Nearest-rank percentile of an ascending array. */
 export const percentile = (sorted, p) =>
-  sorted[Math.min(sorted.length - 1, Math.floor((p / 100) * sorted.length))]
+  sorted[Math.max(0, Math.ceil((p / 100) * sorted.length) - 1)]
