@@ -37,7 +37,7 @@ const WikiArticle = ({
   // Must match the slice in scripts/guide-html-loader.js, or the table of
   // contents would not fit the article.
   const startIndex = file.startsWith("---") ? file.indexOf("---", 2) : -1
-  const relevantContent = startIndex === -1 ? file : file.slice(startIndex, -1)
+  const relevantContent = startIndex === -1 ? file : file.slice(startIndex)
 
   const lines = relevantContent.split("\n")
 

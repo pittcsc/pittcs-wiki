@@ -42,15 +42,12 @@ async function render(source, isIndex) {
   return {
     // The closing "---" is kept on purpose: Markdown turns it into the line
     // between the guide's header and its text.
-    article: toHtml(
-      hasFrontmatter ? source.slice(frontmatterEnd, -1) : source,
-      {
-        remarkPlugins: [remarkGfm],
-        rehypePlugins: [rehypeRaw, rehypeSlug],
-      }
-    ),
+    article: toHtml(hasFrontmatter ? source.slice(frontmatterEnd) : source, {
+      remarkPlugins: [remarkGfm],
+      rehypePlugins: [rehypeRaw, rehypeSlug],
+    }),
     folder: isIndex
-      ? toHtml(hasFrontmatter ? source.slice(frontmatterEnd + 3, -1) : source, {
+      ? toHtml(hasFrontmatter ? source.slice(frontmatterEnd + 3) : source, {
           rehypePlugins: [rehypeRaw],
         })
       : "",
