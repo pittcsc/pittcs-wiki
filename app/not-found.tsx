@@ -1,5 +1,5 @@
 import Image from "next/image"
-import RocPic from "@/images/roc.png"
+import RocPic from "@/images/roc.webp"
 
 export default function Custom404() {
   return (
@@ -9,6 +9,7 @@ export default function Custom404() {
         src={RocPic}
         alt="Picture of Roc <3"
         className="w-[80vw] sm:w-[70vw] lg:w-[40vw]"
+        sizes="(min-width: 1024px) 40vw, (min-width: 640px) 70vw, 80vw"
         priority
       />
     </div>
