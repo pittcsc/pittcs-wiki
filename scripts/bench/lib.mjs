@@ -43,30 +43,38 @@ export function request(
 
 const preload = path.join(import.meta.dirname, "stats.cjs")
 
-/** Start `next start` for an already built checkout; resolves once it answers. */
-export async function startServer(dir, port, nodeArgs = []) {
+/** Start `next start` for an already built checkout; resolves once it answers
+ *  /robots.txt or, with `cold`, once it is listening but has served nothing. */
+export async function startServer(
+  dir,
+  port,
+  nodeArgs = [],
+  { cold = false } = {}
+) {
   const bin = path.join(dir, "node_modules/next/dist/bin/next")
   const child = spawn(
     process.execPath,
     ["--require", preload, ...nodeArgs, bin, "start", "-p", String(port)],
     {
       cwd: dir,
-      stdio: ["ignore", "ignore", "ignore", "ipc"],
+      stdio: ["ignore", cold ? "pipe" : "ignore", "ignore", "ipc"],
       env: { ...process.env, NODE_ENV: "production" },
     }
   )
   let exited = false
   child.on("exit", () => (exited = true))
   const began = performance.now()
+  let ready = false
+  child.stdout?.on("data", (text) => (ready ||= `${text}`.includes("Ready")))
   for (;;) {
     if (exited) throw new Error(`server for ${dir} exited (port ${port} busy?)`)
+    if (ready) break
     try {
-      await request(port, "/robots.txt")
-      break
-    } catch {
-      if (performance.now() - began > 30000) throw new Error("server timeout")
-      await new Promise((r) => setTimeout(r, 25))
-    }
+      if (!cold) ready = Boolean(await request(port, "/robots.txt"))
+    } catch {}
+    if (ready) break
+    if (performance.now() - began > 30000) throw new Error("server timeout")
+    await new Promise((r) => setTimeout(r, cold ? 2 : 25))
   }
   return {
     child,
