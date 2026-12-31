@@ -205,17 +205,14 @@ function readContents(specs) {
   return contents
 }
 
+// Git errors are left to stop the build: carrying on would publish every guide
+// with an unknown author and today's date.
 function readGitHistory(guideFiles) {
-  try {
-    const histories = readHistories(guideFiles.map(toGitPath))
-    const specs = [...histories].flatMap(([gitPath, { all }]) =>
-      all.map((commit) => `${commit.hash}:${gitPath}`)
-    )
-    return { histories, contents: readContents(specs) }
-  } catch (error) {
-    console.warn("Error reading git history:", error.message)
-    return { histories: new Map(), contents: new Map() }
-  }
+  const histories = readHistories(guideFiles.map(toGitPath))
+  const specs = [...histories].flatMap(([gitPath, { all }]) =>
+    all.map((commit) => `${commit.hash}:${gitPath}`)
+  )
+  return { histories, contents: readContents(specs) }
 }
 
 /**
