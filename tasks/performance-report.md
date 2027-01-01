@@ -86,6 +86,9 @@ Cold visit in headless Chrome (3 runs, bytes on the wire). First paint locally d
 the build, Enter pressed before search results arrived was lost, and wrong-case guide URLs gave a
 500 on macOS (now 404, as on Linux).
 
+Later review fixes: guides without frontmatter or a final newline render in full, and the build stops
+if git history can't be read. The speed figures above were measured at `916dd65`, before these.
+
 ## Rejected experiments
 
 | Experiment                                          | Result                                                                         |
@@ -119,9 +122,12 @@ made no request, and a tab left open across a deploy could show the old page.
 
 ## Not verified
 
-Netlify itself, Node 20, and the weekly course update workflow (it now also commits
-`data/course-ids.json`). In `next dev`, the first refresh right after editing a guide can briefly
-show the old text.
+- Speed on Netlify. On the deploy preview, 13 routes return the same status and cache headers as the
+  live site, and the main pages load in Chrome without errors.
+- The commit step of the weekly course update. The script itself was run in a separate copy and wrote
+  203 courses with matching ids.
+- The browser benchmark on Node 20. Build and tests pass there in CI.
+- In `next dev`, the first refresh right after editing a guide can briefly show the old text.
 
 ## Existing issues, left alone
 
