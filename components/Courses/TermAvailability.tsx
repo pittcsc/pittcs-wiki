@@ -1,4 +1,5 @@
 import { CoursesDataType } from "@/types/CoursesDataType"
+import { formatDate } from "@/utils/format-date"
 import TermPills from "./TermPill"
 
 type TermAvailabilityProps = {
@@ -21,13 +22,7 @@ const TermAvailability = ({ course, generatedAt }: TermAvailabilityProps) => {
     return <TermPills termsMap={course.terms_offered} />
   }
 
-  const asOf = generatedAt
-    ? new Date(generatedAt).toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-      })
-    : undefined
+  const asOf = generatedAt ? formatDate(generatedAt, "short") : undefined
 
   return (
     <div className="m-0">

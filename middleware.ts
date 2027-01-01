@@ -1,16 +1,8 @@
 import { NextResponse } from "next/server"
 import type { NextRequest } from "next/server"
-import { CourseInfoData } from "@/data/CourseInfoData"
+import courseIds from "@/data/course-ids.json"
 
-// Pretty inefficient algorithm to check if the id is in the courses list
-const checkIfValidPage = (id: string) => {
-  for (let currentCourse of CourseInfoData.courses) {
-    if (currentCourse.id === id) {
-      return true
-    }
-  }
-  return false
-}
+const checkIfValidPage = (id: string) => courseIds.includes(id)
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl

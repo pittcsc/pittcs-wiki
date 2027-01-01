@@ -1,7 +1,7 @@
 import { cleanCourseId, cleanCourseTitle } from "@/utils/course-namer"
 import RequirementsListing from "../Requirement/RequirementsListing"
 import TermAvailability from "./TermAvailability"
-import Link from "next/link"
+import Link from "@/components/Link"
 import { TermOfferingType, TermsOfferedType } from "@/types/CoursesDataType"
 import rmpRatings from "@/data/rmp-ratings.json"
 

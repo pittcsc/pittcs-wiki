@@ -7,13 +7,7 @@ import Course from "./Course"
 import CourseInteractiveListing from "./CourseInteractiveListing"
 import CourseQuickView from "./CourseQuickView"
 import { CSLegendData } from "@/enums/CSLegendData"
-import { CourseInfoDataType } from "@/data/CourseInfoData"
-import { CategoriesDataType } from "@/data/CategoriesData"
-
-type CourseListingProps = {
-  courseList: CourseInfoDataType
-  courseCategories: CategoriesDataType[]
-}
+import { categorizedCourses } from "@/utils/categorized-courses"
 
 export type CourseListingState = {
   currentCourse: { id: string }
@@ -26,10 +20,7 @@ export type CourseListingState = {
 
 const COURSE_FILTERS_KEY = "pittcs-course-filters"
 
-const CourseListing = ({
-  courseList,
-  courseCategories,
-}: CourseListingProps) => {
+const CourseListing = () => {
   const [state, setState] = useState<CourseListingState>(() => ({
     currentCourse: { id: "" },
     showTitles: false,
@@ -119,7 +110,7 @@ const CourseListing = ({
               setState({ ...state, currentCourse: course })
             }
             selectedCourseId={state.currentCourse.id}
-            courseCategories={courseCategories}
+            courseCategories={categorizedCourses}
           />
         </div>
         <div

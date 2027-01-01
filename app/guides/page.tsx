@@ -1,5 +1,5 @@
 import Breadcrumb from "@/components/Breadcrumb"
-import Link from "next/link"
+import Link from "@/components/Link"
 import GuidesListing from "@/components/GuidesListing"
 import SiteMapList from "@/components/SiteMapList"
 

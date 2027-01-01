@@ -13,13 +13,14 @@ const nextConfig = {
   },
   webpack: (config) => {
     config.module.rules.push({
-      test: /\.md$/,
-      use: "raw-loader",
-    })
-
-    config.module.rules.push({
-      test: /\.mdx$/,
-      use: "raw-loader",
+      test: /\.mdx?$/,
+      oneOf: [
+        {
+          resourceQuery: /html/,
+          use: path.resolve(__dirname, "scripts/guide-html-loader.js"),
+        },
+        { use: "raw-loader" },
+      ],
     })
 
     config.resolve.fallback = {
@@ -35,6 +36,9 @@ const nextConfig = {
         __dirname,
         "node_modules/@dagrejs/dagre/dist/dagre.js"
       ),
+      // A JavaScript parser that gray-matter's YAML package loads for a tag that
+      // safe YAML (all that gray-matter uses) rejects anyway.
+      esprima: false,
     }
 
     return config

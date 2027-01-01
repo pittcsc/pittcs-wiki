@@ -2,7 +2,7 @@ import { cleanCourseId, cleanCourseTitle } from "@/utils/course-namer"
 import { CSLegendData } from "@/enums/CSLegendData"
 import RequirementDots from "../Requirement/RequirementDots"
 import { useRouter } from "next/navigation"
-import Link from "next/link"
+import Link from "@/components/Link"
 
 interface CourseRequirements {
   [key: string]: {

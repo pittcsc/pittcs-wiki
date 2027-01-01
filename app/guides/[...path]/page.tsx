@@ -5,8 +5,7 @@ import { notFound } from "next/navigation"
 import { sortStrings } from "@/utils/sort-strings"
 import { promises as fs } from "fs"
 import path from "path"
-import Markdown from "react-markdown"
-import rehypeRaw from "rehype-raw"
+import { loadGuideHtml } from "@/utils/guide-html"
 import { GetFolderInformation } from "@/utils/guides-page-helper"
 import { getGuideStatus } from "@/config/newGuides"
 import { loadGuideMetadataServer, GuideMetadata } from "@/utils/guide-metadata"
@@ -87,9 +86,13 @@ export default async function GuidePage({
       console.error("Error loading guide metadata:", error)
     }
 
+    const html = await loadGuideHtml(actualFilePath)
+    if (!html) notFound()
+
     return (
       <WikiArticle
         file={curFile}
+        html={html.article}
         path={"guides/" + actualFilePath}
         frontmatter={fileFrontMatter}
         gitAuthorTime=""
@@ -113,8 +116,8 @@ export default async function GuidePage({
     notFound()
   }
 
-  let startIndex = pageIndexFile.indexOf("---", 2) + 3
-  let relevantContent = pageIndexFile.slice(startIndex, -1)
+  const html = await loadGuideHtml(curPath + "/index.md")
+  if (!html) notFound()
 
   const indexFileFrontMatter = getMDFrontMatter(pageIndexFile)
 
@@ -136,9 +139,10 @@ export default async function GuidePage({
             >
               {indexFileFrontMatter.title}
             </h1>
-            <div className={curPath === "career" ? "career-description" : ""}>
-              <Markdown rehypePlugins={[rehypeRaw]}>{relevantContent}</Markdown>
-            </div>
+            <div
+              className={curPath === "career" ? "career-description" : ""}
+              dangerouslySetInnerHTML={{ __html: html.folder }}
+            />
             <h3>Guides</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
               {fileTitles

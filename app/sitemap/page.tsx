@@ -1,6 +1,6 @@
 import Breadcrumb from "@/components/Breadcrumb"
 import SiteMapList from "@/components/SiteMapList"
-import Link from "next/link"
+import Link from "@/components/Link"
 
 export default function SiteMapPage() {
   return (

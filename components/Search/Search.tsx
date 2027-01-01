@@ -4,6 +4,7 @@ import { useRef, useEffect, useState, useCallback } from "react"
 import { createPortal } from "react-dom"
 import { useRouter } from "next/navigation"
 import { useSearch } from "@/hooks/useSearch"
+import type { SearchResult } from "@/utils/search"
 import SearchResults from "./SearchResults"
 
 const SearchIcon = ({ className }: { className?: string }) => (
@@ -25,7 +26,8 @@ const SearchIcon = ({ className }: { className?: string }) => (
 )
 
 const Search = () => {
-  const { query, results, isLoading, setQuery, clearSearch } = useSearch()
+  const { query, results, isLoading, loadIndex, setQuery, clearSearch } =
+    useSearch()
   const [isPaletteOpen, setIsPaletteOpen] = useState(false)
   const [isDropdownOpen, setIsDropdownOpen] = useState(false)
   const [activeIndex, setActiveIndex] = useState(-1)
@@ -33,6 +35,8 @@ const Search = () => {
   const containerRef = useRef<HTMLDivElement>(null)
   const inlineInputRef = useRef<HTMLInputElement>(null)
   const paletteInputRef = useRef<HTMLInputElement>(null)
+  // The index loads on demand, so Enter can come before there are results.
+  const enterPendingRef = useRef(false)
   const router = useRouter()
 
   useEffect(() => {
@@ -79,6 +83,7 @@ const Search = () => {
   // Focus the palette input and lock body scroll while the palette is open
   useEffect(() => {
     if (!isPaletteOpen) return
+    loadIndex()
     // Select any carried-over query so typing replaces it
     paletteInputRef.current?.select()
     const previousOverflow = document.body.style.overflow
@@ -86,9 +91,26 @@ const Search = () => {
     return () => {
       document.body.style.overflow = previousOverflow
     }
-  }, [isPaletteOpen])
+  }, [isPaletteOpen, loadIndex])
+
+  const openResult = useCallback(
+    (target: SearchResult) => {
+      router.push(target.href)
+      closeAll()
+      inlineInputRef.current?.blur()
+    },
+    [router, closeAll]
+  )
+
+  // Leaving the page after the reader has closed search would surprise them.
+  useEffect(() => {
+    if (!enterPendingRef.current || isLoading) return
+    enterPendingRef.current = false
+    if (results[0] && (isPaletteOpen || isDropdownOpen)) openResult(results[0])
+  }, [isLoading, results, isPaletteOpen, isDropdownOpen, openResult])
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    enterPendingRef.current = false
     setQuery(e.target.value)
     setActiveIndex(-1)
     if (!isPaletteOpen) {
@@ -120,6 +142,12 @@ const Search = () => {
       return
     }
 
+    if (e.key === "Enter" && isLoading && results.length === 0) {
+      e.preventDefault()
+      enterPendingRef.current = true
+      return
+    }
+
     if (results.length === 0) return
     if (!isPaletteOpen && !isDropdownOpen) return
 
@@ -132,11 +160,7 @@ const Search = () => {
     } else if (e.key === "Enter") {
       e.preventDefault()
       const target = results[activeIndex] ?? results[0]
-      if (target) {
-        router.push(target.href)
-        closeAll()
-        inlineInputRef.current?.blur()
-      }
+      if (target) openResult(target)
     }
   }
 
@@ -177,7 +201,11 @@ const Search = () => {
           value={isPaletteOpen ? "" : query}
           onChange={handleInputChange}
           onKeyDown={handleKeyDown}
-          onFocus={() => setIsDropdownOpen(!!query && !isPaletteOpen)}
+          onPointerEnter={loadIndex}
+          onFocus={() => {
+            loadIndex()
+            setIsDropdownOpen(!!query && !isPaletteOpen)
+          }}
           className="h-10 w-full rounded-lg border border-black/10 bg-white/95 pl-10 pr-14 text-sm text-black placeholder:text-black/60 transition-colors hover:border-black/20 focus:border-[#ffb81c] focus:bg-white focus:outline-none focus:ring-[3px] focus:ring-[#ffb81c]/20 dark:border-white/20 dark:bg-white/10 dark:text-white dark:placeholder:text-white/70 dark:hover:border-white/30 dark:focus:bg-white/15"
           aria-label="Search courses, articles, or topics"
           aria-autocomplete="list"

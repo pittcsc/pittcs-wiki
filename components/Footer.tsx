@@ -6,7 +6,7 @@
  * @author codingshreyash
  */
 
-import Link from "next/link"
+import Link from "@/components/Link"
 
 const Footer = (): JSX.Element => {
   return (

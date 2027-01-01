@@ -74,11 +74,78 @@ function splitMarkdownIntoChunks(
   return chunks
 }
 
-function scoreText(terms: string[], text: string, weight: number): number {
-  const lower = text.toLowerCase()
+// Lowercased up front so that queries don't each repeat the work.
+type IndexedGuide = {
+  title: string
+  url: string
+  titleLower: string
+  relLower: string
+  tagsLower: string
+  chunks: {
+    section: string
+    markdown: string
+    sectionLower: string
+    markdownLower: string
+  }[]
+}
+
+async function loadGuides(): Promise<{
+  guides: IndexedGuide[]
+  complete: boolean
+}> {
+  const guides: IndexedGuide[] = []
+  try {
+    const guidesDir = path.join(process.cwd(), "data/guides")
+    const files = await listGuideFiles(guidesDir)
+
+    for (const filePath of files) {
+      const raw = await fs.readFile(filePath, "utf-8")
+      const fm = getMDFrontMatter(raw)
+      const rel = path
+        .relative(guidesDir, filePath)
+        .replace(/\\/g, "/")
+        .replace(/\.(md|mdx)$/, "")
+        .replace(/(^|\/)index$/, "")
+        .replace(/\/$/, "")
+      const title = fm.title || "Untitled Guide"
+
+      guides.push({
+        title,
+        url: `${BASE_URL}${rel ? `/guides/${rel}` : "/guides"}`,
+        titleLower: title.toLowerCase(),
+        relLower: rel.toLowerCase(),
+        tagsLower: (fm.search_tags || []).join(" ").toLowerCase(),
+        chunks: splitMarkdownIntoChunks(raw).map((chunk) => ({
+          ...chunk,
+          sectionLower: chunk.section.toLowerCase(),
+          markdownLower: chunk.markdown.toLowerCase(),
+        })),
+      })
+    }
+    return { guides, complete: true }
+  } catch (error) {
+    console.error("Error searching guides:", error)
+    return { guides, complete: false }
+  }
+}
+
+let cachedGuides: ReturnType<typeof loadGuides> | null = null
+
+// Guides only change at deploy, so production reads them once per process.
+// `next dev` reads them every time so that edits show up, and a failed read is
+// retried on the next query instead of being cached.
+async function getGuides(): Promise<IndexedGuide[]> {
+  if (process.env.NODE_ENV !== "production") return (await loadGuides()).guides
+  cachedGuides ??= loadGuides()
+  const { guides, complete } = await cachedGuides
+  if (!complete) cachedGuides = null
+  return guides
+}
+
+function scoreText(terms: string[], lowerText: string, weight: number): number {
   let score = 0
   for (const term of terms) {
-    if (lower.includes(term)) {
+    if (lowerText.includes(term)) {
       score += weight
     }
   }
@@ -96,57 +163,36 @@ async function runSearch(
   const matches: SearchChunkResult[] = []
 
   // Search guide markdown chunks
-  try {
-    const guidesDir = path.join(process.cwd(), "data/guides")
-    const files = await listGuideFiles(guidesDir)
+  for (const guide of await getGuides()) {
+    const titleScore =
+      scoreText(terms, guide.titleLower, 5) +
+      scoreText(terms, guide.relLower, 3) +
+      scoreText(terms, guide.tagsLower, 3)
 
-    for (const filePath of files) {
-      const raw = await fs.readFile(filePath, "utf-8")
-      const fm = getMDFrontMatter(raw)
-      const rel = path
-        .relative(guidesDir, filePath)
-        .replace(/\\/g, "/")
-        .replace(/\.(md|mdx)$/, "")
-        .replace(/(^|\/)index$/, "")
-        .replace(/\/$/, "")
+    let bestChunk: IndexedGuide["chunks"][number] | null = null
+    let bestScore = 0
 
-      const href = rel ? `/guides/${rel}` : "/guides"
-      const title = fm.title || "Untitled Guide"
-      const titleScore =
-        scoreText(terms, title, 5) +
-        scoreText(terms, rel, 3) +
-        scoreText(terms, (fm.search_tags || []).join(" "), 3)
-
-      const chunks = splitMarkdownIntoChunks(raw)
-      let bestChunk: {
-        section: string
-        markdown: string
-        score: number
-      } | null = null
-
-      for (const chunk of chunks) {
-        const chunkScore =
-          titleScore +
-          scoreText(terms, chunk.section, 4) +
-          scoreText(terms, chunk.markdown, 2)
-        if (chunkScore > 0 && (!bestChunk || chunkScore > bestChunk.score)) {
-          bestChunk = { ...chunk, score: chunkScore }
-        }
-      }
-
-      if (bestChunk) {
-        matches.push({
-          title,
-          url: `${BASE_URL}${href}`,
-          type: "guide",
-          section: bestChunk.section,
-          markdown: bestChunk.markdown,
-          score: bestChunk.score,
-        })
+    for (const chunk of guide.chunks) {
+      const chunkScore =
+        titleScore +
+        scoreText(terms, chunk.sectionLower, 4) +
+        scoreText(terms, chunk.markdownLower, 2)
+      if (chunkScore > bestScore) {
+        bestChunk = chunk
+        bestScore = chunkScore
       }
     }
-  } catch (error) {
-    console.error("Error searching guides:", error)
+
+    if (bestChunk) {
+      matches.push({
+        title: guide.title,
+        url: guide.url,
+        type: "guide",
+        section: bestChunk.section,
+        markdown: bestChunk.markdown,
+        score: bestScore,
+      })
+    }
   }
 
   // Search courses
@@ -159,9 +205,9 @@ async function runSearch(
     const description = coreMatches ? core.description : course.description
 
     const score =
-      scoreText(terms, course.id, 6) +
-      scoreText(terms, title, 5) +
-      scoreText(terms, description, 2)
+      scoreText(terms, course.id.toLowerCase(), 6) +
+      scoreText(terms, title.toLowerCase(), 5) +
+      scoreText(terms, description.toLowerCase(), 2)
 
     if (score > 0) {
       matches.push({

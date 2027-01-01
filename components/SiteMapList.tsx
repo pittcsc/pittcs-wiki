@@ -1,6 +1,6 @@
 import { getMDFrontMatter } from "@/utils/frontmatter-parser"
 import { Dirent } from "fs"
-import Link from "next/link"
+import Link from "@/components/Link"
 
 type SiteMapTree = {
   title: string
@@ -62,10 +62,14 @@ const CardView = ({ tree }: any) => {
   )
 }
 
-const SiteMapList = ({ type }: any) => {
+// Pages only change at deploy, so production walks the file tree once.
+let cachedTree: SiteMapTree | undefined
+
+const buildSiteMapTree = () => {
   const fs = require("fs")
   const path = require("path")
   let id = 0
+  let complete = true
 
   const getPagesUnderRoute = (
     baseDirectory: string,
@@ -158,6 +162,7 @@ const SiteMapList = ({ type }: any) => {
         }
       })
     } catch (error) {
+      complete = false
       console.error(`Error reading directory ${pagesDirectory}:`, error)
     }
   }
@@ -174,6 +179,14 @@ const SiteMapList = ({ type }: any) => {
 
   /* Add Markdown Pages under "data/guides" to tree */
   getPagesUnderRoute(path.join(process.cwd(), "data"), "guides", root)
+
+  // Don't keep a partial tree: a failed read should be retried next request
+  if (complete && process.env.NODE_ENV === "production") cachedTree = root
+  return root
+}
+
+const SiteMapList = ({ type }: any) => {
+  const root = cachedTree ?? buildSiteMapTree()
 
   return type === "card" ? (
     <div className="grid grid-cols-2 md:grid-cols-3 gap-4">

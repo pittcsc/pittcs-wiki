@@ -237,6 +237,12 @@ export const CourseInfoData: CourseInfoDataType = ${JSON.stringify(
   const outputPath = path.join(process.cwd(), "data", "CourseInfoData.ts")
   fs.writeFileSync(outputPath, fileContent)
   console.log(`Successfully wrote ${courses.length} courses to ${outputPath}`)
+
+  // The middleware and client bundles only check whether a course exists, so they
+  // need not load every description.
+  const idsPath = path.join(process.cwd(), "data", "course-ids.json")
+  const ids = courses.map((course) => course.id)
+  fs.writeFileSync(idsPath, JSON.stringify(ids, null, 2) + "\n")
 }
 
 /**

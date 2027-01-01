@@ -1,8 +1,8 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/Link"
 import type { CSSProperties } from "react"
 
-import CampusBackground from "@/images/pittcampus.jpg"
+import CampusBackground from "@/images/pittcampus.webp"
 import Logo from "@/images/logo.svg"
 import { RightArrowSvg } from "@/svgs/RightArrowSvg"
 import LinkPanel from "@/components/LinkPanel/LinkPanel"

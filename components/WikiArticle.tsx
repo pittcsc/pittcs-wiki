@@ -7,14 +7,12 @@ import EditOnGithub from "./EditOnGithub"
 import SocialShare from "./SocialShare"
 import ExportPDFButton from "./ExportPDFButton"
 import { MDFrontMatterType } from "@/utils/frontmatter-parser"
-import { GuideMetadata, formatDate } from "@/utils/guide-metadata"
-import Markdown from "react-markdown"
-import remarkGfm from "remark-gfm"
-import rehypeSlug from "rehype-slug"
-import rehypeRaw from "rehype-raw"
+import { formatDate } from "@/utils/format-date"
+import { GuideMetadata } from "@/utils/guide-metadata"
 
 type WikiArticleProps = {
   file: string
+  html: string
   path: string
   frontmatter: MDFrontMatterType
   gitAuthorTime: string
@@ -29,14 +27,17 @@ export type HeadingType = {
 
 const WikiArticle = ({
   file,
+  html,
   path,
   frontmatter,
   gitAuthorTime,
   lastUpdatedString,
   metadata,
 }: WikiArticleProps) => {
-  let startIndex = file.indexOf("---", 2)
-  let relevantContent = file.slice(startIndex, -1)
+  // Must match the slice in scripts/guide-html-loader.js, or the table of
+  // contents would not fit the article.
+  const startIndex = file.startsWith("---") ? file.indexOf("---", 2) : -1
+  const relevantContent = startIndex === -1 ? file : file.slice(startIndex)
 
   const lines = relevantContent.split("\n")
 
@@ -118,14 +119,10 @@ const WikiArticle = ({
               )}
             </header>
             <FreshnessDisclaimer lastUpdated={gitAuthorTime} />
-            <div className="blog-post-content">
-              <Markdown
-                remarkPlugins={[remarkGfm]}
-                rehypePlugins={[rehypeRaw, rehypeSlug]}
-              >
-                {relevantContent}
-              </Markdown>
-            </div>
+            <div
+              className="blog-post-content"
+              dangerouslySetInnerHTML={{ __html: html }}
+            />
             <RelatedGuides related={frontmatter.related} />
             <SocialShare title={frontmatter.title} />
             <div className={"my-4 sm:w-full md:w-auto"}>
